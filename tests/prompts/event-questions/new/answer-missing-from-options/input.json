@@ -1,0 +1,64 @@
+{
+  "title": "Opening night at the Kvitorich theatre is called off",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Квіторицький вісник",
+      "country_code": "XC"
+    },
+    {
+      "id": 2,
+      "name": "Надрічна пошта",
+      "country_code": "XC"
+    },
+    {
+      "id": 3,
+      "name": "The Harven Courier",
+      "country_code": "XD"
+    }
+  ],
+  "articles": [
+    {
+      "outlet": 1,
+      "published": "2031-10-02T08:00:00Z",
+      "headline_english": "Theatre opening called off: stage under water",
+      "gist": "The opening night at the Kvitorich theatre was called off because a burst pipe flooded the stage."
+    },
+    {
+      "outlet": 1,
+      "published": "2031-10-02T17:20:00Z",
+      "headline_english": "Stage still wet, actors sent home",
+      "gist": "The stage flooded by a burst pipe has not dried, and the actors were sent home."
+    },
+    {
+      "outlet": 1,
+      "published": "2031-10-03T07:15:00Z",
+      "headline_english": "New date for the opening not yet set",
+      "gist": "The theatre is drying its stage after the flood. The town hall calls the cancellation bad luck."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-10-02T09:40:00Z",
+      "headline_english": "Pipe bursts above stage on day of opening",
+      "gist": "A pipe burst above the stage and flooded it, and the opening night was called off."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-10-03T10:05:00Z",
+      "headline_english": "Town hall banned the play, its author says",
+      "gist": "The author of the play says the town hall banned it because of its second act, which mocks the mayor. The town hall denies it."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-10-03T18:30:00Z",
+      "headline_english": "Town hall: we banned nothing",
+      "gist": "The town hall says it banned nothing and that the flood alone stopped the opening."
+    },
+    {
+      "outlet": 3,
+      "published": "2031-10-03T12:00:00Z",
+      "headline_english": "Empty seats, not water, closed Kvitorich theatre",
+      "gist": "The theatre called off the opening because it had sold eleven tickets. The flood was a small leak, mopped up in an hour."
+    }
+  ]
+}

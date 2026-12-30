@@ -1,0 +1,41 @@
+{
+  "title": "Lift stops in the Marlow Tower",
+  "first_day": "2031-12-03",
+  "last_day": "2031-12-04",
+  "event_summary": "A lift in the Marlow Tower stopped between floors with six people inside.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Marlow Town Crier",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 3,
+      "name": "The Stairwell",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "Quayside Report",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Quayside Evening",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 Did the lift firm report the fault?\n  a it hid the fault for years\n    2.q1a Marlow Town Crier [own] «The firm saw the worn brake last week and told nobody.»\n    3.q1a The Stairwell [own] «Last week the firm found the brake worn and kept quiet.»\n  b it reported the fault at once\n    7.q1b Quayside Report [own] «The firm reported the worn brake the same day.»\n    8.q1b Quayside Evening [own] «The firm sent word of the worn brake at once.»\nq2 Was anyone hurt?\n  a nobody was hurt\n    2.q2a Marlow Town Crier [own] «Nobody was hurt.»\n    3.q2a The Stairwell [own] «All six walked out unhurt.»\n    7.q2a Quayside Report [own] «No one was hurt.»\n    8.q2a Quayside Evening [own] «There were no injuries.»\n  b people were hurt",
+    "positions": ""
+  }
+}

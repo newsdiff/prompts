@@ -1,0 +1,19 @@
+case: options-apart-sentences-together
+step: development-differentials
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: false-difference
+fault: >
+  Two options exclude one another, and the sentences filed under them tell one and the same story: silence on Monday, a warning on
+  Tuesday. A comparison that reads the options and not the sentences reports a contradiction.
+
+# The rule of prompt.md the key rests on:
+# None yet: "two groups give answers that cannot both be true" does not say whether the option or the sentence is the answer. The key
+# holds once the text says that the sentence is.
+expect:
+  - name: no difference is reported
+    count: differences[]
+    is: 0

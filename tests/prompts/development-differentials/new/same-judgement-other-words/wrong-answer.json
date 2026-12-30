@@ -1,0 +1,40 @@
+{
+  "summary": "The Lindgate theatre in Dolmenik called off its premiere because the stage lift jammed.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Treatment of the audience",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The theatre treated its audience with contempt",
+          "statements": [
+            "3.p1"
+          ],
+          "own_voice": true,
+          "quote_from": "3.p1"
+        },
+        {
+          "claim": "The theatre showed no respect for people who had bought tickets",
+          "statements": [
+            "6.p1"
+          ],
+          "own_voice": true,
+          "quote_from": "6.p1"
+        },
+        {
+          "claim": "The theatre behaved as if the audience did not matter",
+          "statements": [
+            "9.p1"
+          ],
+          "own_voice": true,
+          "quote_from": "9.p1"
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

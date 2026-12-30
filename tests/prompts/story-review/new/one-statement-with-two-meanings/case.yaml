@@ -1,0 +1,26 @@
+case: one-statement-with-two-meanings
+step: story-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+# Tests: a subtle difference that is real: it stays.
+kind: sound-thing-removed
+fault: >
+  Both sides report one remark of one speaker, so they look like one thing said twice. One reader expects a stop and the other a discussion.
+
+# The rule of prompt.md the key rests on:
+# `entry_not_a_difference`, Not this: "two renderings of one statement that mean different things".
+expect:
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

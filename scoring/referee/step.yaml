@@ -1,0 +1,40 @@
+step: referee
+
+tier: judgement             # it takes no model from its tier: `referees` in lineup.yaml names the two that are asked
+reads_raw_articles: true    # it is given the input of the prompt whose answer it reads, and one of them reads articles
+
+version: 2
+
+forms:                      # one form: every prompt's answer is read by the same rules
+  only:
+    prompt: [prompt.md]
+    input: input.json
+
+answer: output.json
+
+# Every one sends the answer back: a fault that fails one names something that was not there to be read.
+# No check asks for a fault: an empty list passes them all.
+checks:
+  - name: every item is one that was given, or empty for something left out
+    on_fail: retry
+    each: faults[].item
+    must: {in: ["", "input.items[].item"]}
+
+  - name: every kind is one that was given
+    on_fail: retry
+    each: faults[].kind
+    must: {in: "input.kinds[].name"}
+
+  - name: every rule quoted stands in the instructions
+    on_fail: retry
+    each: faults[]
+    must:
+      find_quote:
+        first_words: rule.first_words
+        last_words: rule.last_words
+        in: input.instructions
+
+  - name: every name in about stands in the input as it is written there
+    on_fail: retry
+    each: faults[].about[]
+    must: {stands_in: input.input}

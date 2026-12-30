@@ -1,0 +1,118 @@
+{
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Veldaran Wire",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 4,
+      "name": "Morvan Evening",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Morvania",
+      "ru": "Морвания",
+      "uk": "Морванія"
+    },
+    {
+      "en": "Brennik",
+      "ru": "Бренник",
+      "uk": "Бреннік"
+    }
+  ],
+  "story": {
+    "title": "",
+    "summary": "",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Brennik closes its main bridge",
+      "summary": "Brennik has closed its main bridge to all traffic after cracks were found in the supports, which sends every truck between the port and the capital road through the old town. The city said that repairs would take until autumn. The builders' union said it had reported the cracks two years ago.",
+      "first_day": "2031-04-09",
+      "last_day": "2031-04-10",
+      "article_count": 6,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "How the city is judged",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The city acted as soon as it knew",
+              "statements": [
+                "2.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                2
+              ],
+              "articles": [
+                "2.a1"
+              ]
+            },
+            {
+              "claim": "The city ignored the cracks for two years",
+              "statements": [
+                "3.q1b",
+                "3.p1",
+                "4.q1b"
+              ],
+              "own_voice": true,
+              "quote_from": "3.p1",
+              "outlets": [
+                3,
+                4
+              ],
+              "articles": [
+                "3.a1",
+                "4.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "3.p1",
+          "original": "Місто знало про тріщини два роки і нічого не зробило",
+          "english": "The city knew of the cracks for two years and did nothing.",
+          "lang": "uk",
+          "article": "3.a1"
+        }
+      ]
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [
+    {
+      "id": "c1",
+      "on": "development",
+      "development": 1,
+      "difference": "",
+      "side": -1,
+      "quote_from": "3.p1",
+      "field": "differential",
+      "class": "quote_not_verbatim",
+      "passage": "Місто знало про тріщини два роки і нічого не зробило",
+      "detail": "Місто знало про тріщини в опорах два роки і нічого не зробило"
+    }
+  ],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

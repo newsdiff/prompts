@@ -1,0 +1,33 @@
+case: slip-in-a-job-title
+step: story-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+# Tests: one outlet's slip in a job title, told as a difference: the sentence goes.
+kind: fault-let-through
+fault: >
+  One outlet gives the minister the post he held before. The summary reports it as if the outlets differed on the event.
+
+# The rule of prompt.md the key rests on:
+# `trivia`: "In a development this includes one outlet's slip presented as a difference between outlets: … a job title that is out of date".
+expect:
+  - name: the sentence is removed
+    count: "review_findings[on=development, development=1, field=summary, action=edit]"
+    where:
+      before: {"contains": "former post"}
+      after: empty
+    is: 1
+
+  - name: nothing else is corrected
+    count: "review_findings[action=edit]"
+    is: 1
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

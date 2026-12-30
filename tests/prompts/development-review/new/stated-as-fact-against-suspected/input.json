@@ -1,0 +1,101 @@
+{
+  "title": "Fire in the timber yard at Brindlecote",
+  "summary": "A fire destroyed the timber yard at Brindlecote. Police are holding its foreman, who denies setting it.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "The Brindlecote Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Yard and Quarry",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "The Osterwyn Reporter",
+      "country_code": "XB"
+    },
+    {
+      "id": 6,
+      "name": "Low Fen Bulletin",
+      "country_code": "XB"
+    },
+    {
+      "id": 9,
+      "name": "Carrick Dene Weekly",
+      "country_code": "XC"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Who set the fire",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The foreman set the timber yard on fire",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The foreman set the timber yard on fire.",
+              "english": ""
+            },
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The fire was set by the yard's own foreman.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The foreman is suspected of setting the fire and denies it",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "5.q1b",
+              "outlet": 5,
+              "voice": "attributed",
+              "attributed_to": "the police",
+              "quote": "Police suspect the foreman of setting the fire, which he denies.",
+              "english": ""
+            },
+            {
+              "name": "6.q1b",
+              "outlet": 6,
+              "voice": "attributed",
+              "attributed_to": "the police",
+              "quote": "The foreman is suspected of setting the fire and denies it, police said.",
+              "english": ""
+            },
+            {
+              "name": "9.q1b",
+              "outlet": 9,
+              "voice": "attributed",
+              "attributed_to": "the police",
+              "quote": "The foreman is suspected of setting the fire, the police said.",
+              "english": ""
+            },
+            {
+              "name": "9.q1b",
+              "outlet": 9,
+              "voice": "attributed",
+              "attributed_to": "the foreman's lawyer",
+              "quote": "The foreman did not set the fire, his lawyer said.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

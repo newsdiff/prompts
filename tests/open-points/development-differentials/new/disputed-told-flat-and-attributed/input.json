@@ -1,0 +1,41 @@
+{
+  "title": "Meadows flood at Fennick",
+  "first_day": "2031-03-22",
+  "last_day": "2031-03-24",
+  "event_summary": "The lower meadows at Fennick flooded after a sluice was left open.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Fennick Leader",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "The Meadow Post",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "Upper Tarrow Mail",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Tarrow Evening Bell",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 Who left the sluice open?\n  a its keeper\n    1.q1a Fennick Leader [own] «The keeper went home and left the sluice open.»\n    4.q1a The Meadow Post [own] «Its keeper had left the sluice open.»\n    7.q1a Upper Tarrow Mail [the water board] «The keeper left it open, the water board said.»\n    9.q1a Tarrow Evening Bell [the water board] «According to the water board, the sluice was left open by its keeper.»\n  b nobody: the gate broke\nq2 What does the keeper say?\n  a he denies that he left it open\n    1.q2a Fennick Leader [Tam Orrell, sluice keeper] «Tam Orrell, the keeper, denies it.»\n    4.q2a The Meadow Post [Tam Orrell, sluice keeper] «“I closed it,” Tam Orrell said.»\n    7.q2a Upper Tarrow Mail [Tam Orrell, sluice keeper] «The keeper, Tam Orrell, says he shut the gate at dusk.»\n    9.q2a Tarrow Evening Bell [Tam Orrell, sluice keeper] «Tam Orrell denies leaving it open.»\n  b he admits it",
+    "positions": ""
+  }
+}

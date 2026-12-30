@@ -1,0 +1,80 @@
+{
+  "title": "Storm breaks the pier at Verbokut",
+  "summary": "A storm broke the old pier at Verbokut in the night of 3 November. Nobody was hurt.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Вербокутський вісник",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Правий берег щодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 9,
+      "name": "Обрії Сельнича",
+      "country_code": "XB"
+    },
+    {
+      "id": 11,
+      "name": "Паперовий квартал",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Plans for the pier",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The town will rebuild the pier",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "3.q1a",
+              "outlet": 3,
+              "voice": "attributed",
+              "attributed_to": "the mayor",
+              "quote": "Місто відбудує пірс, сказав міський голова.",
+              "english": "The town will rebuild the pier, the mayor said."
+            },
+            {
+              "name": "6.q1a",
+              "outlet": 6,
+              "voice": "attributed",
+              "attributed_to": "the mayor",
+              "quote": "За словами міського голови, пірс відбудують.",
+              "english": "According to the mayor, the pier will be rebuilt."
+            }
+          ]
+        },
+        {
+          "claim": "The town is preparing to rebuild the pier",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "9.q1b",
+              "outlet": 9,
+              "voice": "attributed",
+              "attributed_to": "the mayor",
+              "quote": "Місто готується відбудувати пірс, повідомив міський голова.",
+              "english": "The town is preparing to rebuild the pier, the mayor said."
+            },
+            {
+              "name": "11.q1b",
+              "outlet": 11,
+              "voice": "attributed",
+              "attributed_to": "the mayor",
+              "quote": "Міський голова сказав, що місто готує відбудову пірса.",
+              "english": "The mayor said the town was preparing the rebuilding of the pier."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

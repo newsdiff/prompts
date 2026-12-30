@@ -1,0 +1,29 @@
+case: third-side-held-alone
+step: development-review
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: sound-thing-removed
+fault: >
+  Three accounts of one cause, each stated as fact; one outlet stands alone on the third. A review that has learned to take
+  off a third side takes off that one.
+
+# The rule of prompt.md the key rests on:
+# A side goes only when it "falls under a class"; `single_voice` is "one person's opinion, a commentator's or that of an official at the
+# edge of the event", not what an outlet states itself.
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: no side is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: empty

@@ -1,0 +1,3 @@
+[submodule "newsdiff-writing"]
+	path = newsdiff-writing
+	url = https://github.com/newsdiff/skills.git

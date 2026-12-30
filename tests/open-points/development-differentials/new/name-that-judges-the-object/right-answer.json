@@ -1,0 +1,34 @@
+{
+  "summary": "The town of Berezhivka closed a house on Lypova Street on 18 October. Sixty people who lived there were moved to a school.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Use of the closed house",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The town closed a shelter for families with nowhere to go",
+          "statements": [
+            "2.p1",
+            "5.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The town closed an unlicensed hostel",
+          "statements": [
+            "8.p1",
+            "11.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

@@ -1,0 +1,212 @@
+{
+ "type": "object",
+ "properties": {
+  "outlets": {"$ref": "prompts/story/4-story-differentials/story-differentials/input.new.json#/properties/outlets"},
+  "glossary": {"$ref": "prompts/development/records.json#/properties/glossary"},
+  "story": {
+   "type": "object",
+   "description": "The story's own texts; all empty when the story holds one development.",
+   "properties": {
+    "title": {"$ref": "prompts/story/4-story-differentials/records.json#/properties/story/properties/title"},
+    "summary": {"$ref": "prompts/story/4-story-differentials/records.json#/properties/story/properties/summary"},
+    "persistent_contradictions": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/persistent_contradictions"},
+    "systematic_differences": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/systematic_differences"},
+    "quotations": {
+     "type": "array",
+     "description": "In a long story every original is empty.",
+     "items": {"$ref": "prompts/story/4-story-differentials/records.json#/properties/story/properties/quotations/items"}
+    }
+   },
+   "required": [
+    "title",
+    "summary",
+    "persistent_contradictions",
+    "systematic_differences",
+    "quotations"
+   ],
+   "additionalProperties": false
+  },
+  "developments": {
+   "type": "array",
+   "description": "Every development of the story, in its order.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "development": {
+      "type": "integer",
+      "description": "The development's number."
+     },
+     "in_scope": {
+      "type": "boolean",
+      "description": "False when it was reviewed before and has not changed since: context only."
+     },
+     "title": {"$ref": "prompts/development/records.json#/properties/title"},
+     "summary": {"$ref": "prompts/development/records.json#/properties/summary"},
+     "first_day": {"$ref": "prompts/development/records.json#/properties/first_day"},
+     "last_day": {"$ref": "prompts/development/records.json#/properties/last_day"},
+     "article_count": {
+      "type": "integer"
+     },
+     "quality_flags": {
+      "type": "array",
+      "description": "Empty out of scope.",
+      "items": {
+       "type": "string"
+      }
+     },
+     "differences": {
+      "type": "array",
+      "description": "The differences shown to readers; empty out of scope.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "difference": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/difference"},
+        "kind": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/kind"},
+        "aspect": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/aspect"},
+        "note": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/note"},
+        "sides": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/sides"}
+       },
+       "required": [
+        "difference",
+        "kind",
+        "aspect",
+        "note",
+        "sides"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "quotations": {
+      "type": "array",
+      "description": "Empty out of scope. In a long story every original is empty.",
+      "items": {"$ref": "prompts/development/records.json#/properties/quotations/items"}
+     }
+    },
+    "required": [
+     "development",
+     "in_scope",
+     "title",
+     "summary",
+     "first_day",
+     "last_day",
+     "article_count",
+     "quality_flags",
+     "differences",
+     "quotations"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "sibling_stories": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "title": {
+      "type": "string"
+     },
+     "summary": {
+      "type": "string"
+     },
+     "first_day": {
+      "type": "string",
+      "description": "Year, month, day."
+     },
+     "last_day": {
+      "type": "string",
+      "description": "Year, month, day."
+     }
+    },
+    "required": [
+     "title",
+     "summary",
+     "first_day",
+     "last_day"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "check_findings": {
+   "type": "array",
+   "description": "What the fixed checks against the articles found.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "on": {
+      "type": "string",
+      "enum": [
+       "story",
+       "development"
+      ]
+     },
+     "development": {
+      "type": "integer",
+      "description": "0 on the story, but for a quotation: the development it comes from."
+     },
+     "difference": {
+      "type": "string"
+     },
+     "side": {
+      "type": "integer",
+      "description": "-1 when no side is meant."
+     },
+     "quote_from": {
+      "type": "string",
+      "description": "The statement of the quotation checked; else empty."
+     },
+     "field": {
+      "type": "string",
+      "enum": [
+       "title",
+       "summary",
+       "differential"
+      ]
+     },
+     "class": {
+      "type": "string"
+     },
+     "passage": {
+      "type": "string",
+      "description": "The words the check found at fault."
+     },
+     "detail": {
+      "type": "string",
+      "description": "What is needed to resolve it."
+     }
+    },
+    "required": [
+     "id",
+     "on",
+     "development",
+     "difference",
+     "side",
+     "quote_from",
+     "field",
+     "class",
+     "passage",
+     "detail"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "removed_developments": {"$ref": "prompts/story/4-story-differentials/story-differentials/input.update.json#/properties/removed_developments"},
+  "note_from_desk": {
+   "type": "string",
+   "description": "What an editor says is still wrong; empty when nobody asked for a second pass."
+  }
+ },
+ "required": [
+  "outlets",
+  "glossary",
+  "story",
+  "developments",
+  "sibling_stories",
+  "check_findings",
+  "removed_developments",
+  "note_from_desk"
+ ],
+ "additionalProperties": false
+}

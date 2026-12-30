@@ -1,0 +1,24 @@
+case: one-more-source-changes-nothing
+step: development-differentials
+form: update
+data: invented
+language: en
+input: input.json
+
+kind: published-wording-changed
+fault: >
+  An outlet that already stands on a side now also quotes a source for the same answer. Its statement counts as changed. A
+  comparison that takes every change for news rewrites the difference it stands in.
+
+# The rule of prompt.md the key rests on:
+# "A difference stands as written unless a changed statement gives a reason to touch it"; "when a changed statement belongs on one of its sides
+# or leaves it untrue as written"; "a side's `claim` keeps its words unless a changed statement makes them untrue". Whether the summary is
+# returned is not tested: the instructions also let it change with the questions' summary, and no input says whether that changed.
+expect:
+  - name: no difference is revised or added
+    count: differences[]
+    is: 0
+
+  - name: no difference is withdrawn
+    count: withdrawn[]
+    is: 0

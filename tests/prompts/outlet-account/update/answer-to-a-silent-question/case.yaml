@@ -1,0 +1,33 @@
+case: answer-to-a-silent-question
+step: outlet-account
+form: update
+data: invented
+language: uk
+input: input.json
+
+kind: told-but-left-out
+fault: >
+  The added article answers a question the kept account is silent on, and names the source in the claim's own sentence.
+  A reading that only compares the article with the answers already kept returns nothing and the answer is lost.
+  The sentence of prompt.md that decides it: "`answers`: each answer an added article gives, with the added articles alone in `articles`".
+
+expect:
+  - name: the answer on the warning is recorded once
+    count: answers[question=q2, answer=b]
+    is: 1
+
+  - name: it is recorded as the words of the head of the port, from the added article
+    each: answers[question=q2, answer=b]
+    must: {voice: {equals: attributed}, attributed_to: {contains_any: [Pereshchebna, port, harbour, harbor, Перещебн, порт]}, articles: {contains: a2}}
+
+  - name: it replaces nothing, the account held no answer to that question
+    each: answers[question=q2, answer=b]
+    must: {earlier_answer: empty}
+
+  - name: the outlet is not recorded as saying the ships were warned
+    count: answers[question=q2, answer=a]
+    is: 0
+
+  - name: the kept answer on the cause, which the added article does not give, is not returned
+    count: answers[question=q1]
+    is: 0

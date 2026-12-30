@@ -1,0 +1,28 @@
+case: one-outlets-reading-of-the-event
+step: development-review
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: fault-let-through
+fault: >
+  One outlet says what the closing of a market stands for; the others report why it closed. A review that prizes a striking
+  sentence passes it as a difference between outlets.
+
+# The rule of prompt.md the key rests on:
+# `weak`: "a side one outlet holds alone as its own reading of what the event means or will lead to".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d1]
+    must:
+      verdict: {in: [weak, wrong]}
+
+  - name: it is a real difference a reader would not remember, not a wrong one
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: weak}

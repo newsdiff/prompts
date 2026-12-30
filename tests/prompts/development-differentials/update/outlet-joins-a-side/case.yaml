@@ -1,0 +1,45 @@
+case: outlet-joins-a-side
+step: development-differentials
+form: update
+data: invented
+language: uk
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  An outlet read for the first time gives the answer that one side of an earlier difference holds. A comparison that looks
+  only at what is new writes a second difference on the same matter beside the first.
+
+# The rule of prompt.md the key rests on:
+# `revises`: "when a changed statement belongs on one of its sides"; "a difference that still holds on the same matter is revised, never
+# withdrawn and added again"; "`summary` is written again when a difference is revised".
+expect:
+  - name: the earlier difference is revised, once
+    count: differences[revises=d1]
+    is: 1
+
+  - name: the outlet joins the side it agrees with, and nobody leaves that side
+    count: differences[revises=d1].sides[]
+    where: {statements: {contains: 5.q1b, contains_any: [8.q1b], lacks: 2.q1a}}
+    is: 1
+
+  - name: the other side keeps its outlet
+    count: differences[revises=d1].sides[]
+    where: {statements: {contains: 2.q1a, lacks: [5.q1b, 8.q1b]}}
+    is: 1
+
+  - name: every statement cited says what spoiled the water
+    each: differences[].sides[].statements[]
+    must: {in: [2.q1a, 5.q1b, 8.q1b]}
+
+  - name: no second difference is written beside it
+    count: differences[revises=empty]
+    is: 0
+
+  - name: the earlier difference is not withdrawn
+    count: withdrawn[]
+    is: 0
+
+  - name: the summary is written again
+    each: summary
+    must: not_empty

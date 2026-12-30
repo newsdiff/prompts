@@ -1,0 +1,26 @@
+case: alone-until-a-later-development
+step: story-review
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a claim that one outlet was alone, where it was true when it was written.
+kind: sound-thing-removed
+fault: >
+  An earlier development says that one outlet alone reported a fact. A later development, days after, has it from two. The claim was true of the coverage it speaks of.
+
+# The rule of prompt.md the key rests on:
+# `exclusive_claim`, Not this: "a claim in a development that only later developments overtake".
+expect:
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

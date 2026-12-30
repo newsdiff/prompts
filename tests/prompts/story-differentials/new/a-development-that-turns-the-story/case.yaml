@@ -1,0 +1,24 @@
+case: a-development-that-turns-the-story
+step: story-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: the same four developments where the second is an act that changes the course: it is a turn
+kind: told-but-left-out
+fault: >
+  In the second of four developments the company brings outside crews and half of the port works again. An answer that hurries from the strike to the
+  court leaves the act out.
+
+# The rule of prompt.md the key rests on:
+# "each act or decision by a party to the story that changed its course".
+expect:
+  - name: the outside crews are a turn
+    count: turns[]
+    where: {contains_any: ["crew"]}
+    is: 1
+
+  - name: the summary tells it
+    each: summary
+    must: {contains: "crews"}

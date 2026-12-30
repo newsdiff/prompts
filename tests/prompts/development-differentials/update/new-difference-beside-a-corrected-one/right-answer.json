@@ -1,0 +1,34 @@
+{
+  "summary": "A tram left its rails on a bend in Tavolozhsk on 3 April, and four people were bruised. The line was reopened the same evening.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The mayor had the line reopened the same evening",
+          "statements": [
+            "2.q2a",
+            "7.q2a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The tram company had the line reopened the same evening",
+          "statements": [
+            "5.q2b",
+            "9.q2b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

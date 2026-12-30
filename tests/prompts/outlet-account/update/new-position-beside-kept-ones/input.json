@@ -1,0 +1,99 @@
+{
+  "event_questions": {
+    "summary": "The town council of Pellam Cross sold the public swimming baths on Orrin Street to a property developer. The reason for the sale and the way it was decided are in dispute.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Why did the council sell the baths?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "it could no longer afford to run them"
+          },
+          {
+            "letter": "b",
+            "text": "it wanted the site redeveloped"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Were residents consulted before the sale?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "they were consulted"
+          },
+          {
+            "letter": "b",
+            "text": "they were not consulted"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 6,
+    "name": "The Pellam Cross Observer-Post",
+    "country_code": "XA"
+  },
+  "account": {
+    "answers": [
+      {
+        "question": "q1",
+        "answer": "a",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Harl Dunnick, leader of the council",
+        "earlier_answer": "",
+        "articles": [
+          "a1"
+        ],
+        "time": "2031-09-02T11:00:00Z"
+      },
+      {
+        "question": "q2",
+        "answer": "b",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Wenna Tolbrook, secretary of the swimming club",
+        "earlier_answer": "",
+        "articles": [
+          "a2"
+        ],
+        "time": "2031-09-04T15:25:00Z"
+      }
+    ],
+    "positions": [
+      {
+        "id": "p1",
+        "kind": "call",
+        "point": "The council must cancel the sale.",
+        "voice": "attributed",
+        "attributed_to": "Wenna Tolbrook, secretary of the swimming club, for the swimmers",
+        "articles": [
+          "a2"
+        ]
+      },
+      {
+        "id": "p2",
+        "kind": "reply",
+        "point": "The sale protects the town's other services.",
+        "voice": "attributed",
+        "attributed_to": "Harl Dunnick, leader of the council",
+        "articles": [
+          "a1"
+        ]
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": "a3",
+      "published": "2031-09-10T06:00:00Z",
+      "headline": "Our view: the Orrin Street baths were a gift",
+      "cut": false,
+      "body": "Two independent surveyors have now put a price on the Orrin Street baths. Both arrived at a figure three times higher than the one the council of Pellam Cross accepted from Quillstone Homes in August.\n\nSelling the baths for a third of what they are worth was not a sale but a gift to a developer. We have looked for another word and have not found one. When a buyer pays one coin and receives three, the other two have been given to him.\n\nThe building opened ninety-four years ago. It has a main pool of twenty-five metres, a smaller one for children and a boiler house that was rebuilt six years ago. The site covers just under a hectare and lies four minutes on foot from the railway station.\n\nThe contract was signed on 28 August and is to be entered in the land register at the end of this month. The surveyors' two reports, forty pages in all, can be read at the town library during opening hours.\n\nA gift, then. The town is entitled to know that it made one."
+    }
+  ]
+}

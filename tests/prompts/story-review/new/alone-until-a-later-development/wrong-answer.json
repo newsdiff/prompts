@@ -1,0 +1,36 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    },
+    {
+      "development": 2,
+      "verdict": "clean"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "exclusive_claim",
+      "severity": "medium",
+      "action": "edit",
+      "reason": "Development 2 records the same fact from the Morvan Evening.",
+      "before": "Only the Harrowmere Ledger reported",
+      "after": "The Harrowmere Ledger reported",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the text holds it first",
+      "answers_check": ""
+    }
+  ]
+}

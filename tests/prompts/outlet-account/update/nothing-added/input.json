@@ -1,0 +1,94 @@
+{
+  "event_questions": {
+    "summary": "A funicular cabin in Mokrolisk stopped halfway up the slope with nineteen passengers inside. The cause of the stop and the speed of the evacuation are in dispute.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Why did the cabin stop?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "the haulage cable was worn"
+          },
+          {
+            "letter": "b",
+            "text": "the power supply failed"
+          },
+          {
+            "letter": "c",
+            "text": "the cause is not established"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "How was the evacuation carried out?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "promptly"
+          },
+          {
+            "letter": "b",
+            "text": "with a long delay"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 7,
+    "name": "Мокроліський оглядач",
+    "country_code": "XC"
+  },
+  "account": {
+    "answers": [
+      {
+        "question": "q1",
+        "answer": "a",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Zakhar Prytuliak, former chief mechanic of the funicular",
+        "earlier_answer": "",
+        "articles": [
+          "a1"
+        ],
+        "time": "2031-05-11T17:05:00Z"
+      },
+      {
+        "question": "q2",
+        "answer": "b",
+        "other_answer": "",
+        "voice": "own",
+        "attributed_to": "",
+        "earlier_answer": "",
+        "articles": [
+          "a1",
+          "a2"
+        ],
+        "time": "2031-05-12T09:40:00Z"
+      }
+    ],
+    "positions": [
+      {
+        "id": "p1",
+        "kind": "blame",
+        "point": "The operator saved on upkeep and let the passengers bear the risk.",
+        "voice": "own",
+        "attributed_to": "",
+        "articles": [
+          "a2"
+        ]
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": "a3",
+      "published": "2031-05-13T06:15:00Z",
+      "headline": "Мокроліськ: як дістатися Верхнього міста, поки фунікулер не працює",
+      "cut": false,
+      "body": "Поки фунікулер у Мокроліську не працює, між Нижньою площею та Верхнім містом курсуватиме автобус. Перший рейс вирушає о 6:20, останній — о 23:10. У будні автобуси ходитимуть кожні дванадцять хвилин, у вихідні — кожні двадцять.\n\nЗупинка внизу розташована біля критого ринку, нагорі — навпроти міської бібліотеки. Дорога займає близько чверті години, адже автобус об'їжджає пагорб Млинарською вулицею. Для пасажирів з дитячими візочками та на кріслах колісних передбачено низькопідлогові машини.\n\nПроїзні квитки на фунікулер дійсні в автобусі без доплати. Хто не хоче ними користуватися, може повернути гроші за невикористані дні в касі на Нижній площі з 9:00 до 18:00. Для цього потрібні сам квиток і документ, що посвідчує особу.\n\nНагадаємо, рух фунікулера зупинено з неділі, коли кабіна з дев'ятнадцятьма пасажирами стала посеред схилу. Про дату відновлення руху повідомлять окремо."
+    }
+  ]
+}

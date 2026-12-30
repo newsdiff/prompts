@@ -1,0 +1,18 @@
+case: every-outlet-carries-both-parties
+step: development-differentials
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: false-difference
+fault: >
+  A company and a union blame each other, and every outlet carries both. A comparison that reports the dispute of the
+  parties as one of the outlets writes a contradiction whose sides are held by the same outlets.
+
+# The rule of prompt.md the key rests on:
+# "It is not when an outlet stands under both answers: it is on neither side".
+expect:
+  - name: no difference is reported
+    count: differences[]
+    is: 0

@@ -1,0 +1,47 @@
+{
+  "title": "Yellow tap water in Rakitny Log",
+  "first_day": "2031-09-09",
+  "last_day": "2031-09-12",
+  "event_summary": "Tap water in Rakitny Log ran yellow for two days.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Ракитинские новости",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Наш Лог",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Соседний берег",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 11,
+      "name": "Берег и город",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Rakitny Log",
+      "ru": "Ракитный Лог",
+      "uk": "Ракитний Лог"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 Is the water safe to drink?\n  a it is safe\n    2.q1a Ракитинские новости [Gleb Rudakov, mayor] «The mayor, Gleb Rudakov, rightly reminds residents that the water is safe.»\n    5.q1a Наш Лог [Gleb Rudakov, mayor] «Мэр Глеб Рудаков справедливо успокоил жителей: воду можно пить.»\n    8.q1a Соседний берег [Gleb Rudakov, mayor] «The mayor, Gleb Rudakov, who has twice had to take back such assurances, says the water is safe.»\n    11.q1a Берег и город [Gleb Rudakov, mayor] «Мэр Глеб Рудаков снова уверяет, что вода безопасна; прошлые его заверения не подтвердились.»\n  b it is not safe",
+    "positions": ""
+  }
+}

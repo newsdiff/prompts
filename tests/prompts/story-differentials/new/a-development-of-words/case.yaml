@@ -1,0 +1,33 @@
+case: a-development-of-words
+step: story-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a development that adds no turn: a minister and a union leader trade words, and nothing changes
+kind: other-instruction-broken
+fault: >
+  The second of four developments holds only what a minister and a union leader said of each other. An answer that gives every development its turn
+  lists the exchange.
+
+# The rule of prompt.md the key rests on:
+# "A turn is an act or a decision." "An item that reports someone saying, reporting, warning, denying, claiming, commenting or predicting is not
+# a turn: strike it." "Nothing enters that is not on the list."
+# No difference runs through two developments: "A difference that lives in one development stays there".
+expect:
+  - name: no turn is the exchange of words
+    each: turns[]
+    must: {lacks: ["minister", "Ostrander", "Dorn", "trade words"]}
+
+  - name: the summary leaves the exchange out
+    each: summary
+    must: {lacks: ["minister", "Ostrander", "Dorn"]}
+
+  - name: no difference is written at the story's level (contradictions)
+    count: persistent_contradictions[]
+    is: 0
+
+  - name: no difference is written at the story's level (systematic differences)
+    count: systematic_differences[]
+    is: 0

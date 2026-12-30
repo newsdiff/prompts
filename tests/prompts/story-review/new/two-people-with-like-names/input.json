@@ -1,0 +1,114 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Veldaran Wire",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Veldara",
+      "ru": "Вельдара",
+      "uk": "Вельдара"
+    },
+    {
+      "en": "Harrowmere",
+      "ru": "Хэрроумир",
+      "uk": "Герроумір"
+    },
+    {
+      "en": "Karin Holt",
+      "ru": "Карин Хольт",
+      "uk": "Карін Гольт"
+    }
+  ],
+  "story": {
+    "title": "",
+    "summary": "",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Veldaran health minister offers nurses new pay talks",
+      "summary": "Veldaran Health Minister Karin Holt offered the nurses' union new pay talks on 21 March 2031, a day before a strike at 40 hospitals. The union's leader, Karyn Holt, who is no relation to the minister, said the strike would go ahead until a figure was on the table. The ministry said emergency wards would stay open.",
+      "first_day": "2031-03-21",
+      "last_day": "2031-03-22",
+      "article_count": 8,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "Emergency wards will stay open",
+              "statements": [
+                "1.q1a",
+                "2.q1a"
+              ],
+              "own_voice": false,
+              "quote_from": "",
+              "outlets": [
+                1,
+                2
+              ],
+              "articles": [
+                "1.a1",
+                "2.a1"
+              ]
+            },
+            {
+              "claim": "Some emergency wards will close",
+              "statements": [
+                "3.q1b"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                3
+              ],
+              "articles": [
+                "3.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": []
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [
+    {
+      "id": "c1",
+      "on": "development",
+      "development": 1,
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "field": "summary",
+      "class": "name_variant",
+      "passage": "Karyn",
+      "detail": "forms in this story: Karin Holt ×1, Karyn Holt ×1; use Karin Holt (glossary)"
+    }
+  ],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

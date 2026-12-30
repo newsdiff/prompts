@@ -1,0 +1,54 @@
+{
+  "title": "Trams stand still at Selnych",
+  "summary": "Trams stood still at Selnych for a day after talks between the tram company and its union broke down.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Обрії Сельнича",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Сельницька площа",
+      "country_code": "XA"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Why the talks broke down",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The talks broke down over pay",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "attributed",
+              "attributed_to": "the mediator",
+              "quote": "Переговори зірвалися через оплату, сказав посередник.",
+              "english": "The talks broke down over pay, the mediator said."
+            }
+          ]
+        },
+        {
+          "claim": "The talks broke down over the timetable",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "3.q1b",
+              "outlet": 3,
+              "voice": "attributed",
+              "attributed_to": "the transport minister",
+              "quote": "Переговори зірвалися через розклад руху, повідомив міністр транспорту.",
+              "english": "The talks broke down over the timetable, the transport minister said."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

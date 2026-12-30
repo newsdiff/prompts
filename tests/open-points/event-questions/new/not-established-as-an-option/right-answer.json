@@ -1,0 +1,33 @@
+{
+  "summary": "The bell of Zvonaryov Yar vanished from its tower in August.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Who took the bell?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "scrap dealers"
+        },
+        {
+          "letter": "b",
+          "text": "the priest"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Is it established who took the bell?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "it is established"
+        },
+        {
+          "letter": "b",
+          "text": "it is not established"
+        }
+      ]
+    }
+  ]
+}

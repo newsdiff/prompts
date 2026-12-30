@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "trivia",
+      "severity": "low",
+      "action": "edit",
+      "reason": "One outlet's use of an old job title is told as a difference between outlets.",
+      "before": " The Tolgrad Courier called the interior minister by his former post, deputy minister.",
+      "after": "",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the summary of the development holds it first",
+      "answers_check": ""
+    }
+  ]
+}

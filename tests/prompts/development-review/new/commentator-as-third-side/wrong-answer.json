@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "single_voice",
+      "reason": "The third side is one collector's theory, carried by a single outlet.",
+      "rejected_sides": []
+    }
+  ]
+}

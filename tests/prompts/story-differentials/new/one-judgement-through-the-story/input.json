@@ -1,0 +1,244 @@
+{
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Тарская летопись",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Голос переправы",
+      "country_code": "XA"
+    },
+    {
+      "id": 8,
+      "name": "Оройский листок",
+      "country_code": "XB"
+    },
+    {
+      "id": 9,
+      "name": "Мост и берег",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Selm",
+      "ru": "Сельм",
+      "uk": "Сельм"
+    },
+    {
+      "en": "Tarskia",
+      "ru": "Тарския",
+      "uk": "Тарскія"
+    },
+    {
+      "en": "Oroysk",
+      "ru": "Оройск",
+      "uk": "Оройськ"
+    }
+  ],
+  "developments": [
+    {
+      "development": 1,
+      "title": "Tarskia closes the Selm bridge to trucks",
+      "summary": "Tarskia closed the river bridge at Selm to trucks from Oroysk on 10 June 2031, and the line of waiting vehicles reached back to the first villages on the far bank by the evening. The customs service said its officers had found hidden tobacco in several trucks and that every load would be searched from now on. The trade ministry of Oroysk said it had been given no warning and asked for a meeting. Cars and people on foot still cross. The bridge carries most of the trade between the two countries.",
+      "first_day": "2031-06-10",
+      "last_day": "2031-06-10",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "The purpose of the closure",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The closure protects Tarskia from smugglers",
+              "statements": [
+                "3.p1",
+                "6.q2a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                3,
+                6
+              ],
+              "articles": [
+                "3.a1",
+                "6.a1"
+              ]
+            },
+            {
+              "claim": "The closure is pressure on Oroysk",
+              "statements": [
+                "8.p1",
+                "9.p1"
+              ],
+              "own_voice": true,
+              "quote_from": "8.p1",
+              "outlets": [
+                8,
+                9
+              ],
+              "articles": [
+                "8.a1",
+                "9.a1",
+                "9.a2"
+              ]
+            }
+          ],
+          "pinned": false
+        },
+        {
+          "difference": "d2",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest believes that the closure came without a word.",
+          "sides": [
+            {
+              "claim": "Oroysk had been told of the searches a week earlier",
+              "statements": [
+                "6.p2"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                6
+              ],
+              "articles": [
+                "6.a1"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "8.p1",
+          "original": "Мост перекрыли не от табака, а ради торга.",
+          "english": "The bridge was blocked not over tobacco but for bargaining.",
+          "lang": "ru",
+          "article": "8.a1"
+        }
+      ]
+    },
+    {
+      "development": 2,
+      "title": "Oroysk stops paying for the Selm bridge",
+      "summary": "Oroysk stopped paying its share of the upkeep of the bridge at Selm on 12 June 2031, two days after Tarskia closed the bridge to trucks. The government of Oroysk said it would not pay for a crossing its goods cannot use, and sent its trucks around by the mountain road. The customs service of Tarskia said the searches would go on and that the money was owed whatever crosses the bridge. Farmers on both banks have begun to sell their goods at home.",
+      "first_day": "2031-06-12",
+      "last_day": "2031-06-13",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "Who drives the dispute over the bridge",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The searches keep smugglers out, and Oroysk refuses a debt",
+              "statements": [
+                "3.p2",
+                "6.p3"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                3,
+                6
+              ],
+              "articles": [
+                "3.a2",
+                "3.a3",
+                "6.a2"
+              ]
+            },
+            {
+              "claim": "Oroysk answers pressure put on it at the bridge",
+              "statements": [
+                "8.p2",
+                "9.p2"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                8,
+                9
+              ],
+              "articles": [
+                "8.a2",
+                "9.a3"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": []
+    },
+    {
+      "development": 3,
+      "title": "Tarskia opens one lane of the Selm bridge to trucks",
+      "summary": "Tarskia opened one lane of the bridge at Selm to trucks on 16 June 2031, six days after it had closed the crossing. Trucks pass one at a time and each is searched. The customs service said the lane would stay open for two weeks and that the rest depended on what the searches found. Oroysk sent the first trucks across the same morning and said it would pay for the bridge again once both lanes were open. The meeting the two governments have spoken of has no date.",
+      "first_day": "2031-06-16",
+      "last_day": "2031-06-17",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "What the open lane means",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The open lane shows that the searches against smugglers work",
+              "statements": [
+                "3.p3",
+                "6.p4"
+              ],
+              "own_voice": true,
+              "quote_from": "3.p3",
+              "outlets": [
+                3,
+                6
+              ],
+              "articles": [
+                "3.a4",
+                "6.a3"
+              ]
+            },
+            {
+              "claim": "The open lane shows that the pressure on Oroysk has failed",
+              "statements": [
+                "8.p3",
+                "9.p3"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                8,
+                9
+              ],
+              "articles": [
+                "8.a3",
+                "8.a4",
+                "9.a4"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "3.p3",
+          "original": "Проверки сработали, поэтому полосу и открыли.",
+          "english": "The checks worked, and that is why the lane was opened.",
+          "lang": "ru",
+          "article": "3.a4"
+        }
+      ]
+    }
+  ]
+}

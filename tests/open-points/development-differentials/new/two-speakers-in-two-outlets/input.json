@@ -1,0 +1,27 @@
+{
+  "title": "Pilots' strike at Dunmarrow",
+  "first_day": "2031-08-05",
+  "last_day": "2031-08-07",
+  "event_summary": "Harbour pilots at Dunmarrow are on strike.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Dunmarrow Shipping Sheet",
+      "country_code": "XA",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "The Skerry Observer-Mail",
+      "country_code": "XB",
+      "article_count": 4,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 Are ships entering the port?\n  a no ship is entering\n    3.q1a Dunmarrow Shipping Sheet [own] «No ship has come in since Tuesday.»\n    8.q1a The Skerry Observer-Mail [own] «The port stands empty.»\n  b some are entering",
+    "positions": "3.p1 Dunmarrow Shipping Sheet, blame [Hale Dorrit, harbour minister] The pilots are holding the port hostage. | «The pilots are holding the port hostage, said the minister, Hale Dorrit.»\n3.p2 Dunmarrow Shipping Sheet, reply [Ines Corrow, the pilots' spokeswoman] The ministry walked out of the talks. | «“It was the ministry that walked out,” said Ines Corrow for the pilots.»\n8.p1 The Skerry Observer-Mail, blame [Hale Dorrit, harbour minister] The pilots have taken the port hostage. | «Mr Dorrit, the minister, said the port had been taken hostage.»\n8.p2 The Skerry Observer-Mail, call [Rafe Tull, a pilots' delegate] The talks should go on under a mediator. | «“Give us a mediator and we will talk tonight,” said Rafe Tull, a pilots' delegate.»"
+  }
+}

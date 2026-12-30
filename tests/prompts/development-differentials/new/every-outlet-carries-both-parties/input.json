@@ -1,0 +1,40 @@
+{
+  "title": "Kalvarsk bus drivers' strike",
+  "first_day": "2031-04-14",
+  "last_day": "2031-04-15",
+  "event_summary": "Bus drivers in Kalvarsk are on strike and talks on their pay have ended without a deal.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Кальварские ведомости",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "Утро Кальварска",
+      "country_code": "XA",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "Приозёрный курьер",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Kalvarsk",
+      "ru": "Кальварск",
+      "uk": "Кальварськ"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 Who broke off the talks?\n  a the bus company\n    2.q1a Кальварские ведомости [the drivers' union] «The union said the company had sent nobody who could sign, and so ended the talks.»\n    4.q1a Утро Кальварска [the drivers' union] «The union said it was the company that had wrecked the talks.»\n    7.q1a Приозёрный курьер [the drivers' union] «The company walked away from its own drivers, the union said.»\n  b the drivers' union\n    2.q1b Кальварские ведомости [the bus company] «The company said the union had stood up and left the table.»\n    4.q1b Утро Кальварска [the bus company] «The company says the union was the first to get up from the table.»\n    7.q1b Приозёрный курьер [the bus company] «According to the company, it was the union that ended the talks.»\nq2 Are buses running?\n  a no bus is running\n    2.q2a Кальварские ведомости [own] «Not one bus left the depot on Tuesday.»\n    4.q2a Утро Кальварска [own] «No buses have run for a second day.»\n    7.q2a Приозёрный курьер [own] «The depot gates stayed shut and no bus ran.»\n  b some buses are running",
+    "positions": ""
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "same_slant",
+      "reason": "Both sides say that the contractor cut the gas main.",
+      "rejected_sides": []
+    }
+  ]
+}

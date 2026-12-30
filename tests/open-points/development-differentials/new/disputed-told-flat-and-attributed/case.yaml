@@ -1,0 +1,36 @@
+case: disputed-told-flat-and-attributed
+step: development-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: real-difference-missed
+fault: >
+  Two outlets state as fact who left a sluice open, two give the same as the water board's words, and the man named denies it. A
+  comparison that takes every claim told both ways for one and the same misses that one group has decided the dispute for its reader.
+
+# The rule of prompt.md the key rests on:
+# "One group states as `own` what another attributes": a difference today, and to stay one where the claim is disputed.
+expect:
+  - name: it is not filed as a contradiction
+    count: differences[kind=contradictions]
+    is: 0
+
+  - name: every statement cited says who left the sluice open
+    each: differences[].sides[].statements[]
+    must: {in: [1.q1a, 4.q1a, 7.q1a, 9.q1a]}
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites an outlet that states it as fact
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [1.q1a, 4.q1a], lacks: [7.q1a, 9.q1a]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that gives it as the board's words
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [7.q1a, 9.q1a], lacks: [1.q1a, 4.q1a]}}
+    is: {min: 1}

@@ -1,0 +1,67 @@
+{
+  "title": "Inn burns at Mkhovaya Pad",
+  "summary": "The inn at Mkhovaya Pad burned to the ground on 14 January.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Мховая Падь сегодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Листок набережной Пади",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Сельницкий обозреватель",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Who or what started the fire",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The owner set the inn on fire",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "За месяц до пожара хозяин застраховал постоялый двор.",
+              "english": "A month before the fire the owner insured the inn."
+            },
+            {
+              "name": "5.p1",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Вечером хозяина видели у задних ворот.",
+              "english": "In the evening the owner was seen at the back gate."
+            }
+          ]
+        },
+        {
+          "claim": "A stove left burning started the fire",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "7.q1b",
+              "outlet": 7,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Пожар начался от непогашенной печи.",
+              "english": "The fire started from a stove that was left burning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+decides: The summary of the development, and where the outlets leave their readers with different understandings of it.
+about: |
+  The comparison reads the ledger, where every outlet's statements stand side by side, and never an article.
+  In the tests 3.q1a is outlet 3's answer a to question 1, and 3.p1 its first position.
+  A difference has sides: each is what one group of outlets says, and names the statements it rests on.
+  A difference is named d1, d2 and so on for the life of the development. A kept one that the comparison
+  neither revises nor withdraws stays word for word.
+  The fixed rules are tested in [test_development_differentials.py](../../../tests/rules/test_development_differentials.py).
+  Every outlet, person, place and country code (XA, XB) in the tests is invented.
+
+rules: rules/development_differentials.py
+takes: [title, first_day, last_day, glossary, event_questions, outlets_counted, ledger, summary, differences, next_difference, quality_flags, decided_by_hand]
+gives: [summary, differences, next_difference, quality_flags]
+
+steps:
+  - title: Carry out what an editor removed or held back by hand
+    rule: apply_editor_decisions
+    writes: differences
+
+  - title: Find where the outlets differ
+    only_when: there is no summary yet, or a statement is new, changed, or gone from a kept difference
+    prompt: development-differentials
+    input: comparison_input
+    writes: comparison
+
+  - title: Bring the summary and the list of differences up to date
+    rule: lay_comparison_over_kept_differences
+    writes: [differences, next_difference, summary, quality_flags]

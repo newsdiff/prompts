@@ -1,0 +1,41 @@
+{
+  "title": "Fish die in the Tarnwick reservoir",
+  "first_day": "2031-06-06",
+  "last_day": "2031-06-08",
+  "event_summary": "Thousands of fish died in the Tarnwick reservoir after a chemical spilled into it.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Tarnwick Angler and News",
+      "country_code": "XA",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "The Reservoir Road Post",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Corve Morning Paper",
+      "country_code": "XB",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 10,
+      "name": "Corve Valley Star",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 What killed the fish?\n  a a chemical that spilled from the paper mill\n    1.q1a Tarnwick Angler and News [own] «A chemical from the paper mill killed the fish.»\n    4.q1a The Reservoir Road Post [own] «The spill came from the paper mill.»\n    8.q1a Corve Morning Paper [own] «The paper mill's chemical wiped out the fish.»\n    10.q1a Corve Valley Star [own] «What killed them was a chemical that ran from the paper mill.»\n  b a lack of oxygen in warm water\nq2 Had the mill reported the spill?\n  a it had reported it the night before\n    1.q2a Tarnwick Angler and News [own] «The mill had rung the water board the night before, and nobody came.»\n    4.q2a The Reservoir Road Post [own] «The night before, the mill reported the spill; no one was sent.»\n  b it had not reported it\n  silent: 8 Corve Morning Paper\n  silent: 10 Corve Valley Star",
+    "positions": ""
+  }
+}

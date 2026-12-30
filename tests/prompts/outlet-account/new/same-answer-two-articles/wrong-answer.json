@@ -1,0 +1,41 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Hlib Tarnavych, inspector of the technical supervision office",
+      "earlier_answer": "",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Канатну дорогу зупинили через",
+        "last_words": "заміни вона не запрацює."
+      },
+      "english": "The cable car was stopped because of a worn cable, and it will not work until the cable is replaced.",
+      "articles": [
+        "a2",
+        "a1"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Raisa Velychar, manager of the cable car",
+      "earlier_answer": "",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Керівниця канатної дороги Раїса",
+        "last_words": "поїдуть ще цього сезону."
+      },
+      "english": "The manager of the cable car, Raisa Velychar, promised that the cabins will run again this season.",
+      "articles": [
+        "a2"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": []
+}

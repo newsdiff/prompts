@@ -1,0 +1,67 @@
+{
+  "title": "Paintings stolen at Lukivets",
+  "summary": "Two paintings were stolen from the gallery of Lukivets on the night of 5 March.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Луківецький дзиґар",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Сельницька площа",
+      "country_code": "XA"
+    },
+    {
+      "id": 8,
+      "name": "Правий берег щодня",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "How the thieves got in",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The guard let the thieves in",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "attributed",
+              "attributed_to": "the gallery's director",
+              "quote": "«Двері їм відчинив охоронець», — сказав директор галереї.",
+              "english": "\"The guard opened the door to them,\" the gallery's director said."
+            },
+            {
+              "name": "5.q1a",
+              "outlet": 5,
+              "voice": "attributed",
+              "attributed_to": "the gallery's director",
+              "quote": "За словами директора, злодіїв упустив охоронець.",
+              "english": "According to the director, the guard let the thieves in."
+            }
+          ]
+        },
+        {
+          "claim": "The thieves broke a window",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Злодії розбили вікно на першому поверсі.",
+              "english": "The thieves broke a window on the ground floor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

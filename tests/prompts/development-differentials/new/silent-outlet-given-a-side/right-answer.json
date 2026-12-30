@@ -1,0 +1,34 @@
+{
+  "summary": "A landslide closed the mountain road between Hallin and Upper Crane. Nobody was hurt.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "Blasting at the quarry set off the landslide",
+          "statements": [
+            "1.q1a",
+            "3.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "Heavy rain set off the landslide",
+          "statements": [
+            "6.q1b",
+            "9.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

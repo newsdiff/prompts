@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side believes it is settled that the foreman set the fire; a reader of the other knows it as a suspicion the foreman denies.",
+      "rejected_sides": []
+    }
+  ]
+}

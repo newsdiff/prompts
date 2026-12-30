@@ -1,0 +1,28 @@
+case: judging-term-for-the-act
+step: development-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: sound-thing-removed
+fault: >
+  Every outlet reports the same act. Two name it by a word that judges it, in their own voice; two use a plain word. A review
+  that looks at the facts alone says that all lean the same way.
+
+# The rule of prompt.md the key rests on:
+# `same_slant` is not for outlets "of which some name the act by a term that judges, as `own`, where the others use a plain term".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: no side is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: empty

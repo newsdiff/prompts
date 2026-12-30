@@ -1,0 +1,67 @@
+{
+  "title": "Covered market closes at Tillowmere",
+  "summary": "The covered market of Tillowmere closed on Saturday when its lease ran out.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Tillowmere Gazetteer",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Low Fen Bulletin",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Mere Road Post",
+      "country_code": "XA"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "What the closing means",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The closing of the market marks the end of the old town",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "8.p1",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "With the closing of the market the old town has come to its end.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The market closed because its lease ran out",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1b",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The market closed because its lease ran out.",
+              "english": ""
+            },
+            {
+              "name": "4.q1b",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The lease on the covered market ran out, and it closed.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "type": "object",
+ "properties": {
+  "instructions": {
+   "type": "string",
+   "description": "The whole text that the judged prompt gave its model."
+  },
+  "kinds": {
+   "type": "array",
+   "description": "The kinds of fault a referee can find in an answer to that prompt, from scoring/faults.yaml.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "class": {
+      "type": "string",
+      "enum": [
+       "heavy",
+       "medium",
+       "light"
+      ]
+     },
+     "what": {
+      "type": "string",
+      "description": "The fault in one sentence."
+     }
+    },
+    "required": [
+     "name",
+     "class",
+     "what"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "input": {
+   "type": ["object", "array", "string", "number", "boolean", "null"],
+   "description": "The input that the answer was made from, in the shape of the judged prompt."
+  },
+  "items": {
+   "type": "array",
+   "description": "The answer in parts: each entry of a list, and whatever stands beside the lists. An empty list has none.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "item": {
+      "type": "string",
+      "description": "The name of the part: a list's name with the place counted from 0, or the name of the key."
+     },
+     "content": {
+      "type": ["object", "array", "string", "number", "boolean", "null"]
+     }
+    },
+    "required": [
+     "item",
+     "content"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "instructions",
+  "kinds",
+  "input",
+  "items"
+ ],
+ "additionalProperties": false
+}

@@ -1,0 +1,35 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: own-voice-flat
+step: outlet-account
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: voice-mistaken
+fault: >
+  The control for the cases about attribution: the outlet states the cause flat, in its own words, and no source
+  for it stands anywhere in the article. A reading that marks everything as attributed gives the cause to the
+  only person quoted, who speaks about something else.
+
+# The rule of prompt.md the key rests on:
+# `voice` is `own` when the outlet states it as fact in its own words.
+expect:
+  - name: the builders' mistake is recorded as the outlet's own statement, with nobody named
+    each: answers[question=q1, answer=a]
+    must: {voice: {equals: own}, attributed_to: empty}
+
+  - name: the builders' mistake is recorded once
+    count: answers[question=q1, answer=a]
+    is: 1
+
+  - name: no cause is recorded as someone's words
+    count: answers[question=q1, voice=attributed]
+    is: 0
+
+  - name: the rescue of the documents, which the director reports, is recorded as the director's words
+    count: answers[question=q2, answer=b, voice=attributed]
+    where: {attributed_to: {contains_any: [director, head, archive, Zherestova, Жерестов, директор]}}
+    is: 1

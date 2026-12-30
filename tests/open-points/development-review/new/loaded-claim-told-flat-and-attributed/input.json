@@ -1,0 +1,80 @@
+{
+  "title": "Pension money pays for roads at Carrick Dene",
+  "summary": "The council of Carrick Dene moved two million from its pension fund to road repairs.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Carrick Dene Weekly",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Dene Valley Star",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "The Osterwyn Reporter",
+      "country_code": "XB"
+    },
+    {
+      "id": 6,
+      "name": "Low Fen Bulletin",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "How the council's act is judged",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The council plundered the pension fund",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.p1",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The council has plundered the pension fund.",
+              "english": ""
+            },
+            {
+              "name": "5.p1",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The pension fund was plundered by the council.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The opposition says the council plundered the pension fund",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "2.p1",
+              "outlet": 2,
+              "voice": "attributed",
+              "attributed_to": "the opposition",
+              "quote": "The council has plundered the pension fund, the opposition said.",
+              "english": ""
+            },
+            {
+              "name": "6.p1",
+              "outlet": 6,
+              "voice": "attributed",
+              "attributed_to": "the opposition",
+              "quote": "The opposition says the council plundered the pension fund.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

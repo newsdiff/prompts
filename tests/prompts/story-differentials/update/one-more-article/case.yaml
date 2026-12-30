@@ -1,0 +1,36 @@
+case: one-more-article
+step: story-differentials
+form: update
+data: invented
+language: uk
+input: input.json
+
+# Tests: an update that must leave every published text alone: a development gained an article and says nothing new
+kind: published-wording-changed
+fault: >
+  One development gained an article that repeats what is known; the other is untouched. An answer that writes the story anew changes sentences that
+  readers have and that were translated.
+
+# The rule of prompt.md the key rests on:
+# "Any other sentence about `grown` or `unchanged` developments only is never in question." "Keep every sentence that is not in question, word for
+# word."
+expect:
+  - name: the title is the published one
+    each: title
+    must: {in: input.published.title}
+
+  - name: the summary is the published one, to the letter
+    each: summary
+    must: {in: input.published.summary}
+
+  - name: the published contradiction keeps its words
+    each: persistent_contradictions[]
+    must: {note: {in: 'input.published.persistent_contradictions[].note'}}
+
+  - name: it is still there, and no other
+    count: persistent_contradictions[]
+    is: 1
+
+  - name: no systematic difference is added
+    count: systematic_differences[]
+    is: 0

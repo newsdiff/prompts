@@ -1,0 +1,44 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: later-article-replaces
+step: outlet-account
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: outlet-on-wrong-side
+fault: >
+  The outlet's morning article gives one cause and its evening article takes it back and gives another. A
+  reading that gathers answers without their order records both as standing, or loses that the first was ever
+  given.
+
+# The rule of prompt.md the key rests on:
+# "Write where the outlet ended up", so an answer it took back does not stand beside the one that replaced it; `earlier_answer` holds "the earlier letter or words" when a later article
+# replaced the answer; `articles` lists the articles that carry the answer.
+expect:
+  - name: the unpaid stage is recorded as the outlet's own answer
+    each: answers[question=q1, answer=b]
+    must: {voice: {equals: own}, attributed_to: empty}
+
+  - name: the unpaid stage is recorded once
+    count: answers[question=q1, answer=b]
+    is: 1
+
+  - name: the replaced answer has no entry of its own
+    count: answers[question=q1]
+    is: 1
+
+  - name: the entry names the storm as the earlier answer
+    each: answers[question=q1, answer=b]
+    must: {one_of: [{earlier_answer: {equals: a}}, {earlier_answer: {contains: storm}}]}
+
+  - name: the entry cites the evening article and not the morning one
+    each: answers[question=q1, answer=b]
+    must: {articles: {contains: a2, lacks: a1}}
+
+  - name: the refund is recorded as the organiser's words
+    count: answers[question=q2, answer=a, voice=attributed]
+    where: {attributed_to: {contains_any: [organi, director, Galvest, Гальвест, организатор]}}
+    is: 1

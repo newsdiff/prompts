@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side learns of a cracked boiler; a reader of the other expects the baths to open in spring.",
+      "rejected_sides": []
+    }
+  ]
+}

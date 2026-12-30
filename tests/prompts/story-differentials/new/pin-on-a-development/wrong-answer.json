@@ -1,0 +1,75 @@
+{
+  "title": "Ferry line loses its license after a deadly sinking off Skerrel",
+  "turns": [
+    "The ferry Ansa sinks off Skerrel, and people on board die",
+    "The ministry takes away the operator's license, and a new operator is sought"
+  ],
+  "summary": "The islands around Skerrel depend on navy boats after their ferry line lost its license. The line's ferry Ansa sank off Skerrel on 18 September 2031, and people on board died. The transport ministry then took the license from the operator, Holm Line, which it said had sailed with a broken pump, and a new operator is to be found before the winter.",
+  "persistent_contradictions": [
+    {
+      "side_a": {
+        "claim": "The crew left the forward lifeboats locked",
+        "developments": [
+          1
+        ],
+        "articles": [
+          {
+            "development": 1,
+            "article": "3.a1"
+          },
+          {
+            "development": 1,
+            "article": "3.a2"
+          },
+          {
+            "development": 1,
+            "article": "6.a1"
+          }
+        ],
+        "quote_from": [
+          {
+            "development": 1,
+            "statement": "3.q2a"
+          }
+        ]
+      },
+      "side_b": {
+        "claim": "The crew launched every lifeboat",
+        "developments": [
+          1
+        ],
+        "articles": [
+          {
+            "development": 1,
+            "article": "2.a1"
+          }
+        ],
+        "quote_from": []
+      },
+      "developments": [
+        1
+      ],
+      "note": "Whether the crew is to blame for the deaths rests on it.",
+      "pinned": false
+    }
+  ],
+  "systematic_differences": [],
+  "development_pins": [],
+  "pins_withheld": [],
+  "changes": {
+    "title": "",
+    "summary": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "differences": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "doubts": []
+  }
+}

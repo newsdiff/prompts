@@ -1,0 +1,124 @@
+step: story-differentials
+
+tier: judgement
+reads_raw_articles: false   # it is given no article and no headline: only the developments' texts, their differences and
+                            # the single sentences those quote
+
+version: 3
+
+forms:                      # both forms are given the same text: prompt.md has the part on an update as a section of its own.
+                            # a change to the house style is a change to this prompt: see docs/running.md
+  new:
+    prompt: [newsdiff-writing/skills/house-style/SKILL.md, prompt.md]
+    input: input.new.json
+  update:
+    prompt: [newsdiff-writing/skills/house-style/SKILL.md, prompt.md]
+    input: input.update.json
+
+answer: output.json
+
+sealed_with: [texts.md]      # what a check by a rule sends the model
+
+# Every one sends the answer back: what fails one cannot be stored, or names what the story does not hold.
+# No check asks for a difference or a pin: an answer with none passes every one of them.
+checks:
+  - name: the story has one to five turns
+    on_fail: retry
+    count: turns[]
+    is: {min: 1, max: 5}
+
+  - name: at most one persistent contradiction is pinned
+    on_fail: retry
+    count: persistent_contradictions[pinned=true]
+    is: {max: 1}
+
+  - name: at most one systematic difference is pinned
+    on_fail: retry
+    count: systematic_differences[pinned=true]
+    is: {max: 1}
+
+  - name: a contradiction and a systematic difference are not both pinned
+    on_fail: retry
+    count: systematic_differences[pinned=true]
+    where:
+      pinned:
+        in: persistent_contradictions[].pinned
+    is: 0
+
+  - name: a development pin names a contradiction or a framing difference the development holds
+    on_fail: retry
+    each: development_pins[]
+    must:
+      difference:
+        in:
+          - input.developments[development={development}].differences[kind=contradictions].difference
+          - input.developments[development={development}].differences[kind=framing].difference
+
+  - name: a development's difference is pinned once
+    on_fail: retry
+    count: development_pins[]
+    per: [development, difference]
+    is: {max: 1}
+
+  - name: a quoted statement is one whose sentence the development holds
+    on_fail: retry
+    each:
+      - persistent_contradictions[].side_a.quote_from[]
+      - persistent_contradictions[].side_b.quote_from[]
+      - systematic_differences[].sides[].quote_from[]
+    must:
+      development:
+        in: input.developments[].development
+      statement:              # not one only the published story quotes: readers are no longer shown it
+        in: "input.developments[development={development}].quotations[].statement"
+
+  - name: a side is quoted once at most
+    on_fail: retry
+    each:
+      - persistent_contradictions[].side_a
+      - persistent_contradictions[].side_b
+      - systematic_differences[].sides[]
+    must: {count: 'item.quote_from[]', is: {max: 1}}
+
+  - name: a systematic difference has at least two sides
+    on_fail: retry
+    each: systematic_differences[]
+    must: {count: 'item.sides[]', is: {min: 2}}
+
+  - name: every side names its articles and its developments
+    on_fail: retry
+    each:
+      - persistent_contradictions[].side_a
+      - persistent_contradictions[].side_b
+      - systematic_differences[].sides[]
+    must: {articles: not_empty, developments: not_empty}
+
+  - name: a contradiction names its developments
+    on_fail: retry
+    each: persistent_contradictions[]
+    must: {developments: not_empty}
+
+  - name: every development named is one the story holds
+    on_fail: retry
+    each:
+      - persistent_contradictions[].developments[]
+      - persistent_contradictions[].side_a.developments[]
+      - persistent_contradictions[].side_b.developments[]
+      - systematic_differences[].sides[].developments[]
+    must: {in: 'input.developments[].development'}
+
+  - name: a quoted sentence is from an article its side names
+    on_fail: retry
+    rule: sentences_are_of_their_sides
+
+  - name: an article of a side is one a difference of that development rests on
+    on_fail: retry
+    each:
+      - persistent_contradictions[].side_a.articles[]
+      - persistent_contradictions[].side_b.articles[]
+      - systematic_differences[].sides[].articles[]
+    must:
+      development:
+        in: input.developments[].development
+      article:
+        in: "input.developments[development={development}].differences[].sides[].articles"

@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "different_questions",
+      "reason": "One side speaks of the pupils' safety and the other of the value of the land.",
+      "rejected_sides": []
+    }
+  ]
+}

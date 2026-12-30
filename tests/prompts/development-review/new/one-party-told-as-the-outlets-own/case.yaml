@@ -1,0 +1,29 @@
+case: one-party-told-as-the-outlets-own
+step: development-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: sound-thing-removed
+fault: >
+  A mill and the anglers downstream dispute what killed the fish. Two outlets state the anglers' charge as their own; two carry
+  the mill's denial. A review that sees two parties in the news calls it their dispute.
+
+# The rule of prompt.md the key rests on:
+# `relayed_dispute` is not when "one group of outlets … states a party's word as its own: its reader hears one party, and that is
+# the outlets' choice".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: no side is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: empty

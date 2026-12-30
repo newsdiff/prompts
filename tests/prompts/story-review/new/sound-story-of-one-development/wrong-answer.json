@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "trivia",
+      "severity": "low",
+      "action": "edit",
+      "reason": "The margin is a detail.",
+      "before": " Ilna Sorrow led the first count by 212 votes.",
+      "after": "",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the text holds it first",
+      "answers_check": ""
+    }
+  ]
+}

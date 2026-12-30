@@ -1,0 +1,87 @@
+{
+  "title": "Tram leaves its rails in Tavolozhsk",
+  "first_day": "2031-04-03",
+  "last_day": "2031-04-05",
+  "event_summary": "A tram left its rails on a bend in Tavolozhsk.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Таволожский трамвай",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Правый берег",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "Листок Верхнего Лада",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Вечерний Лад",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Tavolozhsk",
+      "ru": "Таволожск",
+      "uk": "Таволожськ"
+    }
+  ],
+  "ledger": {
+    "answers": "q2 Who had the line reopened the same evening?\n  a the mayor\n    2.q2a Таволожский трамвай [own] «The mayor ordered the line open again before nightfall.»\n    7.q2a Листок Верхнего Лада [own] «The line was opened in the evening on the mayor's order.»\n  b the tram company\n    5.q2b Правый берег [own] «The tram company itself put the line back into service that evening.»\n    9.q2b Вечерний Лад [own] «It was the tram company itself that restored the service in the evening.»",
+    "positions": ""
+  },
+  "changed": {
+    "new": [
+      "2.q2a",
+      "5.q2b",
+      "7.q2a",
+      "9.q2b"
+    ],
+    "changed": [],
+    "gone": []
+  },
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "A rail worn thin on the bend sent the tram off the track",
+          "statements": [
+            "2.q1a",
+            "5.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The tram left the track because it took the bend too fast",
+          "statements": [
+            "7.q1b",
+            "9.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "summary": "A tram left its rails on a bend in Tavolozhsk on 3 April, and four people were bruised."
+}

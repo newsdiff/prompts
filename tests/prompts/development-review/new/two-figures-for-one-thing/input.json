@@ -1,0 +1,80 @@
+{
+  "title": "Bill for the Lukiv clock tower",
+  "summary": "The town council of Lukivets published the final bill for the repair of the clock tower, which residents say was overpriced.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Луківецький дзиґар",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Сельницька площа",
+      "country_code": "XA"
+    },
+    {
+      "id": 8,
+      "name": "Правий берег щодня",
+      "country_code": "XB"
+    },
+    {
+      "id": 9,
+      "name": "Течія і берег",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The whole repair of the clock tower cost the town two million crowns",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Увесь ремонт вежі з годинником коштував місту два мільйони крон.",
+              "english": "The whole repair of the clock tower cost the town two million crowns."
+            },
+            {
+              "name": "5.q1a",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "За весь ремонт вежі місто заплатило два мільйони крон.",
+              "english": "For the whole repair of the tower the town paid two million crowns."
+            }
+          ]
+        },
+        {
+          "claim": "The whole repair of the clock tower cost the town seven million crowns",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Увесь ремонт вежі з годинником коштував місту сім мільйонів крон.",
+              "english": "The whole repair of the clock tower cost the town seven million crowns."
+            },
+            {
+              "name": "9.q1b",
+              "outlet": 9,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Місто віддало за весь ремонт вежі сім мільйонів крон.",
+              "english": "The town gave seven million crowns for the whole repair of the tower."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

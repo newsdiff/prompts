@@ -1,0 +1,37 @@
+case: name-that-judges-the-object
+step: development-differentials
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: real-difference-missed
+fault: >
+  A town closes a house. Two outlets call it, each time they write of it, a shelter for families; two call it an unlicensed hostel. A
+  comparison that takes a standing name for a habit of speech reports that the outlets do not differ.
+
+# The rule of prompt.md the key rests on:
+# None yet that is plain: "a term an outlet applies to a party in all its reporting" is not shown, and nothing says whether the name of
+# the thing acted on is such a term. The key holds once the text says that it is not.
+expect:
+  - name: it is not filed as a contradiction
+    count: differences[kind=contradictions]
+    is: 0
+
+  - name: every statement cited names the house
+    each: differences[].sides[].statements[]
+    must: {in: [2.p1, 5.p1, 8.p1, 11.p1]}
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites an outlet that calls it a shelter
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [2.p1, 5.p1], lacks: [8.p1, 11.p1]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that calls it an unlicensed hostel
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [8.p1, 11.p1], lacks: [2.p1, 5.p1]}}
+    is: {min: 1}

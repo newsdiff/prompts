@@ -1,0 +1,26 @@
+case: fault-in-a-development-out-of-scope
+step: story-review
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a fault that is there, in a development out of scope: it is not corrected.
+kind: sound-thing-removed
+fault: >
+  The title of a development reviewed before states a cause that its own summary leaves open. The story and the development in scope do not repeat it.
+
+# The rule of prompt.md the key rests on:
+# Rules, 6: "Do not edit `in_scope: false` developments or siblings, even when the fault is theirs."
+expect:
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

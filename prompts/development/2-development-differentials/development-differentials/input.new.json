@@ -1,0 +1,52 @@
+{
+ "type": "object",
+ "properties": {
+  "title": {
+   "type": "string",
+   "description": "The development's title."
+  },
+  "first_day": {
+   "type": "string",
+   "description": "The first day its articles were published, YYYY-MM-DD."
+  },
+  "last_day": {
+   "type": "string",
+   "description": "The last such day."
+  },
+  "event_summary": {
+   "type": "string",
+   "description": "The questions step's short summary of the event."
+  },
+  "outlets": {"$ref": "prompts/development/records.json#/properties/outlets_counted"},
+  "glossary": {"$ref": "prompts/development/records.json#/properties/glossary"},
+  "ledger": {
+   "type": "object",
+   "description": "The outlets' statements side by side, as text laid out by ledger-layout.yaml.",
+   "properties": {
+    "answers": {
+     "type": "string",
+     "description": "Question by question."
+    },
+    "positions": {
+     "type": "string",
+     "description": "Outlet by outlet."
+    }
+   },
+   "required": [
+    "answers",
+    "positions"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "title",
+  "first_day",
+  "last_day",
+  "event_summary",
+  "outlets",
+  "glossary",
+  "ledger"
+ ],
+ "additionalProperties": false
+}

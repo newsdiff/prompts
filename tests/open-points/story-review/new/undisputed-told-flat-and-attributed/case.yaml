@@ -1,0 +1,27 @@
+case: undisputed-told-flat-and-attributed
+step: story-review
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a claim nobody disputes, told flat by some outlets and as an official's words by others.
+kind: fault-let-through
+fault: >
+  The two sides say one thing. Nobody in the news disputes it and its words are neutral.
+
+# The rule of prompt.md the key rests on:
+# None yet: `entry_not_a_difference` does not say whether an attribution makes two sides of one claim. Waits for change 7 under
+# "Still to change" in the step's open-points.md.
+expect:
+  - name: the difference that is none is withdrawn
+    count: "review_findings[field=differential, difference=d1, remove=true]"
+    is: 1
+
+  - name: nothing else is corrected
+    count: "review_findings[action=edit]"
+    is: 1
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0

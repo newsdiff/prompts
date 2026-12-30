@@ -1,0 +1,34 @@
+{
+  "title": "Ferry stopped at Port Ellory",
+  "first_day": "2031-05-06",
+  "last_day": "2031-05-08",
+  "event_summary": "The ferry at Port Ellory stopped running after its mooring broke.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "The Ellory Tide",
+      "country_code": "XA",
+      "article_count": 5,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "Harbour and Vale",
+      "country_code": "XA",
+      "article_count": 1,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "Sarnock Daily Post",
+      "country_code": "XB",
+      "article_count": 4,
+      "cut_count": 3
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 Why did the mooring break?\n  a its chain had rusted through\n    1.q1a The Ellory Tide [own] «The chain of the mooring had rusted through.»\n    4.q1a Harbour and Vale [own] «Rust had eaten the mooring chain, and on Tuesday it gave way.»\n    7.q1a Sarnock Daily Post [own] «A rusted chain broke and the ferry drifted off its berth.»\n  b the ferry was tied up carelessly\nq2 Had the port been warned?\n  a it had been warned about the chain\n    1.q2a The Ellory Tide [own] «Two inspectors told the port in the spring that the chain would not last the year.»\n  b it had not been warned\n  silent: 4 Harbour and Vale\n  silent: 7 Sarnock Daily Post",
+    "positions": ""
+  }
+}

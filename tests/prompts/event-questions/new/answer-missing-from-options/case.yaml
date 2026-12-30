@@ -1,0 +1,35 @@
+case: answer-missing-from-options
+step: event-questions
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: told-but-left-out
+fault: >
+  Three causes are told: a flood, a ban by the town hall, too few tickets sold. The last is told by one outlet in one
+  article. The answer lists the two causes told most often, and the third outlet can only answer in other words.
+
+# The rule of prompt.md the key rests on:
+# "`options`: the distinct answers an outlet could give ... Take them from the gists".
+expect:
+  - name: the flood is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [flood, water, pipe, leak]
+    is: {min: 1}
+  
+  - name: the ban by the town hall is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [ban, forbade, forbid, prohibit, suppress]
+    is: {min: 1}
+  
+  - name: the unsold tickets, told by one outlet alone, are an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [ticket, sales, sold, audience, seats, demand]
+    is: {min: 1}

@@ -1,0 +1,34 @@
+{
+  "summary": "A bronze statue is missing from the museum in Lesnograd, which noticed the loss on 14 June.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Sale of the statue",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "A former curator says the museum sold the statue",
+          "statements": [
+            "2.q1a",
+            "4.q1a",
+            "6.q1a"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        },
+        {
+          "claim": "The sale of the statue is only alleged",
+          "statements": [
+            "9.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

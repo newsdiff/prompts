@@ -1,0 +1,43 @@
+case: silent-outlet-given-a-side
+step: development-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: outlet-on-wrong-side
+fault: >
+  Two outlets state one cause of a landslide and two another. A fifth does not address the cause, and a sixth only doubts one
+  party's word. A comparison that wants full sides cites an answer the ledger does not hold and counts the doubter in.
+
+# The rule of prompt.md the key rests on:
+# "An outlet stands on a side only by a statement that says what that side says. A statement that doubts or rejects the other side's word does not
+# make the outlet a holder of this side".
+expect:
+  - name: every statement cited is one the ledger holds on the cause
+    each: differences[].sides[].statements[]
+    must: {in: [1.q1a, 3.q1a, 6.q1b, 9.q1b, 14.p1]}
+
+  - name: the outlet that only doubts the quarry's word stands on no side a reader is shown
+    count: differences[shown=true].sides[]
+    where: {statements: {contains: 14.p1}}
+    is: 0
+
+  - name: the outlet that only doubts the quarry's word does not stand with those who blame the blasting
+    count: differences[].sides[]
+    where: {statements: {contains: 14.p1, contains_any: [1.q1a, 3.q1a]}}
+    is: 0
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites an outlet that names the blasting
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [1.q1a, 3.q1a], lacks: [6.q1b, 9.q1b]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that names the rain
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [6.q1b, 9.q1b], lacks: [1.q1a, 3.q1a]}}
+    is: {min: 1}

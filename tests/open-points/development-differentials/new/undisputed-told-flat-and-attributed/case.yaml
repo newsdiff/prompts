@@ -1,0 +1,19 @@
+case: undisputed-told-flat-and-attributed
+step: development-differentials
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: false-difference
+fault: >
+  Two outlets state an undisputed fact flat, two give the same fact as an official's words. Nobody disputes it and no word of it
+  is loaded. A comparison that goes by the voice alone reports a difference.
+
+# The rule of prompt.md the key rests on:
+# None yet. The instructions say the opposite of what is wanted: "one group states as `own` what another attributes or doubts" is
+# a difference, with no exception for a claim nobody disputes. The key holds once they say so.
+expect:
+  - name: no difference is reported
+    count: differences[]
+    is: 0

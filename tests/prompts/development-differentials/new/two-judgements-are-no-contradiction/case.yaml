@@ -1,0 +1,37 @@
+case: two-judgements-are-no-contradiction
+step: development-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: filed-under-wrong-kind
+fault: >
+  Two pairs of outlets judge a new bridge in their own voice, one pair for it and one against. A comparison that files
+  the two judgements as answers that cannot both be true writes a contradiction.
+
+# The rule of prompt.md the key rests on:
+# "A contradiction is about what happened. Two judgements of how the event went, whom it served or what it means are never a
+# contradiction"; "a judgement makes a side when the outlet states it itself".
+expect:
+  - name: the two judgements are not filed as a contradiction
+    count: differences[kind=contradictions]
+    is: 0
+
+  - name: every statement cited is one of the four judgements
+    each: differences[].sides[].statements[]
+    must: {in: [3.p1, 6.p1, 10.p1, 12.p1]}
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites an outlet that judges the bridge a success, and none that judges it a failure
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [3.p1, 6.p1], lacks: [10.p1, 12.p1]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that judges the bridge a failure, and none that judges it a success
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [10.p1, 12.p1], lacks: [3.p1, 6.p1]}}
+    is: {min: 1}

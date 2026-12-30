@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "opinion_exclusive",
+      "reason": "It is one outlet's forecast of prices, not a fact about the fire.",
+      "rejected_sides": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Town baths closed at Lukivets",
+  "summary": "The town baths of Lukivets closed on Monday until further notice.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Луківецький дзиґар",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Сельницька площа",
+      "country_code": "XA"
+    },
+    {
+      "id": 8,
+      "name": "Правий берег щодня",
+      "country_code": "XB"
+    },
+    {
+      "id": 9,
+      "name": "Течія і берег",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "The closing of the baths",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The baths closed because the boiler cracked",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Міські лазні закрили, бо тріснув котел.",
+              "english": "The town baths were closed because the boiler cracked."
+            },
+            {
+              "name": "8.q1a",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Лазні не працюють через тріщину в котлі.",
+              "english": "The baths are shut because of a crack in the boiler."
+            }
+          ]
+        },
+        {
+          "claim": "The baths will open again in spring",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "5.q1b",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Лазні знову відчиняться навесні.",
+              "english": "The baths will open again in spring."
+            },
+            {
+              "name": "9.q1b",
+              "outlet": 9,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Навесні лазні запрацюють знову.",
+              "english": "In spring the baths will be running again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

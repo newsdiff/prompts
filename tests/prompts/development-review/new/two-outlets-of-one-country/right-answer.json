@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first outlet believes the company sent out a ferry it knew to be damaged; a reader of the second believes the captain left the wheel.",
+      "rejected_sides": []
+    }
+  ]
+}

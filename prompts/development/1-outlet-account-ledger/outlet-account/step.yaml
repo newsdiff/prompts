@@ -1,0 +1,115 @@
+step: outlet-account
+
+tier: extraction
+reads_raw_articles: true    # on real data the runner refuses a model that lineup.yaml bars from raw articles
+
+version: 6
+
+forms:                      # the model is given one form: the files in this order, then the input as compact JSON
+  new:
+    prompt: [prompt.md]
+    input: input.new.json
+  update:
+    prompt: [prompt.md]
+    input: input.update.json
+
+answer: output.json
+
+# Sent back: a fault that would stop the rules after this step, cost a statement its place in the ledger, or keep a rule
+# from knowing an answer the outlet has given before. Recorded: one that leaves the statement standing, with a source not
+# named or a sentence not found.
+checks:
+  - name: an answer names a question that was asked
+    on_fail: retry
+    each: answers[]
+    must:
+      question:
+        in: input.event_questions.questions[].id
+
+  - name: an answer holds either the letter of one of its question's options or an answer in other words, never both and never neither
+    on_fail: retry
+    each: answers[]
+    must:
+      one_of:
+        - answer:
+            in: input.event_questions.questions[id={question}].options[].letter
+          other_answer: empty
+        - answer: empty
+          other_answer: not_empty
+
+  - name: an outlet has at most one answer in other words to a question
+    on_fail: retry
+    count: answers[other_answer=not_empty]
+    per: question
+    is: {max: 1}
+
+  - name: a statement in the outlet's own voice names nobody
+    on_fail: retry
+    each:
+      - answers[voice=own]
+      - positions[voice=own]
+    must: {attributed_to: empty}
+
+  - name: an attributed statement says whose words it is
+    on_fail: record
+    each:
+      - answers[voice=attributed]
+      - positions[voice=attributed]
+    must: {attributed_to: not_empty}
+
+  - name: every article cited is one of the articles given, or one the kept account cites
+    on_fail: retry
+    each:
+      - answers[].articles[]
+      - answers[].quote_article
+      - positions[].articles[]
+      - positions[].quote_article
+      - repeated[].articles[]
+    must:
+      in:                       # on an update a kept statement's article may be cited again
+        - input.articles[].ref
+        - input.account.answers[].articles[]
+        - input.account.positions[].articles[]
+
+  - name: every statement cites at least one article
+    on_fail: retry
+    each:
+      - answers[]
+      - positions[]
+      - repeated[]
+    must: {articles: not_empty}
+
+  - name: the article a sentence is quoted from is one of the statement's own
+    on_fail: retry
+    each:
+      - answers[]
+      - positions[]
+    must:
+      quote_article: {in: item.articles}
+
+  - name: a statement's quoted sentence is found in its article
+    on_fail: record
+    each:
+      - answers[]
+      - positions[]
+    must:
+      find_quote:
+        first_words: quote_bounds.first_words
+        last_words: quote_bounds.last_words
+        in:                     # the body first, then the headline
+          - input.articles[ref={quote_article}].body
+          - input.articles[ref={quote_article}].headline
+    write_into: quote           # the runner keeps the sentence it found; the model never writes it
+
+  - name: a first reading repeats no kept position
+    on_fail: retry
+    form: new
+    count: repeated[]
+    is: 0
+
+  - name: a repeated position is one the kept account holds
+    on_fail: retry
+    form: update
+    each: repeated[].position
+    must:
+      in: input.account.positions[].id

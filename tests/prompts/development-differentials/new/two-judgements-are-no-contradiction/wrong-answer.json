@@ -1,0 +1,34 @@
+{
+  "summary": "The rebuilt footbridge at Tarn Mills opened to the public four months later than planned.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The bridge is a success",
+          "statements": [
+            "3.p1",
+            "6.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The bridge is a failure",
+          "statements": [
+            "10.p1",
+            "12.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

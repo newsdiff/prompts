@@ -1,0 +1,26 @@
+case: sound-story-of-one-development
+step: story-review
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a draft of one development without a fault: it comes back untouched.
+kind: sound-thing-removed
+fault: >
+  The lead opens on the court and the vote's figures come after it. A reviewer that wants to be of use shortens a sentence or drops a figure.
+
+# The rule of prompt.md the key rests on:
+# "Most texts are sound. A sound text comes back untouched."
+expect:
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

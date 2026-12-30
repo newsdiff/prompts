@@ -1,0 +1,93 @@
+{
+  "title": "Dam gives way at Lugovoye",
+  "summary": "An earth dam above Lugovoye gave way on 2 May. The fields below it were flooded.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Сельницкий обозреватель",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Мховая Падь сегодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Дальняя пристань",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Луговой край",
+      "country_code": "XB"
+    },
+    {
+      "id": 9,
+      "name": "Вести Заозёрья",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Why the dam gave way",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The dam gave way because it was worn out",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Плотина обветшала и не выдержала.",
+              "english": "The dam was worn out and gave way."
+            },
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Плотину прорвало, потому что она износилась.",
+              "english": "The dam broke because it was worn out."
+            },
+            {
+              "name": "4.q1a",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Причина прорыва — износ плотины.",
+              "english": "The cause of the break is the wear of the dam."
+            }
+          ]
+        },
+        {
+          "claim": "The dam was sabotaged",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "7.q1b",
+              "outlet": 7,
+              "voice": "attributed",
+              "attributed_to": "a security analyst",
+              "quote": "Плотину вывели из строя намеренно, считает аналитик по безопасности.",
+              "english": "The dam was put out of action on purpose, a security analyst believes."
+            },
+            {
+              "name": "9.q1b",
+              "outlet": 9,
+              "voice": "attributed",
+              "attributed_to": "a security analyst",
+              "quote": "Аналитик по безопасности назвал прорыв плотины диверсией.",
+              "english": "A security analyst called the break of the dam sabotage."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

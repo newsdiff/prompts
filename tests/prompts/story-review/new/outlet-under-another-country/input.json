@@ -1,0 +1,140 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Veldaran Wire",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 5,
+      "name": "Tolgrad Courier",
+      "country_code": "XC"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Veldara",
+      "ru": "Вельдара",
+      "uk": "Вельдара"
+    },
+    {
+      "en": "Harrowmere",
+      "ru": "Хэрроумир",
+      "uk": "Герроумір"
+    },
+    {
+      "en": "Morvania",
+      "ru": "Морвания",
+      "uk": "Морванія"
+    },
+    {
+      "en": "Brennik",
+      "ru": "Бренник",
+      "uk": "Бреннік"
+    },
+    {
+      "en": "Lake Ormen",
+      "ru": "озеро Ормен",
+      "uk": "озеро Ормен"
+    }
+  ],
+  "story": {
+    "title": "",
+    "summary": "",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Car ferry sinks on Lake Ormen",
+      "summary": "A car ferry sank on Lake Ormen on 14 August 2031 and rescuers brought all 61 people ashore. The Brennik Observer, the Veldaran Wire and other Veldaran outlets said the ferry had carried too many cars. The operator said that the ferry was within its limit and had struck a rock.",
+      "first_day": "2031-08-14",
+      "last_day": "2031-08-15",
+      "article_count": 10,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The ferry carried too many cars",
+              "statements": [
+                "1.q1a",
+                "2.q1a",
+                "3.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "3.q1a",
+              "outlets": [
+                1,
+                2,
+                3
+              ],
+              "articles": [
+                "1.a1",
+                "2.a1",
+                "3.a1"
+              ]
+            },
+            {
+              "claim": "The ferry struck a rock",
+              "statements": [
+                "5.q1b"
+              ],
+              "own_voice": false,
+              "quote_from": "",
+              "outlets": [
+                5
+              ],
+              "articles": [
+                "5.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "3.q1a",
+          "original": "Паром был перегружен машинами",
+          "english": "The ferry was overloaded with cars.",
+          "lang": "ru",
+          "article": "3.a1"
+        }
+      ]
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [
+    {
+      "id": "c1",
+      "on": "development",
+      "development": 1,
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "field": "summary",
+      "class": "outlet_country",
+      "passage": "The Brennik Observer, the Veldaran Wire and other Veldaran outlets said the ferry had carried too many cars.",
+      "detail": "Brennik Observer is XB, labelled XA"
+    }
+  ],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

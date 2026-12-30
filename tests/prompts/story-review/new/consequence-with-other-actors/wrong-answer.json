@@ -1,0 +1,40 @@
+{
+  "story_verdict": {
+    "verdict": "edited",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "clean"
+    },
+    {
+      "development": 2,
+      "verdict": "clean"
+    },
+    {
+      "development": 3,
+      "verdict": "clean"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 3,
+      "field": "membership",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "unrelated_development",
+      "severity": "medium",
+      "action": "delink",
+      "reason": "The insurers are not a party to the sinking.",
+      "before": "Insurers stop covering Lake Ormen crossings",
+      "after": "",
+      "remove": false,
+      "made_by": "story_formation",
+      "made_by_evidence": "the development shares only the date",
+      "answers_check": ""
+    }
+  ]
+}

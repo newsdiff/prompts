@@ -1,0 +1,54 @@
+{
+ "type": "object",
+ "properties": {
+  "summary": {
+   "type": "string"
+  },
+  "questions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "q1, q2, ..."
+     },
+     "question": {
+      "type": "string"
+     },
+     "options": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "letter": {
+         "type": "string",
+         "description": "a, b, c, ..."
+        },
+        "text": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "letter",
+        "text"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "id",
+     "question",
+     "options"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "summary",
+  "questions"
+ ],
+ "additionalProperties": false
+}

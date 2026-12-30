@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "compatible_claims",
+      "reason": "No sentence of the first side says that the owner set the fire: they say the owner was insured and was seen nearby.",
+      "rejected_sides": []
+    }
+  ]
+}

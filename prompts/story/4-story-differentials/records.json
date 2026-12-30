@@ -1,0 +1,90 @@
+{
+ "type": "object",
+ "description": "Every record workflow 4 takes or gives.",
+ "properties": {
+  "outlets": {"$ref": "prompts/story/4-story-differentials/story-differentials/input.new.json#/properties/outlets"},
+  "glossary": {"$ref": "prompts/development/records.json#/properties/glossary"},
+  "developments": {
+   "type": "array",
+   "description": "The story's developments, the earliest first; two at least.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "development": {"type": "integer", "description": "The development's number in this story."},
+     "state": {"$ref": "prompts/story/4-story-differentials/story-differentials/input.update.json#/properties/developments/items/properties/state"},
+     "pins": {
+      "type": "array",
+      "description": "The names of its shown differences that a reader is shown first as things stand; a name that is not among them stops the run.",
+      "items": {"type": "string"}
+     },
+     "title": {"$ref": "prompts/development/records.json#/properties/title"},
+     "first_day": {"$ref": "prompts/development/records.json#/properties/first_day"},
+     "last_day": {"$ref": "prompts/development/records.json#/properties/last_day"},
+     "summary": {"$ref": "prompts/development/records.json#/properties/summary"},
+     "differences": {"$ref": "prompts/development/records.json#/properties/differences"},
+     "quotations": {"$ref": "prompts/development/records.json#/properties/quotations"}
+    },
+    "required": ["development", "state", "pins", "title", "first_day", "last_day", "summary", "differences", "quotations"],
+    "additionalProperties": false
+   }
+  },
+  "published": {
+   "type": "object",
+   "description": "The story as readers have it, with every correction made to it; every text and list empty when it was never published.",
+   "properties": {
+    "title": {"type": "string"},
+    "summary": {"type": "string"},
+    "persistent_contradictions": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/persistent_contradictions"},
+    "systematic_differences": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/systematic_differences"},
+    "quotations": {"$ref": "records.json#/properties/story/properties/quotations"}
+   },
+   "required": ["title", "summary", "persistent_contradictions", "systematic_differences", "quotations"],
+   "additionalProperties": false
+  },
+  "removed_developments": {"$ref": "prompts/story/4-story-differentials/story-differentials/input.update.json#/properties/removed_developments"},
+  "story": {
+   "type": "object",
+   "properties": {
+    "title": {"type": "string"},
+    "turns": {"type": "array", "description": "What happened, in order; five at most.", "items": {"type": "string"}},
+    "summary": {"type": "string"},
+    "persistent_contradictions": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/persistent_contradictions"},
+    "systematic_differences": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/systematic_differences"},
+    "quotations": {
+     "type": "array",
+     "description": "Each sentence a story-level difference quotes, once.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "development": {"type": "integer"},
+       "statement": {"$ref": "prompts/development/records.json#/properties/quotations/items/properties/statement"},
+       "original": {"$ref": "prompts/development/records.json#/properties/quotations/items/properties/original"},
+       "english": {"$ref": "prompts/development/records.json#/properties/quotations/items/properties/english"},
+       "lang": {"$ref": "prompts/development/records.json#/properties/quotations/items/properties/lang"},
+       "article": {"$ref": "prompts/development/records.json#/properties/quotations/items/properties/article"}
+      },
+      "required": ["development", "statement", "original", "english", "lang", "article"],
+      "additionalProperties": false
+     }
+    }
+   },
+   "required": ["title", "turns", "summary", "persistent_contradictions", "systematic_differences", "quotations"],
+   "additionalProperties": false
+  },
+  "development_pins": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/development_pins"},
+  "pins_withheld": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/pins_withheld"},
+  "changes": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/changes"}
+ },
+ "required": [
+  "outlets",
+  "glossary",
+  "developments",
+  "published",
+  "removed_developments",
+  "story",
+  "development_pins",
+  "pins_withheld",
+  "changes"
+ ],
+ "additionalProperties": false
+}

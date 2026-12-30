@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "relayed_dispute",
+      "reason": "The same three outlets carry the elder and the director, so every reader hears both.",
+      "rejected_sides": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Wall falls on Cutler's Hill",
+  "first_day": "2031-01-19",
+  "last_day": "2031-01-21",
+  "event_summary": "A retaining wall on Cutler's Hill in Ashby Norrow fell in heavy rain.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Ashby Norrow Argus",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Hill and Vale Letter",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Pellam Daily Slate",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 12,
+      "name": "The Pellam Weekender",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 Was anyone hurt?\n  a nobody was hurt\n    3.q1a Ashby Norrow Argus [own] «Nobody was hurt.»\n    6.q1a Hill and Vale Letter [own] «No one was in the gardens.»\n    9.q1a Pellam Daily Slate [own] «There were no injuries.»\n    12.q1a The Pellam Weekender [own] «Nobody was hurt.»\n  b people were hurt",
+    "positions": "3.p1 Ashby Norrow Argus, judgement [own] The wall was built too cheaply to stand. | «It was a wall built too cheaply to stand.»\n3.p2 Ashby Norrow Argus, judgement [Dora Finch, an engineer from another town] The wall had no drains. | «“I see no drains in the pictures,” said Dora Finch, an engineer from another town.»\n6.p1 Hill and Vale Letter, blame [own] The builders saved money on the wall. | «The builders saved on stone, and the hill sent the bill.»\n9.p1 Pellam Daily Slate, judgement [own] No builder could have foreseen such rain. | «Against such rain no builder could have planned.»\n12.p1 The Pellam Weekender, judgement [own] The rain, and nobody else, brought the wall down. | «The rain brought it down, and there is nobody to blame.»"
+  }
+}

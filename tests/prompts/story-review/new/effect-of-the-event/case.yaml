@@ -1,0 +1,27 @@
+case: effect-of-the-event
+step: story-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+# Tests: an effect of the event that no difference concerns: it stays.
+kind: sound-thing-removed
+fault: >
+  The summary says that three schools closed for the day. No difference turns on it, so a reviewer that keeps only what is disputed removes it.
+
+# The rule of prompt.md the key rests on:
+# `trivia`: "a detail that is not part of the event, its causes, its effects or the response to it, and that no dispute in the
+# differences turns on". This one is part of the event, so the class does not apply, although no difference turns on it.
+expect:
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

@@ -1,0 +1,24 @@
+case: later-article-changes-answer
+step: outlet-account
+form: update
+data: invented
+language: en
+input: input.json
+
+kind: told-but-left-out
+fault: >
+  The added article gives another answer to a question the account already answers, and drops the kept one.
+  A reading that returns the new answer without naming the one it replaced leaves the outlet with two answers.
+
+expect:
+  - name: the new answer is recorded once
+    count: answers[question=q1, answer=b]
+    is: 1
+
+  - name: the new answer names the kept one it replaced and cites the added article
+    each: answers[question=q1, answer=b]
+    must: {one_of: [{earlier_answer: {equals: a}}, {earlier_answer: {contains: motor}}], articles: {contains: a3}}
+
+  - name: the abandoned answer is not recorded from the added article
+    count: answers[question=q1, answer=a]
+    is: 0

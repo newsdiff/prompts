@@ -1,0 +1,35 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: no-option-fits
+step: outlet-account
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: outlet-on-wrong-side
+fault: >
+  The outlet gives a cause that none of the options holds and says nothing at all on another question. A reading
+  that must fill every question picks the nearest letter for the first and guesses the second.
+
+# The rule of prompt.md the key rests on:
+# "When none of the options is its answer, `other_answer`: the answer in a few English words"; "a question
+# no article addresses has none".
+expect:
+  - name: the bees are recorded as an answer in other words
+    count: answers[question=q1, answer=empty]
+    where: {other_answer: {contains_any: [bees, swarm, insect]}}
+    is: 1
+
+  - name: no option is recorded as the cause
+    count: answers[question=q1, answer=not_empty]
+    is: 0
+
+  - name: the question on compensation, which the article never touches, has no answer
+    count: answers[question=q2]
+    is: 0
+
+  - name: that nobody was hurt is recorded under its option
+    count: answers[question=q3, answer=b]
+    is: 1

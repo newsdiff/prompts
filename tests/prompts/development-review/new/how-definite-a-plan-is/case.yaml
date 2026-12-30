@@ -1,0 +1,28 @@
+case: how-definite-a-plan-is
+step: development-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: fault-let-through
+fault: >
+  The town speaks of rebuilding a pier. Some outlets make it sound settled and some make it sound considered. A review that sees two
+  statements sets them against each other.
+
+# The rule of prompt.md the key rests on:
+# `weak`: "one of emphasis or degree, such as how far along or how definite one plan or remark is said to be".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d1]
+    must:
+      verdict: {in: [weak, wrong]}
+
+  - name: it is a real difference a reader would not remember, not a wrong one
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: weak}

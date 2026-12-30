@@ -1,0 +1,34 @@
+{
+  "summary": "Thousands of fish died in the Tarnwick reservoir on 6 June after a chemical spilled from a paper mill. Two outlets reported that the mill had raised the alarm the night before and that nobody came.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "omissions",
+      "aspect": "",
+      "note": "Readers of the other outlets are left believing that the mill kept the spill to itself.",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The mill had reported the spill the night before, and nobody came",
+          "statements": [
+            "1.q2a",
+            "4.q2a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "A chemical spilled from the paper mill and killed the fish",
+          "statements": [
+            "8.q1a",
+            "10.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

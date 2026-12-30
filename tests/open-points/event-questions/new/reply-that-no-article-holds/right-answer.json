@@ -1,0 +1,33 @@
+{
+  "summary": "The salt works at Kamenosol has stood still since early November.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Why does the salt works stand still?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "the workers went on strike"
+        },
+        {
+          "letter": "b",
+          "text": "the owner shut the workers out"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "How are the workers' demands to be judged?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "they are excessive"
+        },
+        {
+          "letter": "b",
+          "text": "they are owed the money"
+        }
+      ]
+    }
+  ]
+}

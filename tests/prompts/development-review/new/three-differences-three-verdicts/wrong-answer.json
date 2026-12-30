@@ -1,0 +1,25 @@
+{
+  "verdicts": [
+    {
+      "difference": "d2",
+      "verdict": "sound",
+      "class": "",
+      "reason": "One side says the road was closed and the other that it was open.",
+      "rejected_sides": []
+    },
+    {
+      "difference": "d3",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side believes the farmers blocked the road; a reader of the other believes the police closed it.",
+      "rejected_sides": []
+    },
+    {
+      "difference": "d7",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side believes the queue was enormous.",
+      "rejected_sides": []
+    }
+  ]
+}

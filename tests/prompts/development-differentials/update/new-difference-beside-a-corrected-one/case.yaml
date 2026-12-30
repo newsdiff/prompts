@@ -1,0 +1,49 @@
+case: new-difference-beside-a-corrected-one
+step: development-differentials
+form: update
+data: invented
+language: ru
+input: input.json
+
+kind: published-wording-changed
+fault: >
+  New statements part the outlets on another question. An editor has since given a side of the earlier difference narrower words than
+  the option it rests on. A comparison that rewrites what stands puts the option's words back.
+
+# The rule of prompt.md the key rests on:
+# "A difference stands as written unless a changed statement gives a reason to touch it"; "a side's `claim` keeps its words unless a changed statement makes
+# them untrue"; "a new difference, of the kinds above, that cites a changed statement".
+expect:
+  - name: the earlier difference keeps the words the editor gave it
+    count: differences[revises=d1]
+    is: 0
+
+  - name: the earlier difference is not withdrawn
+    count: withdrawn[]
+    is: 0
+
+  - name: the new difference is written once
+    count: differences[revises=empty]
+    is: 1
+
+  - name: the summary is written again
+    each: summary
+    must: not_empty
+
+  - name: every statement cited is one of the new ones
+    each: differences[].sides[].statements[]
+    must: {in: [2.q2a, 7.q2a, 5.q2b, 9.q2b]}
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites an outlet that names the mayor
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [2.q2a, 7.q2a], lacks: [5.q2b, 9.q2b]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that names the tram company
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [5.q2b, 9.q2b], lacks: [2.q2a, 7.q2a]}}
+    is: {min: 1}

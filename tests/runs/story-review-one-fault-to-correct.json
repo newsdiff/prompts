@@ -1,0 +1,189 @@
+{
+ "what": "A story of one development has one fault: a sentence credits a claim to the outlets of the wrong country. The model writes a plain apostrophe where the draft has a curved one; the correction is handed back with the draft's own characters.",
+ "of": "prompts/story/5-story-review",
+ "given": {
+  "outlets": [
+   {
+    "id": 1,
+    "name": "Harrowmere Ledger",
+    "country_code": "XA"
+   },
+   {
+    "id": 2,
+    "name": "Veldaran Wire",
+    "country_code": "XA"
+   },
+   {
+    "id": 3,
+    "name": "Brennik Observer",
+    "country_code": "XB"
+   },
+   {
+    "id": 4,
+    "name": "Morvan Evening",
+    "country_code": "XB"
+   }
+  ],
+  "glossary": [
+   {
+    "en": "Veldara",
+    "ru": "Вельдара",
+    "uk": "Вельдара"
+   },
+   {
+    "en": "Morvania",
+    "ru": "Морвания",
+    "uk": "Морванія"
+   },
+   {
+    "en": "Lake Ormen",
+    "ru": "озеро Ормен",
+    "uk": "озеро Ормен"
+   }
+  ],
+  "story": {
+   "title": "",
+   "turns": [],
+   "summary": "",
+   "persistent_contradictions": [],
+   "systematic_differences": [],
+   "quotations": []
+  },
+  "developments": [
+   {
+    "development": 1,
+    "in_scope": true,
+    "title": "Inquiry opens into Lake Ormen ferry sinking",
+    "first_day": "2031-09-01",
+    "last_day": "2031-09-02",
+    "article_count": 6,
+    "summary": "An inquiry into the sinking of a car ferry on Lake Ormen opened on 1 September 2031. Veldaran outlets’ reports blame the captain, who had sailed the route for 20 years. The operator said that it would hand over the ship’s papers.",
+    "differences": [
+     {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "sides": [
+       {
+        "claim": "The captain is to blame",
+        "statements": [
+         "3.q1a",
+         "4.q1a"
+        ],
+        "own_voice": true,
+        "quote_from": "",
+        "outlets": [
+         3,
+         4
+        ],
+        "articles": [
+         "3.a1",
+         "4.a1"
+        ]
+       },
+       {
+        "claim": "The operator is to blame",
+        "statements": [
+         "1.q1b",
+         "2.q1b"
+        ],
+        "own_voice": true,
+        "quote_from": "",
+        "outlets": [
+         1,
+         2
+        ],
+        "articles": [
+         "1.a1",
+         "2.a1"
+        ]
+       }
+      ],
+      "shown": true,
+      "verdict": "sound",
+      "class": "",
+      "reason": "The two sides exclude each other.",
+      "rejected_sides": []
+     }
+    ],
+    "quotations": [],
+    "quality_flags": []
+   }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+ },
+ "answers": [
+  {
+   "prompt": "story-review",
+   "form": "new",
+   "answer": {
+    "story_verdict": {
+     "verdict": "clean",
+     "hold_reason": ""
+    },
+    "development_verdicts": [
+     {
+      "development": 1,
+      "verdict": "edited"
+     }
+    ],
+    "review_findings": [
+     {
+      "on": "development",
+      "development": 1,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "misattributed",
+      "severity": "medium",
+      "action": "edit",
+      "reason": "d1 has the claim from the Brennik Observer and the Morvan Evening, both of XB.",
+      "before": "Veldaran outlets' reports blame the captain",
+      "after": "Morvanian outlets blame the captain",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the text holds it first",
+      "answers_check": ""
+     }
+    ]
+   }
+  }
+ ],
+ "handed_back": {
+  "story_verdict": {
+   "verdict": "clean",
+   "hold_reason": ""
+  },
+  "development_verdicts": [
+   {
+    "development": 1,
+    "verdict": "edited"
+   }
+  ],
+  "review_findings": [
+   {
+    "on": "development",
+    "development": 1,
+    "field": "summary",
+    "difference": "",
+    "side": -1,
+    "quote_from": "",
+    "class": "misattributed",
+    "severity": "medium",
+    "action": "edit",
+    "reason": "d1 has the claim from the Brennik Observer and the Morvan Evening, both of XB.",
+    "before": "Veldaran outlets’ reports blame the captain",
+    "after": "Morvanian outlets blame the captain",
+    "remove": false,
+    "made_by": "dev_analysis",
+    "made_by_evidence": "the text holds it first",
+    "answers_check": ""
+   }
+  ]
+ }
+}

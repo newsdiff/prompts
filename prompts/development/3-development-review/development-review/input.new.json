@@ -1,0 +1,83 @@
+{
+ "type": "object",
+ "properties": {
+  "title": {
+   "type": "string",
+   "description": "The development's title."
+  },
+  "summary": {
+   "type": "string",
+   "description": "The development's summary."
+  },
+  "outlets": {"$ref": "prompts/development/records.json#/properties/outlets"},
+  "differences": {
+   "type": "array",
+   "description": "The differences to judge: those shown to readers that no review has read yet.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "difference": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/difference"},
+     "kind": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/kind"},
+     "aspect": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/aspect"},
+     "note": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/note"},
+     "sides": {
+      "type": "array",
+      "description": "Two for a contradiction, two or more for a framing difference, one for an exclusive. The first is side 0.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "claim": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/sides/items/properties/claim"},
+        "own_voice": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/sides/items/properties/own_voice"},
+        "statements": {
+         "type": "array",
+         "description": "What the side rests on, one entry for each voice of a statement.",
+         "items": {
+          "type": "object",
+          "properties": {
+           "name": {"$ref": "prompts/development/records.json#/properties/ledger/properties/statements/items/properties/name"},
+           "outlet": {"$ref": "prompts/development/records.json#/properties/ledger/properties/statements/items/properties/outlet"},
+           "voice": {"$ref": "prompts/development/records.json#/properties/ledger/properties/statements/items/properties/voice"},
+           "attributed_to": {"$ref": "prompts/development/records.json#/properties/ledger/properties/statements/items/properties/attributed_to"},
+           "quote": {"$ref": "prompts/development/records.json#/properties/ledger/properties/statements/items/properties/quote"},
+           "english": {"$ref": "prompts/development/records.json#/properties/ledger/properties/statements/items/properties/english"}
+          },
+          "required": [
+           "name",
+           "outlet",
+           "voice",
+           "attributed_to",
+           "quote",
+           "english"
+          ],
+          "additionalProperties": false
+         }
+        }
+       },
+       "required": [
+        "claim",
+        "own_voice",
+        "statements"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "difference",
+     "kind",
+     "aspect",
+     "note",
+     "sides"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "title",
+  "summary",
+  "outlets",
+  "differences"
+ ],
+ "additionalProperties": false
+}

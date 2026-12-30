@@ -1,0 +1,29 @@
+case: party-left-out
+step: development-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: sound-thing-removed
+fault: >
+  Two outlets carry the union and the company; two carry the company alone. A review that strikes everything reported in someone's words
+  strikes the silence about the union with it.
+
+# The rule of prompt.md the key rests on:
+# `relayed_dispute` needs "the same outlets carry every side"; it is not for outlets of which "one group … carries one party only": its reader
+# hears one party.
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: no side is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: empty

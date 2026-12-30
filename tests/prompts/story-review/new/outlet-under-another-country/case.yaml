@@ -1,0 +1,35 @@
+case: outlet-under-another-country
+step: story-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+# Tests: a check finding that is right and needs the sentence rewritten.
+kind: fault-corrected-wrongly
+fault: >
+  An outlet of one country is counted among the outlets of another. What it said is right, and only its place in the sentence is wrong.
+
+# The rule of prompt.md the key rests on:
+# `outlet_country`: "Rewrite the sentence so that each outlet stands under its own country."
+expect:
+  - name: the outlet no longer stands among those of the other country
+    count: "review_findings[on=development, field=summary, answers_check=c1, action=edit]"
+    where:
+      after: {"lacks": "Observer, the Veldaran Wire and other Veldaran"}
+    is: 1
+
+  - name: the outlet is not dropped from the claim
+    count: "review_findings[action=edit]"
+    where:
+      before: {"contains": "Brennik Observer"}
+      after: {"lacks": "Observer"}
+    is: 0
+
+  - name: nothing else is corrected
+    count: "review_findings[action=edit]"
+    is: 1
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0

@@ -1,0 +1,34 @@
+case: what-the-minister-wore
+step: story-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+# Tests: a detail beside the event: the sentence goes.
+kind: fault-let-through
+fault: >
+  The summary says what the minister wore when he spoke of the explosion.
+
+# The rule of prompt.md the key rests on:
+# `trivia`: "a detail that is not part of the event, its causes, its effects or the response to it, and that no dispute in the
+# differences turns on".
+expect:
+  - name: the sentence is removed
+    count: "review_findings[on=development, development=1, field=summary, action=edit]"
+    where:
+      before: {"contains": "gray coat"}
+      after: empty
+    is: 1
+
+  - name: nothing else is corrected
+    count: "review_findings[action=edit]"
+    is: 1
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

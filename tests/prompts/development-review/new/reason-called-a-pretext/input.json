@@ -1,0 +1,80 @@
+{
+  "title": "Library closed at Selnych",
+  "summary": "The town of Selnych closed its central library with one day's notice.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Обрії Сельнича",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Сельницька площа",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Вербокутський вісник",
+      "country_code": "XB"
+    },
+    {
+      "id": 10,
+      "name": "Читальня",
+      "country_code": "XA"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Why the library was closed",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The library was closed because its wiring was unsafe",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "attributed",
+              "attributed_to": "the town administration",
+              "quote": "Бібліотеку закрили через небезпечну проводку, повідомила міська адміністрація.",
+              "english": "The library was closed because of unsafe wiring, the town administration said."
+            },
+            {
+              "name": "3.q1a",
+              "outlet": 3,
+              "voice": "attributed",
+              "attributed_to": "the town administration",
+              "quote": "Як пояснила міська адміністрація, проводка в бібліотеці була небезпечною, тому її закрили.",
+              "english": "As the town administration explained, the wiring in the library was unsafe, so it was closed."
+            },
+            {
+              "name": "7.q1a",
+              "outlet": 7,
+              "voice": "attributed",
+              "attributed_to": "the mayor",
+              "quote": "Міський голова назвав причиною закриття небезпечну проводку.",
+              "english": "The mayor gave unsafe wiring as the reason for the closing."
+            }
+          ]
+        },
+        {
+          "claim": "The unsafe wiring is a pretext: the town wants to sell the building",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "10.q1b",
+              "outlet": 10,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Небезпечна проводка — лише привід: місто хоче продати будівлю.",
+              "english": "The unsafe wiring is only a pretext: the town wants to sell the building."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

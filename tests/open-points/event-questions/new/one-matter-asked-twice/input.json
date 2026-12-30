@@ -1,0 +1,40 @@
+{
+  "title": "Judges stop the Greywater rowing race",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Greywater Courant",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "The Tidewater Page",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Orrin Daily Sheet",
+      "country_code": "XB"
+    }
+  ],
+  "articles": [
+    {
+      "outlet": 1,
+      "published": "2031-05-30T17:00:00Z",
+      "headline_english": "Fog ends Greywater race",
+      "gist": "The judges stopped the rowing race because fog had come down on the river."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-05-30T19:20:00Z",
+      "headline_english": "Judges save their favourite",
+      "gist": "The judges stopped the race when their favourite fell behind. The fog, the article says, was an excuse."
+    },
+    {
+      "outlet": 3,
+      "published": "2031-05-31T08:00:00Z",
+      "headline_english": "Race on the Greywater stopped",
+      "gist": "The rowing race on the Greywater was stopped halfway because of fog."
+    }
+  ]
+}

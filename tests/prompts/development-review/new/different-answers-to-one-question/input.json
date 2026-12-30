@@ -1,0 +1,80 @@
+{
+  "title": "School moved out of the center of Tillowmere",
+  "summary": "The council moved the primary school of Tillowmere to a new site on the edge of town over the summer.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Tillowmere Gazetteer",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "The Osterwyn Reporter",
+      "country_code": "XB"
+    },
+    {
+      "id": 4,
+      "name": "Low Fen Bulletin",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Mere Road Post",
+      "country_code": "XA"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Why the school was moved",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The council moved the school to get pupils out of an unsafe building",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The council moved the school because the old building was no longer safe for pupils.",
+              "english": ""
+            },
+            {
+              "name": "3.q1a",
+              "outlet": 3,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Pupils had to be taken out of an unsafe building, and so the council moved the school.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The council moved the school to free the land for sale",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "4.q1b",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The council moved the school so that it could sell the land it stood on.",
+              "english": ""
+            },
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The school had to go because the council wanted its land free for sale.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

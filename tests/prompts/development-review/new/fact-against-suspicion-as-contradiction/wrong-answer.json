@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "compatible_claims",
+      "reason": "An act can be both committed and not yet proven, so the two sides can both be true.",
+      "rejected_sides": []
+    }
+  ]
+}

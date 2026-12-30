@@ -1,0 +1,56 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Будівництво повністю оплатить міський бюджет.",
+        "last_words": ""
+      },
+      "english": "The town budget will pay for the construction in full.",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Zakhar Tryvuz, deputy mayor of Horodvytsia",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Заступник міського голови Захар",
+        "last_words": "відкриється через два роки."
+      },
+      "english": "The deputy mayor, Zakhar Tryvuz, said that the new arena will open in two years.",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "kind": "judgement",
+      "point": "The council is building itself a monument at the expense of freezing schoolchildren.",
+      "voice": "own",
+      "attributed_to": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Рада замовила собі монумент",
+        "last_words": "на уроках у куртках"
+      },
+      "english": "The council has ordered itself a monument at the expense of children who are sitting through lessons in their jackets for the third winter.",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "repeated": []
+}

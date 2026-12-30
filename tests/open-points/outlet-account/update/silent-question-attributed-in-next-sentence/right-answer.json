@@ -1,0 +1,23 @@
+{
+  "answers": [
+    {
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Savely Drubchin, head of museum security",
+      "earlier_answer": "",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "В ту ночь сигнализация в здании не работала.",
+        "last_words": ""
+      },
+      "english": "That night the alarm in the building was not working.",
+      "articles": [
+        "a2"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": []
+}

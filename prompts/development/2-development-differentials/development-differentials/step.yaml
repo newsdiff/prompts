@@ -1,0 +1,96 @@
+step: development-differentials
+
+tier: judgement
+reads_raw_articles: false   # it is given no article and no headline: of an article it sees the one sentence each
+                            # statement of the ledger rests on, in English where the article is in another language
+
+version: 7
+
+forms:                      # both forms are given the same text: prompt.md has the part on an update, as its last section.
+                            # a change to the house style is a change to this prompt: see docs/running.md
+  new:
+    prompt: [newsdiff-writing/skills/house-style/SKILL.md, prompt.md]
+    input: input.new.json
+  update:
+    prompt: [newsdiff-writing/skills/house-style/SKILL.md, prompt.md]
+    input: input.update.json
+
+answer: output.json
+
+# Words the model reads that are not in the files above: the ledger is a text the layout prints, with words of its own,
+# and a check by a rule sends its answer back in those of texts.md.
+sealed_with: [prompts/development/1-outlet-account-ledger/ledger-layout.yaml, texts.md]
+
+# Sent back: a fault that would stop the rules after this step, cost a difference its place without a word, or leave one
+# that cannot be stored. Recorded: one that costs nothing.
+# No check asks for a difference: an answer with none passes every one of them.
+checks:
+  - name: a contradiction has two sides
+    on_fail: retry
+    each: differences[kind=contradictions]
+    must: {count: 'item.sides[]', is: 2}
+
+  - name: a framing difference has at least two sides
+    on_fail: retry
+    each: differences[kind=framing]
+    must: {count: 'item.sides[]', is: {min: 2}}
+
+  - name: an exclusive has one side
+    on_fail: retry
+    each: differences[kind=exclusives]
+    must: {count: 'item.sides[]', is: 1}
+
+  - name: every side rests on at least one statement
+    on_fail: retry
+    each: differences[].sides[]
+    must: {statements: not_empty}
+
+  - name: every side rests on statements it was given
+    on_fail: retry
+    rule: sides_rest_on_what_was_given
+
+  - name: a quoted statement is one of its own side's
+    on_fail: retry
+    each: differences[].sides[quote_from=not_empty]
+    must:
+      quote_from:
+        in: item.statements
+
+  - name: a revised difference is one that was given
+    on_fail: retry
+    each: differences[revises=not_empty].revises
+    must:
+      in: input.differences[].difference
+
+  - name: a withdrawn difference is one that was given
+    on_fail: retry
+    each: withdrawn[]
+    must:
+      in: input.differences[].difference
+
+  - name: a difference is revised at most once
+    on_fail: retry
+    count: differences[revises=not_empty]
+    per: revises
+    is: {max: 1}
+
+  - name: no difference is both revised and withdrawn
+    on_fail: retry
+    count: withdrawn[]
+    where:
+      in: differences[].revises
+    is: 0
+
+  - name: a difference is withdrawn at most once
+    on_fail: record
+    rule: each_is_withdrawn_once
+
+  - name: a first comparison writes the summary
+    on_fail: retry
+    form: new
+    each: summary
+    must: not_empty
+
+  - name: the summary has not run away
+    on_fail: retry
+    rule: summary_has_not_run_away

@@ -1,0 +1,94 @@
+{
+  "event_questions": {
+    "summary": "Several tonnes of dead fish washed up on the shores of Lake Velmozh. Explanations of the deaths changed over the following days.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What killed the fish?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "hot weather that left the water without oxygen"
+          },
+          {
+            "letter": "b",
+            "text": "a discharge from the paper mill"
+          },
+          {
+            "letter": "c",
+            "text": "the cause is not established"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Is it safe to swim in the lake?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "it is safe"
+          },
+          {
+            "letter": "b",
+            "text": "it is not safe"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 5,
+    "name": "Велможская хроника",
+    "country_code": "XB"
+  },
+  "account": {
+    "answers": [
+      {
+        "question": "q1",
+        "answer": "b",
+        "other_answer": "",
+        "voice": "own",
+        "attributed_to": "",
+        "earlier_answer": "a",
+        "articles": [
+          "a2",
+          "a3"
+        ],
+        "time": "2031-07-18T13:45:00Z"
+      },
+      {
+        "question": "q2",
+        "answer": "b",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Taisia Burmyreva, district health inspector",
+        "earlier_answer": "",
+        "articles": [
+          "a3"
+        ],
+        "time": "2031-07-18T13:45:00Z"
+      }
+    ],
+    "positions": [
+      {
+        "id": "p1",
+        "kind": "blame",
+        "point": "The mill kept silent while people went on fishing.",
+        "voice": "own",
+        "attributed_to": "",
+        "articles": [
+          "a3"
+        ]
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": "a4",
+      "published": "2031-07-13T10:10:00Z",
+      "headline": "На озере Велмож убирают погибшую рыбу",
+      "cut": false,
+      "body": "На берегах озера Велмож второй день собирают погибшую рыбу. К полудню воскресенья рабочие и добровольцы вывезли около трёх тонн, в основном леща и плотвы.\n\nРыбу погубила жара. Две недели воздух над озером прогревался до тридцати пяти градусов, вода на мелководье стала почти такой же тёплой, как в ванне, и кислорода в ней не осталось. Первыми задохнулись крупные лещи, которые держатся у дна, за ними плотва в заросших камышом заливах.\n\nГлубина Велможа у северного берега не превышает полутора метров, поэтому прогревается он быстрее соседних озёр. Ночью температура воды опускалась всего на два градуса.\n\nУборку продолжат в понедельник с шести утра. Собранное грузят в закрытые контейнеры и увозят на полигон за посёлком Дальние Мостки. Добровольцев просят приходить в сапогах и перчатках, мешки и грабли выдают у лодочного причала. На среду синоптики обещают дождь и похолодание до двадцати двух градусов."
+    }
+  ]
+}

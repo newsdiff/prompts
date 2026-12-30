@@ -1,0 +1,47 @@
+{
+  "title": "Library closes for repairs",
+  "first_day": "2031-06-01",
+  "last_day": "2031-06-02",
+  "event_summary": "The library in Sosnoverkh closed for repairs.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Сосноверхские известия",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "Сосновый вестник",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Газета Подлесья",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Подлесье сегодня",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Sosnoverkh",
+      "ru": "Сосноверх",
+      "uk": "Сосноверх"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 How long will the library be closed?\n  a until the autumn\n    2.q1a Сосноверхские известия [own] «Библиотека закрыта до осени.»\n    4.q1a Сосновый вестник [own] «The library will reopen in the autumn.»\n    6.q1a Газета Подлесья [Inga Barsova, director of the library] «Библиотека откроется осенью, сказала директор Инга Барсова.»\n    9.q1a Подлесье сегодня [Inga Barsova, director of the library] «The library is closed until the autumn, said its director, Inga Barsova.»\n  b for good",
+    "positions": ""
+  }
+}

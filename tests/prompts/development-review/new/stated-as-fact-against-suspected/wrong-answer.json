@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "weak",
+      "class": "",
+      "reason": "Both sides point to the foreman and differ only in how certain they are.",
+      "rejected_sides": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Fish die in the stream at Hlynianyi Brid",
+  "summary": "Dead fish were found along two kilometers of the stream at Hlynianyi Brid. Anglers accuse the paper mill, which denies any discharge.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Глинянобрідська хроніка",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Течія і берег",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Обрії Сельнича",
+      "country_code": "XB"
+    },
+    {
+      "id": 11,
+      "name": "Паперовий квартал",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "What killed the fish",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The paper mill poisoned the stream",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Струмок отруїла паперова фабрика.",
+              "english": "The paper mill poisoned the stream."
+            },
+            {
+              "name": "4.q1a",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Рибу вбили стоки паперової фабрики, яка отруїла струмок.",
+              "english": "The fish were killed by waste from the paper mill, which poisoned the stream."
+            }
+          ]
+        },
+        {
+          "claim": "The mill discharged nothing into the stream",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "6.q1b",
+              "outlet": 6,
+              "voice": "attributed",
+              "attributed_to": "the mill's director",
+              "quote": "Фабрика нічого не скидала в струмок, сказав її директор.",
+              "english": "The mill discharged nothing into the stream, its director said."
+            },
+            {
+              "name": "11.q1b",
+              "outlet": 11,
+              "voice": "attributed",
+              "attributed_to": "the mill's director",
+              "quote": "За словами директора фабрики, жодних скидів у струмок не було.",
+              "english": "According to the mill's director, there was no discharge into the stream."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

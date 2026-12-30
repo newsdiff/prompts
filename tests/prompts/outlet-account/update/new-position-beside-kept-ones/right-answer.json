@@ -1,0 +1,21 @@
+{
+  "answers": [],
+  "positions": [
+    {
+      "kind": "judgement",
+      "point": "The sale was a gift to the developer at the town's expense.",
+      "voice": "own",
+      "attributed_to": "",
+      "quote_article": "a3",
+      "quote_bounds": {
+        "first_words": "Selling the baths for",
+        "last_words": "gift to a developer."
+      },
+      "english": "",
+      "articles": [
+        "a3"
+      ]
+    }
+  ],
+  "repeated": []
+}

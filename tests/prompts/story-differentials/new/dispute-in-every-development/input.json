@@ -1,0 +1,341 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "The Harrowmere Courier",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Dunlin Bay Post",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Kestrel Line",
+      "country_code": "XB"
+    },
+    {
+      "id": 5,
+      "name": "Vessmark Dispatch",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Harrowmere",
+      "ru": "Харроумир",
+      "uk": "Гарроумір"
+    },
+    {
+      "en": "Merrowland",
+      "ru": "Мерроуленд",
+      "uk": "Мерроуленд"
+    },
+    {
+      "en": "Estvar",
+      "ru": "Эствар",
+      "uk": "Ествар"
+    }
+  ],
+  "developments": [
+    {
+      "development": 1,
+      "title": "Explosion wrecks the ammonia terminal at Harrowmere",
+      "summary": "An explosion on 3 May 2031 wrecked the ammonia terminal at Harrowmere, the largest on the Merrow side of the strait, and killed two workers of the night shift. The blast tore open the loading line and set fire to a pump house, and the wind carried a cloud of gas over the harbor. The harbor authority of Merrowland said a drone launched from the Estvar shore had hit the loading line. The defense ministry of Estvar denied it and said the line had failed by itself. Firefighters put out the fire by noon. The terminal has stopped loading, and ships waiting for ammonia have been sent to other ports.",
+      "first_day": "2031-05-03",
+      "last_day": "2031-05-04",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "A drone launched from the Estvar shore hit the terminal",
+              "statements": [
+                "1.q1a",
+                "2.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "1.q1a",
+              "outlets": [
+                1,
+                2
+              ],
+              "articles": [
+                "1.a1",
+                "2.a1",
+                "2.a2"
+              ]
+            },
+            {
+              "claim": "The terminal's own loading line failed",
+              "statements": [
+                "4.q1b",
+                "5.q1b"
+              ],
+              "own_voice": true,
+              "quote_from": "4.q1b",
+              "outlets": [
+                4,
+                5
+              ],
+              "articles": [
+                "4.a1",
+                "5.a1"
+              ]
+            }
+          ],
+          "pinned": false
+        },
+        {
+          "difference": "d2",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest never hears that the line was known to be worn.",
+          "sides": [
+            {
+              "claim": "The terminal had been told twice to replace its loading line",
+              "statements": [
+                "5.p2"
+              ],
+              "own_voice": true,
+              "quote_from": "5.p2",
+              "outlets": [
+                5
+              ],
+              "articles": [
+                "5.a1"
+              ]
+            }
+          ],
+          "pinned": false
+        },
+        {
+          "difference": "d3",
+          "kind": "framing",
+          "aspect": "The gas warning",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The harbor streets were warned too late",
+              "statements": [
+                "2.p1"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                2
+              ],
+              "articles": [
+                "2.a2"
+              ]
+            },
+            {
+              "claim": "The warning reached the harbor streets in time",
+              "statements": [
+                "1.p2"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1
+              ],
+              "articles": [
+                "1.a1"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "1.q1a",
+          "original": "What hit the line came across the water, and this harbor knows from which shore.",
+          "english": "What hit the line came across the water, and this harbor knows from which shore.",
+          "lang": "en",
+          "article": "1.a1"
+        },
+        {
+          "statement": "4.q1b",
+          "original": "Линия, которую годами латали, лопнула сама.",
+          "english": "The line, patched for years, burst by itself.",
+          "lang": "ru",
+          "article": "4.a1"
+        },
+        {
+          "statement": "5.p2",
+          "original": "Заменить линию предписывали дважды.",
+          "english": "The line was ordered replaced twice.",
+          "lang": "ru",
+          "article": "5.a1"
+        }
+      ]
+    },
+    {
+      "development": 2,
+      "title": "Harrowmere moves people out of the harbor streets",
+      "summary": "Merrowland has moved about 4,000 people out of the streets around the harbor at Harrowmere, where gas still escapes from the terminal wrecked on 3 May 2031. Buses took families to schools on the high side of the town from the early morning. Engineers closed the last open valve in the evening, but the interior ministry said nobody would return before the air had been tested for two days. The interior minister called the evacuation the price of an attack. The Estvar foreign ministry repeated that no drone had been launched and that a worn line had burst.",
+      "first_day": "2031-05-05",
+      "last_day": "2031-05-06",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "A drone launched from the Estvar shore hit the terminal",
+              "statements": [
+                "1.q1a",
+                "2.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1,
+                2
+              ],
+              "articles": [
+                "1.a2",
+                "2.a3"
+              ]
+            },
+            {
+              "claim": "The terminal's own loading line failed",
+              "statements": [
+                "4.q1b",
+                "5.q1b"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                4,
+                5
+              ],
+              "articles": [
+                "4.a2",
+                "4.a3",
+                "5.a2"
+              ]
+            }
+          ],
+          "pinned": false
+        },
+        {
+          "difference": "d2",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest never hears that the town was unprepared.",
+          "sides": [
+            {
+              "claim": "The plan for moving people out had not been tested for nine years",
+              "statements": [
+                "4.p3"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                4
+              ],
+              "articles": [
+                "4.a3"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": []
+    },
+    {
+      "development": 3,
+      "title": "Merrowland closes the strait to Estvar ships",
+      "summary": "Merrowland closed its side of the strait to ships under the Estvar flag on 8 May 2031, five days after the explosion that wrecked the ammonia terminal at Harrowmere. The government said the closure would stand until Estvar answered for the drone it says hit the terminal. Estvar called the closure unlawful, denied again that it had launched anything, and told its ships to take the long way around the northern cape. Three ferries turned back in the first hours. No talks between the two governments have been announced.",
+      "first_day": "2031-05-08",
+      "last_day": "2031-05-09",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "A drone launched from the Estvar shore hit the terminal",
+              "statements": [
+                "1.q1a",
+                "2.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1,
+                2
+              ],
+              "articles": [
+                "1.a3",
+                "1.a4",
+                "2.a4"
+              ]
+            },
+            {
+              "claim": "The terminal's own loading line failed",
+              "statements": [
+                "4.q1b",
+                "5.q1b"
+              ],
+              "own_voice": true,
+              "quote_from": "5.q1b",
+              "outlets": [
+                4,
+                5
+              ],
+              "articles": [
+                "4.a4",
+                "5.a3"
+              ]
+            }
+          ],
+          "pinned": false
+        },
+        {
+          "difference": "d2",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest believes that all traffic has stopped.",
+          "sides": [
+            {
+              "claim": "Fishing boats of both countries still cross the strait",
+              "statements": [
+                "2.p4"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                2
+              ],
+              "articles": [
+                "2.a4"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "5.q1b",
+          "original": "Пролив закрыли из-за собственной ржавой трубы.",
+          "english": "They closed the strait over a rusty pipe of their own.",
+          "lang": "ru",
+          "article": "5.a3"
+        }
+      ]
+    }
+  ]
+}

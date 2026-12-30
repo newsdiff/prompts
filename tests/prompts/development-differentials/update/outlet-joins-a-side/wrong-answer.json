@@ -1,0 +1,32 @@
+{
+  "summary": "Three wells in the village of Hlybokhvyl were closed on 5 July after the water turned brown.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "Waste from the dye works poisoned the water",
+          "statements": [
+            "2.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "An old rusted pipe spoiled the water",
+          "statements": [
+            "8.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

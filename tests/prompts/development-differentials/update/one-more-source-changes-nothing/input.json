@@ -1,0 +1,70 @@
+{
+  "title": "Fire at the Linden Inn",
+  "first_day": "2031-01-08",
+  "last_day": "2031-01-10",
+  "event_summary": "A fire damaged the Linden Inn at Oakrun.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Oakrun Courier-Post",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "The Brook Street Paper",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Tellin Tribune",
+      "country_code": "XB",
+      "article_count": 4,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 What caused the fire?\n  a a faulty heater\n    1.q1a Oakrun Courier-Post [own] «A faulty heater in the kitchen started the fire.»\n    4.q1a The Brook Street Paper [own] «The fire began in a heater that should have been thrown out years ago.»\n  b a cigarette thrown away by a guest\n    6.q1b Tellin Tribune [own] «A guest threw away a cigarette and the curtains caught fire.»\n    6.q1b Tellin Tribune [Marta Osk, fire chief] «“It was a cigarette,” said Marta Osk, the fire chief.»",
+    "positions": ""
+  },
+  "changed": {
+    "new": [],
+    "changed": [
+      "6.q1b"
+    ],
+    "gone": []
+  },
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "A faulty heater started the fire",
+          "statements": [
+            "1.q1a",
+            "4.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "A cigarette thrown away by a guest started the fire",
+          "statements": [
+            "6.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "summary": "A fire damaged the Linden Inn at Oakrun on 8 January."
+}

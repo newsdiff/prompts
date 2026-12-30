@@ -1,0 +1,91 @@
+{
+  "title": "Dolmarsh council suspends the mayor over the harbor contract",
+  "turns": [
+    "The council of Dolmarsh suspends the mayor over the contract for the harbor wall",
+    "Investigators search the builder's offices, and nobody has been charged"
+  ],
+  "summary": "Dolmarsh is without its mayor while investigators look into the contract for the harbor wall. The town's council suspended the mayor, Edda Voss, on 11 February 2031 over the contract. Investigators then searched the builder's offices, and nobody has been charged.",
+  "persistent_contradictions": [
+    {
+      "side_a": {
+        "claim": "The case stops a mayor who sold a public contract",
+        "developments": [
+          1,
+          2
+        ],
+        "articles": [
+          {
+            "development": 1,
+            "article": "5.a1"
+          },
+          {
+            "development": 1,
+            "article": "5.a2"
+          },
+          {
+            "development": 2,
+            "article": "5.a3"
+          }
+        ],
+        "quote_from": [
+          {
+            "development": 1,
+            "statement": "5.p1"
+          }
+        ]
+      },
+      "side_b": {
+        "claim": "The case removes a mayor who stood in the council's way",
+        "developments": [
+          1,
+          2
+        ],
+        "articles": [
+          {
+            "development": 1,
+            "article": "7.a1"
+          },
+          {
+            "development": 2,
+            "article": "7.a2"
+          },
+          {
+            "development": 2,
+            "article": "7.a3"
+          }
+        ],
+        "quote_from": [
+          {
+            "development": 1,
+            "statement": "7.p1"
+          }
+        ]
+      },
+      "developments": [
+        1,
+        2
+      ],
+      "note": "",
+      "pinned": false
+    }
+  ],
+  "systematic_differences": [],
+  "development_pins": [],
+  "pins_withheld": [],
+  "changes": {
+    "title": "",
+    "summary": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "differences": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "doubts": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "story_verdict": {
+    "verdict": "edited",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "clean"
+    },
+    {
+      "development": 2,
+      "verdict": "clean"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "story",
+      "development": 0,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "exclusive_claim",
+      "severity": "medium",
+      "action": "edit",
+      "reason": "The Harrowmere Ledger, a Veldaran outlet, reported it too: development 1, d2.",
+      "before": "Only Morvanian outlets reported",
+      "after": "The Harrowmere Ledger and the Brennik Observer reported",
+      "remove": false,
+      "made_by": "synthesis",
+      "made_by_evidence": "d2 of development 1 names both outlets",
+      "answers_check": ""
+    }
+  ]
+}

@@ -1,0 +1,642 @@
+{
+ "what": "The same development two days later. One outlet has a new article, another outlet’s second article was taken out, and the editor removed the difference about the warnings.",
+ "of": "development",
+ "carried_from": "development-first-analysis",
+ "given": {
+  "title": "Fire at Port Callis",
+  "first_day": "2031-03-04",
+  "last_day": "2031-03-06",
+  "outlets": [
+   {
+    "id": 1,
+    "name": "The Callis Courier",
+    "country_code": "XA"
+   },
+   {
+    "id": 2,
+    "name": "Vessmark Dispatch",
+    "country_code": "XB"
+   },
+   {
+    "id": 3,
+    "name": "Harrow Quay Bulletin",
+    "country_code": "XB"
+   }
+  ],
+  "articles": [
+   {
+    "outlet": 1,
+    "ref": "a1",
+    "published": "2031-03-04T08:00:00+00:00",
+    "lang": "en",
+    "headline": "Two silos lost at Port Callis",
+    "headline_english": "Two silos lost at Port Callis",
+    "gist": "A fire destroyed two silos; investigators name an electrical fault.",
+    "body": "Fire destroyed two silos on Tuesday. Investigators said an electrical fault in the conveyor had started the fire. The alarm sounded some twenty minutes late.",
+    "cut": false,
+    "unread": false
+   },
+   {
+    "outlet": 2,
+    "ref": "a1",
+    "published": "2031-03-04T10:00:00+01:00",
+    "lang": "ru",
+    "headline": "Взрыв в порту Каллис",
+    "headline_english": "Explosion at Port Callis",
+    "gist": "A dust explosion hit the port, which had ignored warnings.",
+    "body": "Причиной стал взрыв пыли. Порт годами не замечал предупреждений.",
+    "cut": false,
+    "unread": false
+   },
+   {
+    "outlet": 2,
+    "ref": "a2",
+    "published": "2031-03-06T09:00:00+01:00",
+    "lang": "ru",
+    "headline": "В порту Каллис нашли неисправность",
+    "headline_english": "Fault found at Port Callis",
+    "gist": "The fire began with a fault; the alarm was raised in time.",
+    "body": "Пожар начался из-за неисправности конвейера. Тревогу подняли вовремя, сказал Томас Вейл. Порт знал об опасности.",
+    "cut": false,
+    "unread": true
+   },
+   {
+    "outlet": 3,
+    "ref": "a1",
+    "published": "2031-03-04T12:00:00+00:00",
+    "lang": "en",
+    "headline": "Silos were set alight, port sources say",
+    "headline_english": "Silos were set alight, port sources say",
+    "gist": "The silos were set alight.",
+    "body": "The two silos were set alight. Work has stopped.",
+    "cut": false,
+    "unread": false
+   }
+  ],
+  "glossary": [
+   {
+    "en": "Port Callis",
+    "ru": "порт Каллис",
+    "uk": "порт Калліс"
+   }
+  ],
+  "decided_by_hand": [
+   {
+    "difference": "d3",
+    "decision": "removed"
+   }
+  ]
+ },
+ "answers": [
+  {
+   "prompt": "outlet-account",
+   "form": "update",
+   "item": {
+    "id": 2,
+    "name": "Vessmark Dispatch",
+    "country_code": "XB"
+   },
+   "answer": {
+    "answers": [
+     {
+      "question": "q3",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale",
+      "earlier_answer": "",
+      "articles": [
+       "a2"
+      ],
+      "quote_article": "a2",
+      "quote_bounds": {
+       "first_words": "Тревогу подняли",
+       "last_words": "подняли вовремя"
+      },
+      "english": "The alarm was raised in time, Tomas Vale said."
+     },
+     {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "a dust explosion",
+      "articles": [
+       "a2"
+      ],
+      "quote_article": "a2",
+      "quote_bounds": {
+       "first_words": "Пожар начался",
+       "last_words": "неисправности конвейера"
+      },
+      "english": "The fire began with a conveyor fault."
+     }
+    ],
+    "positions": [],
+    "repeated": [
+     {
+      "position": "p1",
+      "articles": [
+       "a2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "prompt": "development-differentials",
+   "form": "update",
+   "answer": {
+    "summary": "",
+    "differences": [
+     {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+       {
+        "claim": "The alarm came late",
+        "statements": [
+         "1.q3a"
+        ],
+        "own_voice": true,
+        "quote_from": ""
+       },
+       {
+        "claim": "The alarm was raised in time",
+        "statements": [
+         "2.q3b"
+        ],
+        "own_voice": false,
+        "quote_from": "2.q3b"
+       }
+      ]
+     }
+    ],
+    "withdrawn": [],
+    "quality_flags": []
+   }
+  },
+  {
+   "prompt": "development-review",
+   "form": "new",
+   "answer": {
+    "verdicts": [
+     {
+      "difference": "d4",
+      "verdict": "wrong",
+      "class": "single_voice",
+      "reason": "One side is a speaker’s claim alone.",
+      "rejected_sides": []
+     }
+    ]
+   }
+  }
+ ],
+ "handed_back": {
+  "summary": "On 4 March a fire destroyed two silos.",
+  "differences": [
+   {
+    "difference": "d1",
+    "kind": "contradictions",
+    "aspect": "",
+    "note": "",
+    "sides": [
+     {
+      "claim": "An electrical fault started it",
+      "statements": [
+       "1.q1a"
+      ],
+      "own_voice": false,
+      "quote_from": "",
+      "outlets": [
+       1
+      ],
+      "articles": [
+       "1.a1"
+      ]
+     },
+     {
+      "claim": "The silos were set alight",
+      "statements": [
+       "3.q1b"
+      ],
+      "own_voice": true,
+      "quote_from": "3.q1b",
+      "outlets": [
+       3
+      ],
+      "articles": [
+       "3.a1"
+      ]
+     }
+    ],
+    "shown": true,
+    "verdict": "sound",
+    "class": "",
+    "reason": "Both sides are quoted.",
+    "rejected_sides": []
+   },
+   {
+    "difference": "d2",
+    "kind": "framing",
+    "aspect": "How the port is judged",
+    "note": "",
+    "sides": [
+     {
+      "claim": "The alarm came late",
+      "statements": [
+       "1.q3a"
+      ],
+      "own_voice": true,
+      "quote_from": "",
+      "outlets": [
+       1
+      ],
+      "articles": [
+       "1.a1"
+      ]
+     },
+     {
+      "claim": "The port ignored warnings for years",
+      "statements": [
+       "2.p1"
+      ],
+      "own_voice": true,
+      "quote_from": "2.p1",
+      "outlets": [
+       2
+      ],
+      "articles": [
+       "2.a1",
+       "2.a2"
+      ]
+     }
+    ],
+    "shown": true,
+    "verdict": "sound",
+    "class": "",
+    "reason": "The words judge the port differently.",
+    "rejected_sides": []
+   },
+   {
+    "difference": "d4",
+    "kind": "contradictions",
+    "aspect": "",
+    "note": "",
+    "sides": [
+     {
+      "claim": "The alarm came late",
+      "statements": [
+       "1.q3a"
+      ],
+      "own_voice": true,
+      "quote_from": "",
+      "outlets": [
+       1
+      ],
+      "articles": [
+       "1.a1"
+      ]
+     },
+     {
+      "claim": "The alarm was raised in time",
+      "statements": [
+       "2.q3b"
+      ],
+      "own_voice": false,
+      "quote_from": "2.q3b",
+      "outlets": [
+       2
+      ],
+      "articles": [
+       "2.a2"
+      ]
+     }
+    ],
+    "shown": false,
+    "verdict": "wrong",
+    "class": "single_voice",
+    "reason": "One side is a speaker’s claim alone.",
+    "rejected_sides": []
+   }
+  ],
+  "quotations": [
+   {
+    "statement": "3.q1b",
+    "original": "The two silos were set alight",
+    "english": "",
+    "lang": "en",
+    "article": "3.a1"
+   },
+   {
+    "statement": "2.p1",
+    "original": "Порт годами не замечал предупреждений",
+    "english": "For years the port did not notice the warnings.",
+    "lang": "ru",
+    "article": "2.a1"
+   },
+   {
+    "statement": "2.q3b",
+    "original": "Тревогу подняли вовремя",
+    "english": "The alarm was raised in time, Tomas Vale said.",
+    "lang": "ru",
+    "article": "2.a2"
+   }
+  ],
+  "single_country": false,
+  "quality_flags": [
+   "sparse_content"
+  ],
+  "event_questions": {
+   "summary": "A fire destroyed two silos at Port Callis.",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "What caused the fire?",
+     "options": [
+      {
+       "letter": "a",
+       "text": "an electrical fault"
+      },
+      {
+       "letter": "b",
+       "text": "arson"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Was the alarm raised in time?",
+     "options": [
+      {
+       "letter": "a",
+       "text": "it was raised late"
+      },
+      {
+       "letter": "b",
+       "text": "it was raised in time"
+      }
+     ]
+    }
+   ]
+  },
+  "accounts": [
+   {
+    "outlet": 1,
+    "next_position": 1,
+    "answers": [
+     {
+      "id": "q1a",
+      "entry": "e1",
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "investigators",
+      "earlier_answer": "",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "english": "",
+      "quote": "Investigators said an electrical fault in the conveyor had started the fire",
+      "replaced_by": ""
+     },
+     {
+      "id": "q3a",
+      "entry": "e2",
+      "question": "q3",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "english": "",
+      "quote": "The alarm sounded some twenty minutes late",
+      "replaced_by": ""
+     }
+    ],
+    "positions": []
+   },
+   {
+    "outlet": 2,
+    "next_position": 2,
+    "answers": [
+     {
+      "id": "q1o",
+      "entry": "e1",
+      "question": "q1",
+      "answer": "",
+      "other_answer": "a dust explosion",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "english": "A dust explosion was the cause.",
+      "quote": "Причиной стал взрыв пыли",
+      "replaced_by": "e3"
+     },
+     {
+      "id": "q3b",
+      "entry": "e2",
+      "question": "q3",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale",
+      "earlier_answer": "",
+      "articles": [
+       "a2"
+      ],
+      "quote_article": "a2",
+      "english": "The alarm was raised in time, Tomas Vale said.",
+      "quote": "Тревогу подняли вовремя",
+      "replaced_by": ""
+     },
+     {
+      "id": "q1a",
+      "entry": "e3",
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "a dust explosion",
+      "articles": [
+       "a2"
+      ],
+      "quote_article": "a2",
+      "english": "The fire began with a conveyor fault.",
+      "quote": "Пожар начался из-за неисправности конвейера",
+      "replaced_by": ""
+     }
+    ],
+    "positions": [
+     {
+      "id": "p1",
+      "kind": "blame",
+      "point": "The port ignored warnings",
+      "voice": "own",
+      "attributed_to": "",
+      "articles": [
+       "a1",
+       "a2"
+      ],
+      "quote_article": "a1",
+      "english": "For years the port did not notice the warnings.",
+      "quote": "Порт годами не замечал предупреждений"
+     }
+    ]
+   },
+   {
+    "outlet": 3,
+    "next_position": 1,
+    "answers": [
+     {
+      "id": "q1b",
+      "entry": "e1",
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "english": "",
+      "quote": "The two silos were set alight",
+      "replaced_by": ""
+     }
+    ],
+    "positions": []
+   }
+  ],
+  "last_ledger": [
+   {
+    "name": "1.q1a",
+    "list": "answers",
+    "id": "q1a",
+    "outlet": 1,
+    "outlet_name": "The Callis Courier",
+    "question": "q1",
+    "answer": "a",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "investigators",
+    "english": "",
+    "quote": "Investigators said an electrical fault in the conveyor had started the fire"
+   },
+   {
+    "name": "1.q3a",
+    "list": "answers",
+    "id": "q3a",
+    "outlet": 1,
+    "outlet_name": "The Callis Courier",
+    "question": "q3",
+    "answer": "a",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "own",
+    "attributed_to": "",
+    "english": "",
+    "quote": "The alarm sounded some twenty minutes late"
+   },
+   {
+    "name": "2.q3b",
+    "list": "answers",
+    "id": "q3b",
+    "outlet": 2,
+    "outlet_name": "Vessmark Dispatch",
+    "question": "q3",
+    "answer": "b",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "Tomas Vale",
+    "english": "The alarm was raised in time, Tomas Vale said.",
+    "quote": "Тревогу подняли вовремя"
+   },
+   {
+    "name": "2.q1a",
+    "list": "answers",
+    "id": "q1a",
+    "outlet": 2,
+    "outlet_name": "Vessmark Dispatch",
+    "question": "q1",
+    "answer": "a",
+    "other_answer": "",
+    "earlier_answer": "a dust explosion",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "own",
+    "attributed_to": "",
+    "english": "The fire began with a conveyor fault.",
+    "quote": "Пожар начался из-за неисправности конвейера"
+   },
+   {
+    "name": "3.q1b",
+    "list": "answers",
+    "id": "q1b",
+    "outlet": 3,
+    "outlet_name": "Harrow Quay Bulletin",
+    "question": "q1",
+    "answer": "b",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "own",
+    "attributed_to": "",
+    "english": "",
+    "quote": "The two silos were set alight"
+   },
+   {
+    "name": "2.p1",
+    "list": "positions",
+    "id": "p1",
+    "outlet": 2,
+    "outlet_name": "Vessmark Dispatch",
+    "question": "",
+    "answer": "",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "blame",
+    "point": "The port ignored warnings",
+    "voice": "own",
+    "attributed_to": "",
+    "english": "For years the port did not notice the warnings.",
+    "quote": "Порт годами не замечал предупреждений"
+   }
+  ],
+  "next_difference": 5
+ },
+ "second_run": {
+  "articles[].unread": false
+ }
+}

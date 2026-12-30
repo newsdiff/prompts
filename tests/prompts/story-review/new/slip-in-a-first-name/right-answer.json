@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "trivia",
+      "severity": "low",
+      "action": "edit",
+      "reason": "One outlet's slip in a first name is told as a difference between outlets.",
+      "before": " The Brennik Observer gave the chief engineer's first name as Tomas, and the other outlets gave it as Tobias.",
+      "after": "",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the summary of the development holds it first",
+      "answers_check": ""
+    }
+  ]
+}

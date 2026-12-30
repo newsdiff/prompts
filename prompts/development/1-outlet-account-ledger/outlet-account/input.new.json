@@ -1,0 +1,49 @@
+{
+ "type": "object",
+ "properties": {
+  "event_questions": {"$ref": "prompts/development/records.json#/properties/event_questions"},
+  "outlet": {"$ref": "prompts/development/records.json#/properties/outlets/items"},
+  "articles": {
+   "type": "array",
+   "description": "Every article of the outlet on the development.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "ref": {
+      "type": "string",
+      "description": "A short label, numbered within this outlet: a1, a2, ..."
+     },
+     "published": {
+      "type": "string",
+      "description": "Date and time, ISO 8601."
+     },
+     "headline": {
+      "type": "string",
+      "description": "As published, in the article's language."
+     },
+     "cut": {
+      "type": "boolean",
+      "description": "The stored body is only the opening of the article."
+     },
+     "body": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "ref",
+     "published",
+     "headline",
+     "cut",
+     "body"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "event_questions",
+  "outlet",
+  "articles"
+ ],
+ "additionalProperties": false
+}

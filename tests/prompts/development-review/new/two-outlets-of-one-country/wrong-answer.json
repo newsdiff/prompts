@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "weak",
+      "class": "",
+      "reason": "Each side is held by one outlet alone and both are of one country, so this is one outlet's reading against another's.",
+      "rejected_sides": []
+    }
+  ]
+}

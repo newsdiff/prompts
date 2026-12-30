@@ -1,0 +1,66 @@
+{
+  "event_questions": {
+    "summary": "The lighthouse in the port of Zastrumsk was dark for a whole night. Why it went out, and whether the ships at sea were told, is in question.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Why did the lighthouse go dark?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "the power supply failed"
+          },
+          {
+            "letter": "b",
+            "text": "a member of staff switched it off by mistake"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Were ships warned that the lighthouse was dark?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "they were warned"
+          },
+          {
+            "letter": "b",
+            "text": "they were not warned"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 10,
+    "name": "Заструмський листок",
+    "country_code": "XA"
+  },
+  "account": {
+    "answers": [
+      {
+        "question": "q1",
+        "answer": "a",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Yukhym Skelevyi, the port's chief electrician",
+        "earlier_answer": "",
+        "articles": [
+          "a1"
+        ],
+        "time": "2031-03-12T10:20:00Z"
+      }
+    ],
+    "positions": []
+  },
+  "articles": [
+    {
+      "ref": "a2",
+      "published": "2031-03-14T07:45:00Z",
+      "headline": "Маяк у Заструмську знову світить",
+      "cut": false,
+      "body": "Маяк у порту Заструмська знову світить. Уперше після ночі на середу його ввімкнули в четвер, о пів на сьому вечора, і до ранку він працював без перерв.\n\nНачальниця порту Лукина Перещебна повідомила, що тієї ночі жодне судно не попередили про згаслий маяк. За її словами, у бухті тоді перебували шість рибальських човнів і один буксир, усі вони повернулися до причалів неушкодженими.\n\nБашту маяка збудували сімдесят три роки тому. Вона має двадцять дев'ять метрів заввишки, нагору ведуть сто сорок сходинок. Світло видно за одинадцять миль, а в туман до нього додають звуковий сигнал.\n\nЕкскурсії на оглядовий майданчик відновлять у неділю. Групи збиратимуть біля старого складу щогодини, з десятої до четвертої. Квитки продають у касі пасажирського причалу, діти до семи років проходять безкоштовно."
+    }
+  ]
+}

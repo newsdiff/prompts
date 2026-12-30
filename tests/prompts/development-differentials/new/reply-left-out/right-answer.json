@@ -1,0 +1,34 @@
+{
+  "summary": "Shops in Wendlow took a wooden scooter off their shelves after its brakes failed in tests. A trade inspector said the maker, Pell and Sons, had known of the fault. The company's director said no one had told it of any fault.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Claim that the maker knew of the fault",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The maker denies that it knew of the fault",
+          "statements": [
+            "2.q2a",
+            "5.q2a"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        },
+        {
+          "claim": "The maker knew of the fault",
+          "statements": [
+            "8.q1a",
+            "11.q1a"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

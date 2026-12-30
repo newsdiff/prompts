@@ -1,0 +1,70 @@
+{
+  "title": "Chapel bell gone from Staraya Luzhva",
+  "first_day": "2031-05-21",
+  "last_day": "2031-05-24",
+  "event_summary": "The bell of the chapel at Staraya Luzhva is gone from its tower.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Лужвинский край",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "Вечер в Заболотье",
+      "country_code": "XB",
+      "article_count": 4,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Staraya Luzhva",
+      "ru": "Старая Лужва",
+      "uk": "Стара Лужва"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 What became of the bell?\n  a the parish council sold it\n    3.q1a Лужвинский край [own] «The bell was sold by the parish council.»\n    7.q1a Вечер в Заболотье [own] «The bell was not stolen: the parish council sold it.»\n  b it was stolen\n  was: 7 Вечер в Заболотье: b",
+    "positions": ""
+  },
+  "changed": {
+    "new": [
+      "7.q1a"
+    ],
+    "changed": [],
+    "gone": [
+      "7.q1b"
+    ]
+  },
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The parish council sold the bell",
+          "statements": [
+            "3.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The bell was stolen",
+          "statements": [
+            "7.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "summary": "The bell of the chapel at Staraya Luzhva, cast 200 years ago, has been missing from its tower since 21 May."
+}

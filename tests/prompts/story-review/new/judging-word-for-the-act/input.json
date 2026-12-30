@@ -1,0 +1,112 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Veldaran Wire",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 4,
+      "name": "Morvan Evening",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Veldara",
+      "ru": "Вельдара",
+      "uk": "Вельдара"
+    },
+    {
+      "en": "Harrowmere",
+      "ru": "Хэрроумир",
+      "uk": "Герроумір"
+    }
+  ],
+  "story": {
+    "title": "",
+    "summary": "",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Harrowmere removes stalls from old market",
+      "summary": "City crews removed 120 stalls from the old market in Harrowmere at dawn on 2 October 2031. The city said that the traders had been given three months to leave. The traders said that their goods were taken away with the stalls, and some of them stood in front of the trucks until noon.",
+      "first_day": "2031-10-02",
+      "last_day": "2031-10-02",
+      "article_count": 8,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "What the city did to the market",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The city cleared the old market",
+              "statements": [
+                "1.q1a",
+                "2.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1,
+                2
+              ],
+              "articles": [
+                "1.a1",
+                "2.a1"
+              ]
+            },
+            {
+              "claim": "The city looted the old market",
+              "statements": [
+                "3.q1b",
+                "4.q1b"
+              ],
+              "own_voice": true,
+              "quote_from": "4.q1b",
+              "outlets": [
+                3,
+                4
+              ],
+              "articles": [
+                "3.a1",
+                "4.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "4.q1b",
+          "original": "Місто пограбувало старий ринок на світанку",
+          "english": "The city looted the old market at dawn.",
+          "lang": "uk",
+          "article": "4.a1"
+        }
+      ]
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

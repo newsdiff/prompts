@@ -1,0 +1,40 @@
+{
+  "title": "Sluice opened above Marrowby, meadows under water",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Marrowby Mercury",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "The Lower Sedge Echo",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Orrin Daily Sheet",
+      "country_code": "XB"
+    }
+  ],
+  "articles": [
+    {
+      "outlet": 1,
+      "published": "2031-02-11T08:00:00Z",
+      "headline_english": "Forty sheep lost as sluice opens at dawn",
+      "gist": "The sluice above Marrowby was opened at five in the morning and the lower meadows flooded. Forty sheep drowned. The keeper opened it by mistake."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-02-11T11:30:00Z",
+      "headline_english": "Water board flooded meadows on purpose",
+      "gist": "The water board ordered the sluice opened at seven to spare the town, knowing that the meadows would flood. Sixty sheep drowned."
+    },
+    {
+      "outlet": 3,
+      "published": "2031-02-11T16:00:00Z",
+      "headline_english": "Meadows flooded near Marrowby",
+      "gist": "The meadows below Marrowby flooded after the keeper of the sluice misread an order. About fifty sheep were lost, and the road was closed until the evening."
+    }
+  ]
+}

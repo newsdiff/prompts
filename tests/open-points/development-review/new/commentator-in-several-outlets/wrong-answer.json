@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side believes the dam was worn out; a reader of the other believes it was sabotaged.",
+      "rejected_sides": []
+    }
+  ]
+}

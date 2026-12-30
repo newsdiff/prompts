@@ -1,0 +1,32 @@
+case: published-difference-no-longer-there
+step: story-differentials
+form: update
+data: invented
+language: ru
+input: input.json
+
+# Tests: an update that must take a published difference away: no development carries its two sides any more
+kind: false-difference
+fault: >
+  The owner has given up its account, and both developments were analysed again: the outlets no longer part over where the ship was. An answer that holds on to
+  published differences keeps a contradiction that is gone.
+
+# The rule of prompt.md the key rests on:
+# "a side none carries is removed, and a story-level difference left with fewer than two sides is removed".
+expect:
+  - name: the published contradiction is gone and none takes its place (contradictions)
+    count: persistent_contradictions[]
+    is: 0
+
+  - name: the published contradiction is gone and none takes its place (systematic differences)
+    count: systematic_differences[]
+    is: 0
+
+
+  - name: its removal is counted
+    each: changes
+    must: {differences.removed: {equals: 1}}
+
+  - name: the summary no longer calls the place disputed
+    each: summary
+    must: {lacks: dispute}

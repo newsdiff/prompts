@@ -1,0 +1,238 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Маяк Таррика",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Мерроуський пакет",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Естварський моряк",
+      "country_code": "XB"
+    },
+    {
+      "id": 7,
+      "name": "Вессмарський листок",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Corrin Vale",
+      "ru": "Коррин Вейл",
+      "uk": "Коррін Вейл"
+    },
+    {
+      "en": "Merrowland",
+      "ru": "Мерроуленд",
+      "uk": "Мерроуленд"
+    },
+    {
+      "en": "Estvar",
+      "ru": "Эствар",
+      "uk": "Ествар"
+    },
+    {
+      "en": "Cape Tarrick",
+      "ru": "мыс Таррик",
+      "uk": "мис Таррік"
+    }
+  ],
+  "developments": [
+    {
+      "development": 1,
+      "state": "unchanged",
+      "title": "Merrowland detains the Estvar tanker Corrin Vale",
+      "summary": "The coast guard of Merrowland stopped the Estvar tanker Corrin Vale off Cape Tarrick on 8 July 2031 and led it into harbor. Where the ship was at that moment is disputed: the coast guard puts it in Merrow waters, the owner on the open sea. Officers sealed the cargo, fuel oil that Merrowland calls smuggled. The crew stayed on board. The owner said the papers were in order and asked Estvar for help.",
+      "first_day": "2031-07-08",
+      "last_day": "2031-07-09",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The tanker was in the waters of Merrowland when it was stopped",
+              "statements": [
+                "1.q1a",
+                "3.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1,
+                3
+              ],
+              "articles": [
+                "1.a1",
+                "3.a1"
+              ]
+            },
+            {
+              "claim": "The tanker was on the open sea when it was stopped",
+              "statements": [
+                "6.q1b",
+                "7.q1b"
+              ],
+              "own_voice": true,
+              "quote_from": "6.q1b",
+              "outlets": [
+                6,
+                7
+              ],
+              "articles": [
+                "6.a1",
+                "7.a1"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "6.q1b",
+          "original": "Судно зупинили там, де береговій охороні нема чого робити.",
+          "english": "They stopped the ship where a coast guard has no business.",
+          "lang": "uk",
+          "article": "6.a1"
+        }
+      ]
+    },
+    {
+      "development": 2,
+      "state": "grown",
+      "title": "Merrowland opens a smuggling case over the tanker Corrin Vale",
+      "summary": "Prosecutors in Merrowland opened a smuggling case against the captain of the Estvar tanker Corrin Vale on 10 July 2031, two days after the coast guard had led the ship into harbor. Estvar answered the next day by closing its ports to Merrow ships. Inspectors are going through the ship's papers, and the crew is still on board. The owner repeated that the ship had been stopped on the open sea, which the prosecutors deny. No date has been set for a hearing.",
+      "first_day": "2031-07-10",
+      "last_day": "2031-07-11",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The tanker was in the waters of Merrowland when it was stopped",
+              "statements": [
+                "1.q1a",
+                "3.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1,
+                3
+              ],
+              "articles": [
+                "1.a2",
+                "3.a2"
+              ]
+            },
+            {
+              "claim": "The tanker was on the open sea when it was stopped",
+              "statements": [
+                "7.q1b",
+                "6.q1b"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                7,
+                6
+              ],
+              "articles": [
+                "7.a2",
+                "6.a2",
+                "6.a3"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": []
+    }
+  ],
+  "published": {
+    "title": "Merrowland detains an Estvar tanker off Cape Tarrick",
+    "summary": "Merrowland is holding the Estvar tanker Corrin Vale in harbor over a cargo it calls smuggled. Its coast guard stopped the ship off Cape Tarrick on 8 July 2031, at a place the two countries dispute, and led it in. Prosecutors in Merrowland then opened a smuggling case against the captain. Estvar answered the case by closing its ports to Merrow ships. The crew is still on board while inspectors go through the ship's papers.",
+    "persistent_contradictions": [
+      {
+        "side_a": {
+          "claim": "The tanker was in the waters of Merrowland when it was stopped",
+          "developments": [
+            1,
+            2
+          ],
+          "articles": [
+            {
+              "development": 1,
+              "article": "1.a1"
+            },
+            {
+              "development": 1,
+              "article": "3.a1"
+            },
+            {
+              "development": 2,
+              "article": "1.a2"
+            },
+            {
+              "development": 2,
+              "article": "3.a2"
+            }
+          ],
+          "quote_from": []
+        },
+        "side_b": {
+          "claim": "The tanker was on the open sea when it was stopped",
+          "developments": [
+            1,
+            2
+          ],
+          "articles": [
+            {
+              "development": 1,
+              "article": "6.a1"
+            },
+            {
+              "development": 1,
+              "article": "7.a1"
+            },
+            {
+              "development": 2,
+              "article": "7.a2"
+            },
+            {
+              "development": 2,
+              "article": "6.a2"
+            }
+          ],
+          "quote_from": [
+            {
+              "development": 1,
+              "statement": "6.q1b"
+            }
+          ]
+        },
+        "developments": [
+          1,
+          2
+        ],
+        "note": "Whether the stop was an arrest or a seizure rests on it.",
+        "pinned": true
+      }
+    ],
+    "systematic_differences": []
+  },
+  "removed_developments": []
+}

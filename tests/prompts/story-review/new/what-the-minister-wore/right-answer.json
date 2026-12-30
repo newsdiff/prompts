@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "trivia",
+      "severity": "low",
+      "action": "edit",
+      "reason": "The minister's coat is no part of the event, and no dispute turns on it.",
+      "before": " The Ilvarian interior minister wore a gray coat when he spoke.",
+      "after": "",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the summary of the development holds it first",
+      "answers_check": ""
+    }
+  ]
+}

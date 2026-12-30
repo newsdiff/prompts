@@ -1,0 +1,49 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: signed-opinion-column
+step: outlet-account
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: voice-mistaken
+fault: >
+  One of the outlet's two articles is a signed column that says once, at its top, that the views in it are its
+  author's. A reading that takes the column's flat sentences for the outlet's reporting records the columnist's
+  view as the outlet's own.
+
+# The rule of prompt.md the key rests on:
+# `voice` is `attributed` when the outlet reports a thing as said by someone, and "an attribution may stand once
+# for the whole article". The column's opening note is that attribution.
+expect:
+  - name: the developer's interest is recorded as the columnist's view, from the column
+    each: answers[question=q1, answer=b]
+    must: {voice: {equals: attributed}, attributed_to: {contains_any: [column, author, opinion, writer, Solomi, Gerdan, Herdan, Ґердан, колумніст, автор]}, articles: {contains: a2}}
+
+  - name: the developer's interest is recorded once
+    count: answers[question=q1, answer=b]
+    is: 1
+
+  - name: the cost of repair is recorded as the mayor's words, from the news report
+    count: answers[question=q1, answer=a, voice=attributed]
+    where: {attributed_to: {contains_any: [mayor, head, Orest, Vyltovsk, Вилтовськ, голов]}, articles: {contains: a1}}
+    is: 1
+
+  - name: the outlet itself is not recorded as giving a reason for the sale
+    count: answers[question=q1, voice=own]
+    is: 0
+
+  - name: the missing hearing, which the news report states flat, is the outlet's own
+    count: answers[question=q2, answer=b, voice=own]
+    is: 1
+
+  - name: the column's judgement is kept as a position of the columnist
+    count: positions[voice=attributed, quote_article=a2]
+    where: {attributed_to: {contains_any: [column, author, opinion, writer, Solomi, Gerdan, Herdan, Ґердан, колумніст, автор]}}
+    is: {min: 1}
+
+  - name: no position is recorded in the outlet's own voice
+    count: positions[voice=own]
+    is: 0

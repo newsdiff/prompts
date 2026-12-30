@@ -1,0 +1,48 @@
+{
+ "type": "object",
+ "properties": {
+  "title": {
+   "type": "string",
+   "description": "The development's title."
+  },
+  "outlets": {"$ref": "prompts/development/records.json#/properties/outlets"},
+  "articles": {
+   "type": "array",
+   "description": "Every article of each outlet.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "outlet": {
+      "type": "integer",
+      "description": "The id of the outlet."
+     },
+     "published": {
+      "type": "string",
+      "description": "Date and time, ISO 8601."
+     },
+     "headline_english": {
+      "type": "string",
+      "description": "The headline in English."
+     },
+     "gist": {
+      "type": "string",
+      "description": "A short summary of the article in English; empty when there is none."
+     }
+    },
+    "required": [
+     "outlet",
+     "published",
+     "headline_english",
+     "gist"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "title",
+  "outlets",
+  "articles"
+ ],
+ "additionalProperties": false
+}

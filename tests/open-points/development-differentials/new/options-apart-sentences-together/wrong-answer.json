@@ -1,0 +1,34 @@
+{
+  "summary": "Glass was found in bread from the bakery in Sadovychi on Monday 5 May.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The bakery kept the find to itself",
+          "statements": [
+            "2.q1a",
+            "5.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The bakery warned its customers",
+          "statements": [
+            "8.q1b",
+            "11.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

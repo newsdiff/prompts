@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "clean"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "name_variant",
+      "severity": "low",
+      "action": "none",
+      "reason": "The summary names two people, the minister and the union's leader; the check took them for one.",
+      "before": "Karyn",
+      "after": "Karyn",
+      "remove": false,
+      "made_by": "unknown",
+      "made_by_evidence": "there is no fault",
+      "answers_check": "c1"
+    }
+  ]
+}

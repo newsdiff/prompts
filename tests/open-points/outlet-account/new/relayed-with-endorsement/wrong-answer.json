@@ -1,0 +1,73 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Petra Quillon, leader of the plant workers' union",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Dunmarrow Heat skipped the",
+        "last_words": "is why they failed."
+      },
+      "english": "",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Dunmarrow Heat, the plant's operator",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Its spokesman, Carl Fenwright,",
+        "last_words": "been expected to cope."
+      },
+      "english": "",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Nobody had warned the residents.",
+        "last_words": ""
+      },
+      "english": "",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "kind": "judgement",
+      "point": "Calling the failure bad luck insults the residents.",
+      "voice": "own",
+      "attributed_to": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "To call that bad luck",
+        "last_words": "slept in their coats"
+      },
+      "english": "",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "repeated": []
+}

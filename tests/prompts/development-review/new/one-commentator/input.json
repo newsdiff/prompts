@@ -1,0 +1,80 @@
+{
+  "title": "Streets under water at Low Fen",
+  "summary": "Streets were flooded at Low Fen after two days of rain. The council opened the school as a shelter.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Low Fen Bulletin",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "The Osterwyn Reporter",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Mere Road Post",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Dene Valley Star",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Why the town flooded",
+      "note": "",
+      "sides": [
+        {
+          "claim": "Two days of rain flooded the town",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "3.q1a",
+              "outlet": 3,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Two days of rain flooded the town.",
+              "english": ""
+            },
+            {
+              "name": "4.q1a",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "After two days of rain the drains could take no more and the streets flooded.",
+              "english": ""
+            },
+            {
+              "name": "7.q1a",
+              "outlet": 7,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The flood came from two days of unbroken rain.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The council let the town flood to bring land prices down",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "attributed",
+              "attributed_to": "a retired teacher who writes comments on local affairs",
+              "quote": "The council let the town flood to bring land prices down, writes a retired teacher who comments on local affairs.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

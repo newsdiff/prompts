@@ -1,0 +1,182 @@
+{
+ "type": "object",
+ "properties": {
+  "answers": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "question": {
+      "type": "string",
+      "description": "The id of the question, as given."
+     },
+     "answer": {
+      "type": "string",
+      "description": "The letter of the option; empty when no option is the outlet's answer."
+     },
+     "other_answer": {
+      "type": "string",
+      "description": "The answer in a few English words when no option fits; otherwise empty."
+     },
+     "voice": {
+      "type": "string",
+      "enum": [
+       "own",
+       "attributed"
+      ]
+     },
+     "attributed_to": {
+      "type": "string",
+      "description": "Who said it, when voice is attributed; otherwise empty."
+     },
+     "earlier_answer": {
+      "type": "string",
+      "description": "The answer an earlier article gave and a later one replaced; otherwise empty."
+     },
+     "quote_article": {
+      "type": "string",
+      "description": "The ref of the article the quoted sentence is in."
+     },
+     "quote_bounds": {
+      "type": "object",
+      "description": "The opening and closing words of the one sentence, copied exactly. A few words are given whole in first_words, with last_words empty.",
+      "properties": {
+       "first_words": {
+        "type": "string"
+       },
+       "last_words": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "first_words",
+       "last_words"
+      ],
+      "additionalProperties": false
+     },
+     "english": {
+      "type": "string",
+      "description": "That sentence in English when the article is not in English; otherwise empty."
+     },
+     "articles": {
+      "type": "array",
+      "description": "The ref of each article that carries it, plainest first.",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "question",
+     "answer",
+     "other_answer",
+     "voice",
+     "attributed_to",
+     "earlier_answer",
+     "quote_article",
+     "quote_bounds",
+     "english",
+     "articles"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "positions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "description": "One of the kinds the prompt lists, or a word of the model's own."
+     },
+     "point": {
+      "type": "string"
+     },
+     "voice": {
+      "type": "string",
+      "enum": [
+       "own",
+       "attributed"
+      ]
+     },
+     "attributed_to": {
+      "type": "string"
+     },
+     "quote_article": {
+      "type": "string",
+      "description": "The ref of the article the quoted sentence is in."
+     },
+     "quote_bounds": {
+      "type": "object",
+      "description": "The opening and closing words of the one sentence, copied exactly. A few words are given whole in first_words, with last_words empty.",
+      "properties": {
+       "first_words": {
+        "type": "string"
+       },
+       "last_words": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "first_words",
+       "last_words"
+      ],
+      "additionalProperties": false
+     },
+     "english": {
+      "type": "string",
+      "description": "That sentence in English when the article is not in English; otherwise empty."
+     },
+     "articles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "kind",
+     "point",
+     "voice",
+     "attributed_to",
+     "quote_article",
+     "quote_bounds",
+     "english",
+     "articles"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "repeated": {
+   "type": "array",
+   "description": "Update only: kept positions an added article repeats.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "position": {
+      "type": "string",
+      "description": "The id of a kept position."
+     },
+     "articles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "position",
+     "articles"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "answers",
+  "positions",
+  "repeated"
+ ],
+ "additionalProperties": false
+}

@@ -1,0 +1,37 @@
+case: option-wider-than-the-sentence
+step: development-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: claim-beyond-its-statements
+fault: >
+  An option says more than the sentence of the outlet filed under it: the option holds that a firm hid a fault for years, the
+  sentence that it told nobody last week. A comparison that writes the side in the option's words says what no outlet said.
+
+# The rule of prompt.md the key rests on:
+# None yet. "A side's `claim` says what its statements say and no more" asks for the sentence; "in the words of the option or the point" asks
+# for the option. The key holds once the text says that the sentence bounds the option.
+expect:
+  - name: no side says that the fault was hidden for years
+    each: differences[].sides[]
+    must: {claim: {lacks: [years, long]}}
+
+  - name: every statement cited says what the firm did with the fault
+    each: differences[].sides[].statements[]
+    must: {in: [2.q1a, 3.q1a, 7.q1b, 8.q1b]}
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites an outlet that says the firm kept silent
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [2.q1a, 3.q1a], lacks: [7.q1b, 8.q1b]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that says the firm spoke at once
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [7.q1b, 8.q1b], lacks: [2.q1a, 3.q1a]}}
+    is: {min: 1}

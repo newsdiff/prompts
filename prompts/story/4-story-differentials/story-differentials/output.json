@@ -1,0 +1,411 @@
+{
+ "type": "object",
+ "properties": {
+  "title": {
+   "type": "string",
+   "description": "120 characters at most."
+  },
+  "turns": {
+   "type": "array",
+   "description": "What happened, in order; five at most.",
+   "items": {
+    "type": "string"
+   }
+  },
+  "summary": {
+   "type": "string",
+   "description": "About 100 words."
+  },
+  "persistent_contradictions": {
+   "type": "array",
+   "description": "Contradictions that persist across developments; empty when there is none.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "side_a": {
+      "type": "object",
+      "properties": {
+       "claim": {
+        "type": "string",
+        "description": "What the side tells its reader."
+       },
+       "developments": {
+        "type": "array",
+        "description": "The developments the side runs through.",
+        "items": {
+         "type": "integer"
+        }
+       },
+       "articles": {
+        "type": "array",
+        "description": "The articles that carry the side.",
+        "items": {
+         "type": "object",
+         "properties": {
+          "development": {
+           "type": "integer"
+          },
+          "article": {
+           "type": "string",
+           "description": "The article's label inside its development, as 2.a1."
+          }
+         },
+         "required": [
+          "development",
+          "article"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "quote_from": {
+        "type": "array",
+        "description": "The one quotation of the side, by its development and its statement; empty for none.",
+        "items": {
+         "type": "object",
+         "properties": {
+          "development": {
+           "type": "integer"
+          },
+          "statement": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "development",
+          "statement"
+         ],
+         "additionalProperties": false
+        }
+       }
+      },
+      "required": [
+       "claim",
+       "developments",
+       "articles",
+       "quote_from"
+      ],
+      "additionalProperties": false
+     },
+     "side_b": {
+      "type": "object",
+      "properties": {
+       "claim": {
+        "type": "string",
+        "description": "What the side tells its reader."
+       },
+       "developments": {
+        "type": "array",
+        "description": "The developments the side runs through.",
+        "items": {
+         "type": "integer"
+        }
+       },
+       "articles": {
+        "type": "array",
+        "description": "The articles that carry the side.",
+        "items": {
+         "type": "object",
+         "properties": {
+          "development": {
+           "type": "integer"
+          },
+          "article": {
+           "type": "string",
+           "description": "The article's label inside its development, as 2.a1."
+          }
+         },
+         "required": [
+          "development",
+          "article"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "quote_from": {
+        "type": "array",
+        "description": "The one quotation of the side, by its development and its statement; empty for none.",
+        "items": {
+         "type": "object",
+         "properties": {
+          "development": {
+           "type": "integer"
+          },
+          "statement": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "development",
+          "statement"
+         ],
+         "additionalProperties": false
+        }
+       }
+      },
+      "required": [
+       "claim",
+       "developments",
+       "articles",
+       "quote_from"
+      ],
+      "additionalProperties": false
+     },
+     "developments": {
+      "type": "array",
+      "description": "The developments the contradiction runs through.",
+      "items": {
+       "type": "integer"
+      }
+     },
+     "note": {
+      "type": "string",
+      "description": "Why the split matters."
+     },
+     "pinned": {
+      "type": "boolean",
+      "description": "Shown to a reader first."
+     }
+    },
+    "required": [
+     "side_a",
+     "side_b",
+     "developments",
+     "note",
+     "pinned"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "systematic_differences": {
+   "type": "array",
+   "description": "Differences of coverage or framing that run across the story; empty when there is none.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "aspect": {
+      "type": "string",
+      "description": "The one matter the sides differ on."
+     },
+     "sides": {
+      "type": "array",
+      "description": "Two or more.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "claim": {
+         "type": "string",
+         "description": "What the side tells its reader."
+        },
+        "developments": {
+         "type": "array",
+         "description": "The developments the side runs through.",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "articles": {
+         "type": "array",
+         "description": "The articles that carry the side.",
+         "items": {
+          "type": "object",
+          "properties": {
+           "development": {
+            "type": "integer"
+           },
+           "article": {
+            "type": "string",
+            "description": "The article's label inside its development, as 2.a1."
+           }
+          },
+          "required": [
+           "development",
+           "article"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "quote_from": {
+         "type": "array",
+         "description": "The one quotation of the side, by its development and its statement; empty for none.",
+         "items": {
+          "type": "object",
+          "properties": {
+           "development": {
+            "type": "integer"
+           },
+           "statement": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "development",
+           "statement"
+          ],
+          "additionalProperties": false
+         }
+        }
+       },
+       "required": [
+        "claim",
+        "developments",
+        "articles",
+        "quote_from"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "pinned": {
+      "type": "boolean",
+      "description": "Shown to a reader first."
+     }
+    },
+    "required": [
+     "aspect",
+     "sides",
+     "pinned"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "development_pins": {
+   "type": "array",
+   "description": "Contradictions and framing differences of single developments, shown to a reader first; empty when none deserves it.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "development": {
+      "type": "integer"
+     },
+     "difference": {
+      "type": "string",
+      "description": "The difference's name in that development."
+     }
+    },
+    "required": [
+     "development",
+     "difference"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "pins_withheld": {
+   "type": "array",
+   "description": "Differences weighed for a pin and left without one.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "development": {
+      "type": "integer",
+      "description": "0 for a story-level difference."
+     },
+     "difference": {
+      "type": "string",
+      "description": "The difference's name; for a story-level one its list and its place there counted from 0, as systematic_differences[0]."
+     }
+    },
+    "required": [
+     "development",
+     "difference"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "changes": {
+   "type": "object",
+   "description": "What an update did to the published texts; on a first writing every text is empty and every count 0.",
+   "properties": {
+    "title": {
+     "type": "string",
+     "description": "kept or changed; empty on a first writing."
+    },
+    "summary": {
+     "type": "object",
+     "properties": {
+      "kept": {
+       "type": "integer"
+      },
+      "changed": {
+       "type": "integer"
+      },
+      "added": {
+       "type": "integer"
+      },
+      "removed": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "kept",
+      "changed",
+      "added",
+      "removed"
+     ],
+     "additionalProperties": false
+    },
+    "differences": {
+     "type": "object",
+     "properties": {
+      "kept": {
+       "type": "integer"
+      },
+      "changed": {
+       "type": "integer"
+      },
+      "added": {
+       "type": "integer"
+      },
+      "removed": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "kept",
+      "changed",
+      "added",
+      "removed"
+     ],
+     "additionalProperties": false
+    },
+    "doubts": {
+     "type": "array",
+     "description": "Empty when there was no doubt.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string",
+        "description": "A sentence kept because it could not be told whether it is in question."
+       },
+       "kept": {
+        "type": "boolean"
+       }
+      },
+      "required": [
+       "text",
+       "kept"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "required": [
+    "title",
+    "summary",
+    "differences",
+    "doubts"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "title",
+  "turns",
+  "summary",
+  "persistent_contradictions",
+  "systematic_differences",
+  "development_pins",
+  "pins_withheld",
+  "changes"
+ ],
+ "additionalProperties": false
+}

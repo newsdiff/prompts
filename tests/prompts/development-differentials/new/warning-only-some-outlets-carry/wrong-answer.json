@@ -1,0 +1,34 @@
+{
+  "summary": "Eighteen children at the school in Kolosvetsk fell ill after eating in its canteen. Food had spoiled there when a refrigerator failed. Two local outlets reported that the school had been told of the failure a week earlier.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The school had been told a week earlier that its refrigerator had failed",
+          "statements": [
+            "3.q2a",
+            "6.q2a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The school had not been told that its refrigerator had failed",
+          "statements": [
+            "9.q1a",
+            "12.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

@@ -1,0 +1,40 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "",
+      "other_answer": "a swarm of bees in the central signal box",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Every tram in Ostrel",
+        "last_words": "all five lines meet."
+      },
+      "english": "",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q3",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Nobody was hurt, and",
+        "last_words": "signalman was not stung."
+      },
+      "english": "",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": []
+}

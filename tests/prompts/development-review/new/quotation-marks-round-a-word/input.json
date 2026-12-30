@@ -1,0 +1,67 @@
+{
+  "title": "Tram depot reorganized at Verkhny Selnik",
+  "summary": "The tram depot of Verkhny Selnik merged its two repair shops on 1 June.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Сельницкий обозреватель",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Дальняя пристань",
+      "country_code": "XA"
+    },
+    {
+      "id": 9,
+      "name": "Луговой край",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "The change at the depot",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The depot is going through a \"reform\"",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "4.q1a",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Депо переживает «реформу».",
+              "english": "The depot is going through a \"reform\"."
+            }
+          ]
+        },
+        {
+          "claim": "The depot is going through a reform",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1b",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "В депо идёт реформа.",
+              "english": "A reform is under way at the depot."
+            },
+            {
+              "name": "9.q1b",
+              "outlet": 9,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Депо переживает реформу.",
+              "english": "The depot is going through a reform."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

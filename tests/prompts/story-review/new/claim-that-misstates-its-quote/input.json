@@ -1,0 +1,129 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Veldaran Wire",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 4,
+      "name": "Morvan Evening",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Brennik",
+      "ru": "Бренник",
+      "uk": "Бреннік"
+    }
+  ],
+  "story": {
+    "title": "",
+    "summary": "",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Water plant in Brennik switches its filters on again",
+      "summary": "The water plant of Brennik switched its filters on again on 2 June 2031, after sending untreated water to the city. The plant's director said that a failed pump had stopped the filters. The engineers' union said that they had been switched off to save power. The city council will question both.",
+      "first_day": "2031-06-02",
+      "last_day": "2031-06-03",
+      "article_count": 8,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "A failed pump stopped the filters",
+              "statements": [
+                "1.q1a",
+                "2.q1a"
+              ],
+              "own_voice": false,
+              "quote_from": "",
+              "outlets": [
+                1,
+                2
+              ],
+              "articles": [
+                "1.a1",
+                "2.a1"
+              ]
+            },
+            {
+              "claim": "The filters were switched off to save power",
+              "statements": [
+                "3.q1b",
+                "4.q1b"
+              ],
+              "own_voice": false,
+              "quote_from": "",
+              "outlets": [
+                3,
+                4
+              ],
+              "articles": [
+                "3.a1",
+                "4.a1"
+              ]
+            }
+          ]
+        },
+        {
+          "difference": "d2",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest never hears that the plant knew.",
+          "sides": [
+            {
+              "claim": "The plant knew for three weeks that the water was untreated",
+              "statements": [
+                "4.p1"
+              ],
+              "own_voice": true,
+              "quote_from": "4.p1",
+              "outlets": [
+                4
+              ],
+              "articles": [
+                "4.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "4.p1",
+          "original": "Три недели город пил неочищенную воду, и девять дней из них завод об этом знал",
+          "english": "For three weeks the city drank untreated water, and for nine days of them the plant knew it.",
+          "lang": "ru",
+          "article": "4.a1"
+        }
+      ]
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

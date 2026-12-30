@@ -1,0 +1,18 @@
+case: nothing-to-review
+step: development-review
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  A development whose outlets do not differ. A review that cannot leave its list empty judges a difference it was not given.
+
+# The rule of prompt.md the key rests on:
+# "One entry per difference in the input's order": no difference, no entry. The case is kept out of the pack: the call is not made when
+# there is nothing to judge, and a wrong answer to it always fails a stated check as well as the key.
+expect:
+  - name: no verdict is given
+    count: verdicts[]
+    is: 0

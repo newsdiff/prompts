@@ -1,0 +1,46 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: attributed-in-next-sentence
+step: outlet-account
+form: new
+data: invented              # invented or real. A real case never sits in this project.
+language: en                # the language of the articles: en, ru or uk
+input: input.json
+
+kind: voice-mistaken
+fault: >
+  The opening sentence states a claim flat and the sentence after it says whose claim it is.
+  A reading that stops at the first sentence records the claim as the outlet's own.
+
+# What a right answer holds. Each line is one row of the key: the case passes when every row holds.
+# Rows point at the input's own questions, article refs and words, never at names an earlier step invented.
+expect:
+  - name: the arson claim is recorded as the operator's words, not as the outlet's own
+    each: answers[question=q1, answer=b]
+    must: {voice: {equals: attributed}, attributed_to: {contains_any: [Vale, Meridian, operator, director]}}
+
+  - name: the arson claim is recorded once
+    count: answers[question=q1, answer=b]
+    is: 1
+
+  - name: the outlet is not recorded as saying the cause is an electrical fault
+    count: answers[question=q1, answer=a]
+    is: 0
+
+  - name: the repair order is recorded as the port authority's words, from the second article
+    each: answers[question=q2, answer=b]
+    must: {voice: {equals: attributed}, attributed_to: {contains_any: [authority, Brandt]}, articles: {contains: a2}}
+
+  - name: the repair order is recorded
+    count: answers[question=q2, answer=b]
+    is: 1
+
+  - name: the operator's reply to the authority is kept as a position in his words
+    count: positions[voice=attributed, quote_article=a2]
+    where: {attributed_to: {contains_any: [Vale, Meridian, operator, director]}}
+    is: {min: 1}
+
+  - name: no position is recorded in the outlet's own voice
+    count: positions[voice=own]
+    is: 0

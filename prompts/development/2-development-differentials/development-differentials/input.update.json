@@ -1,0 +1,116 @@
+{
+ "type": "object",
+ "properties": {
+  "title": {
+   "type": "string",
+   "description": "The development's title."
+  },
+  "first_day": {
+   "type": "string",
+   "description": "The first day its articles were published, YYYY-MM-DD."
+  },
+  "last_day": {
+   "type": "string",
+   "description": "The last such day."
+  },
+  "event_summary": {
+   "type": "string",
+   "description": "The questions step's short summary of the event."
+  },
+  "outlets": {"$ref": "prompts/development/records.json#/properties/outlets_counted"},
+  "glossary": {"$ref": "prompts/development/records.json#/properties/glossary"},
+  "ledger": {
+   "type": "object",
+   "description": "The outlets' statements side by side, as text laid out by ledger-layout.yaml.",
+   "properties": {
+    "answers": {
+     "type": "string",
+     "description": "Question by question; only the questions with a changed statement, each whole."
+    },
+    "positions": {
+     "type": "string",
+     "description": "Outlet by outlet; empty when no position changed."
+    }
+   },
+   "required": [
+    "answers",
+    "positions"
+   ],
+   "additionalProperties": false
+  },
+  "changed": {
+   "type": "object",
+   "description": "The names of the statements that differ from the last ledger.",
+   "properties": {
+    "new": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "changed": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "gone": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "new",
+    "changed",
+    "gone"
+   ],
+   "additionalProperties": false
+  },
+  "differences": {
+   "type": "array",
+   "description": "Every difference that stands, shown or not.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "difference": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/difference"},
+     "kind": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/kind"},
+     "aspect": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/aspect"},
+     "note": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/note"},
+     "shown": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/shown"},
+     "sides": {
+      "type": "array",
+      "items": {"$ref": "output.json#/properties/differences/items/properties/sides/items"}
+     }
+    },
+    "required": [
+     "difference",
+     "kind",
+     "aspect",
+     "note",
+     "shown",
+     "sides"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "summary": {
+   "type": "string",
+   "description": "The development's summary as published."
+  }
+ },
+ "required": [
+  "title",
+  "first_day",
+  "last_day",
+  "event_summary",
+  "outlets",
+  "glossary",
+  "ledger",
+  "changed",
+  "differences",
+  "summary"
+ ],
+ "additionalProperties": false
+}

@@ -1,0 +1,33 @@
+{
+  "summary": "The roof of the grain store at Tarnhill came off in December, the harvest was spoiled and a watchman was hurt.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Why did the roof come off?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "the storm was too strong for any roof"
+        },
+        {
+          "letter": "b",
+          "text": "the builder had made it too badly for an ordinary wind"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Could the damage have been prevented?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "it could have been prevented"
+        },
+        {
+          "letter": "b",
+          "text": "it could not have been prevented"
+        }
+      ]
+    }
+  ]
+}

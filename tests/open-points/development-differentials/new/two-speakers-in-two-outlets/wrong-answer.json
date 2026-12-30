@@ -1,0 +1,32 @@
+{
+  "summary": "Harbour pilots at Dunmarrow stayed ashore for a third day on 7 August.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Pilots' strike",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The pilots are holding the port hostage",
+          "statements": [
+            "3.p1"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        },
+        {
+          "claim": "The talks should go on under a mediator",
+          "statements": [
+            "8.p2"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Bell of Zvonaryov Yar vanishes from its tower",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Колокольный листок",
+      "country_code": "XE"
+    },
+    {
+      "id": 2,
+      "name": "Степная сорока",
+      "country_code": "XE"
+    },
+    {
+      "id": 3,
+      "name": "The Northmere Standard",
+      "country_code": "XF"
+    }
+  ],
+  "articles": [
+    {
+      "outlet": 1,
+      "published": "2031-08-09T06:00:00Z",
+      "headline_english": "Bell stolen by scrap dealers",
+      "gist": "Scrap dealers stole the bell of Zvonaryov Yar, the article says."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-08-09T08:30:00Z",
+      "headline_english": "Who took the bell is not established",
+      "gist": "The bell is gone. The article insists that it is not established who took it, and calls the talk of scrap dealers a rumour."
+    },
+    {
+      "outlet": 3,
+      "published": "2031-08-10T09:00:00Z",
+      "headline_english": "Priest sold the bell",
+      "gist": "The priest sold the bell to pay for a new roof, the article says."
+    }
+  ]
+}

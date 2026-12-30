@@ -1,0 +1,36 @@
+case: option-that-gives-no-answer
+step: event-questions
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  One outlet reports the quarrel and takes no side. The answer gives it an option of its own, "it is left open", though
+  an outlet that gives no answer simply picks nothing.
+
+# The rule of prompt.md the key rests on:
+# "No option says that an outlet is silent, neutral, leaves the matter open or gives no answer: an outlet that does not
+# answer picks nothing."
+expect:
+  - name: no option says that an outlet takes no side or leaves the matter open
+    each: questions[].options[].text
+    must:
+      lacks: [left open, leaves open, remains open, open question, unclear, undecided, unresolved, neutral, no side,
+              no view, no answer, no position, not say, not stated, not addressed, silent]
+  
+  - name: that the painting is a forgery is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [forg, fake, copy, imitation, not genuine]
+    is: {min: 1}
+  
+  - name: that the painting is genuine is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [genuine, authentic, original, "by the artist"]
+        lacks: "not "
+    is: {min: 1}

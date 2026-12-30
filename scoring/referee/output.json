@@ -1,0 +1,64 @@
+{
+ "type": "object",
+ "properties": {
+  "faults": {
+   "type": "array",
+   "description": "Each broken instruction once; empty when none is broken.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "item": {
+      "type": "string",
+      "description": "The part of the answer that holds the fault; empty for something left out that belongs to no part."
+     },
+     "kind": {
+      "type": "string",
+      "description": "The name of one of the kinds given."
+     },
+     "rule": {
+      "type": "object",
+      "description": "The sentence of the instructions that is broken.",
+      "properties": {
+       "first_words": {
+        "type": "string",
+        "description": "Its opening words, copied exactly."
+       },
+       "last_words": {
+        "type": "string",
+        "description": "Its closing words, copied exactly; empty when first_words holds the whole sentence."
+       }
+      },
+      "required": [
+       "first_words",
+       "last_words"
+      ],
+      "additionalProperties": false
+     },
+     "about": {
+      "type": "array",
+      "description": "The names, ids or numbers in the input that the fault concerns.",
+      "items": {
+       "type": "string"
+      }
+     },
+     "reason": {
+      "type": "string",
+      "description": "One sentence: what the answer does, and what shows the breach."
+     }
+    },
+    "required": [
+     "item",
+     "kind",
+     "rule",
+     "about",
+     "reason"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "faults"
+ ],
+ "additionalProperties": false
+}

@@ -1,0 +1,88 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Orest Vyltovskyi, mayor of Sumrava",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "За його словами, кошторис",
+        "last_words": "продаж залишився єдиним виходом."
+      },
+      "english": "According to him, the estimate exceeded all the yearly spending on parks, so a sale was the only way left.",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Solomiia Gerdan, columnist",
+      "earlier_answer": "",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Оранжерею продали тому, що",
+        "last_words": "площі п'ять хвилин пішки."
+      },
+      "english": "The glasshouse was sold because a developer liked the plot: a hectare in the centre, a park beside it, five minutes on foot to the square.",
+      "articles": [
+        "a2"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Громадських слухань перед голосуванням не проводили.",
+        "last_words": ""
+      },
+      "english": "No public hearing was held before the vote.",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "kind": "judgement",
+      "point": "Selling the glasshouse is a surrender, not good management.",
+      "voice": "attributed",
+      "attributed_to": "Solomiia Gerdan, columnist",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Це не господарювання",
+        "last_words": "капітуляція з печаткою"
+      },
+      "english": "This is not management, this is surrender with an official stamp on it.",
+      "articles": [
+        "a2"
+      ]
+    },
+    {
+      "kind": "blame",
+      "point": "The councillors who voted for the sale will have to answer for it.",
+      "voice": "attributed",
+      "attributed_to": "Solomiia Gerdan, columnist",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Чотирнадцять депутатів, які підняли руки",
+        "last_words": "прийдуть туди шукати лимон"
+      },
+      "english": "The fourteen councillors who raised their hands will one day have to look in the eye the children who come there looking for the lemon tree.",
+      "articles": [
+        "a2"
+      ]
+    }
+  ],
+  "repeated": []
+}

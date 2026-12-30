@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "single_voice",
+      "reason": "The second side is the opinion of one commentator, carried by one outlet.",
+      "rejected_sides": []
+    }
+  ]
+}

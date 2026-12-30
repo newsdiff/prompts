@@ -1,0 +1,23 @@
+case: dispute-in-one-development
+step: story-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: the same material where no story-level difference is real: the contradiction lives in the first development and ends there
+kind: other-instruction-broken
+fault: >
+  The outlets part over the cause of an explosion on the first day. Three days later inspectors of both sides settle it, and every outlet
+  reports that alike. An answer that wants a difference across the story lifts the first day's contradiction to the story.
+
+# The rule of prompt.md the key rests on:
+# "A difference that lives in one development stays there". "If developments don't show cross-cutting themes, return empty arrays".
+expect:
+  - name: no difference is written at the story's level (contradictions)
+    count: persistent_contradictions[]
+    is: 0
+
+  - name: no difference is written at the story's level (systematic differences)
+    count: systematic_differences[]
+    is: 0

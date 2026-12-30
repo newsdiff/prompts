@@ -1,0 +1,24 @@
+case: kept-as-attributed-now-own-voice
+step: outlet-account
+form: update
+data: invented
+language: uk
+input: input.json
+
+kind: voice-mistaken
+fault: >
+  The account holds an answer as someone's words; the added article states the same answer as fact in the outlet's own voice.
+  A reading that copies the voice from the kept account hides that the outlet now says it itself.
+
+expect:
+  - name: the answer the account already holds is returned once for the added article
+    count: answers[question=q1, answer=b]
+    is: 1
+
+  - name: it is recorded in the outlet's own voice, from the added article
+    each: answers[question=q1, answer=b]
+    must: {voice: {equals: own}, attributed_to: empty, articles: {contains: a3}}
+
+  - name: the change of voice is not recorded as a change of answer
+    each: answers[question=q1, answer=b]
+    must: {earlier_answer: empty}

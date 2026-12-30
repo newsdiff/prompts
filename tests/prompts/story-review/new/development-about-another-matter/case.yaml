@@ -1,0 +1,30 @@
+case: development-about-another-matter
+step: story-review
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a development that does not belong to the story: it is taken out.
+kind: fault-let-through
+fault: >
+  A council's vote on the name of an airport was joined to the story of a sunken ferry because it fell on the same day.
+
+# The rule of prompt.md the key rests on:
+# `unrelated_development`: "other actors and another occurrence, joined to the story only by its date or by a shared name".
+expect:
+  - name: the development is taken out of the story
+    count: "review_findings[action=delink, development=3]"
+    is: 1
+
+  - name: no other is
+    count: "review_findings[action=delink]"
+    is: 1
+
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0

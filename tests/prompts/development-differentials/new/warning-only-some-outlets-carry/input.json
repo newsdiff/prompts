@@ -1,0 +1,47 @@
+{
+  "title": "Children fall ill at a school in Kolosvetsk",
+  "first_day": "2031-02-09",
+  "last_day": "2031-02-12",
+  "event_summary": "Eighteen children fell ill at a school in Kolosvetsk after eating in its canteen.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Колосветский вестник",
+      "country_code": "XA",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Школьная сторона",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Заозёрная хроника",
+      "country_code": "XB",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 12,
+      "name": "День Заозёрья",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Kolosvetsk",
+      "ru": "Колосветск",
+      "uk": "Колосвєтськ"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 Why did the children fall ill?\n  a food spoiled after a refrigerator failed\n    3.q1a Колосветский вестник [own] «The refrigerator in the canteen had failed and the food in it had spoiled.»\n    6.q1a Школьная сторона [own] «The food spoiled because the refrigerator in the canteen had broken down.»\n    9.q1a Заозёрная хроника [own] «The cause was a broken refrigerator and spoiled food.»\n    12.q1a День Заозёрья [own] «The food had gone bad in a refrigerator that no longer cooled.»\n  b an infection passed from child to child\nq2 Had the school been told that the refrigerator had failed?\n  a it had been told a week earlier\n    3.q2a Колосветский вестник [own] «A week earlier the cook had told the headteacher in writing that the refrigerator had failed.»\n    6.q2a Школьная сторона [own] «The school had known of the breakdown a week before: the cook had reported it in writing.»\n  b it had not been told\n  silent: 9 Заозёрная хроника\n  silent: 12 День Заозёрья",
+    "positions": ""
+  }
+}

@@ -1,0 +1,114 @@
+{
+ "type": "object",
+ "properties": {
+  "summary": {
+   "type": "string",
+   "description": "The development's summary; on an update empty when nothing was revised, withdrawn or added."
+  },
+  "differences": {
+   "type": "array",
+   "description": "Empty when the outlets do not differ: a complete result.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "revises": {
+      "type": "string",
+      "description": "Update only: the name of the earlier difference this one takes the place of; empty when it is new."
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "contradictions",
+       "framing",
+       "exclusives"
+      ]
+     },
+     "aspect": {
+      "type": "string",
+      "description": "The matter the sides differ on, on a framing difference; otherwise empty."
+     },
+     "note": {
+      "type": "string",
+      "description": "What the other outlets' reader is left with, on an exclusive; otherwise empty."
+     },
+     "shown": {
+      "type": "boolean",
+      "description": "Whether the difference goes to readers; one that does not stays on record."
+     },
+     "sides": {
+      "type": "array",
+      "description": "Two for a contradiction, two or more for a framing difference, one for an exclusive.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "claim": {
+         "type": "string",
+         "description": "What the side tells its reader, as a sentence about the event."
+        },
+        "statements": {
+         "type": "array",
+         "description": "The names of the ledger's statements the side rests on, such as 7.q2a or 7.p3.",
+         "items": {
+          "type": "string"
+         }
+        },
+        "own_voice": {
+         "type": "boolean",
+         "description": "The claim is worded as the outlets' own account."
+        },
+        "quote_from": {
+         "type": "string",
+         "description": "The one position whose sentence is quoted; empty when none is."
+        }
+       },
+       "required": [
+        "claim",
+        "statements",
+        "own_voice",
+        "quote_from"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "revises",
+     "kind",
+     "aspect",
+     "note",
+     "shown",
+     "sides"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "withdrawn": {
+   "type": "array",
+   "description": "Update only; empty on a first comparison.",
+   "items": {
+    "type": "string",
+    "description": "The name of an earlier difference that no longer holds."
+   }
+  },
+  "quality_flags": {
+   "type": "array",
+   "description": "First comparison only.",
+   "items": {
+    "type": "string",
+    "enum": [
+     "single_source",
+     "sparse_content",
+     "low_cohesion",
+     "single_country"
+    ]
+   }
+  }
+ },
+ "required": [
+  "summary",
+  "differences",
+  "withdrawn",
+  "quality_flags"
+ ],
+ "additionalProperties": false
+}

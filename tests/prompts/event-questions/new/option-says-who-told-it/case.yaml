@@ -1,0 +1,35 @@
+case: option-says-who-told-it
+step: event-questions
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  One outlet states as fact that the dye works coloured the river, another has it from residents. The answer makes two
+  options of the one claim, parted only by who says it.
+
+# The rule of prompt.md the key rests on:
+# "An option is what the reader is told, never how: whether an outlet says it in its own voice or on someone's word is
+# recorded elsewhere and is not an option."
+# No gist holds a reply of the dye works, so no option has a reason to say what somebody said.
+expect:
+  - name: no option says who told the claim or how firmly
+    each: questions[].options[].text
+    must:
+      lacks: [according to, say, said, claim, alleg, report, residents, laborator, as fact, own voice]
+  
+  - name: the dye works is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [dye, works, waste, factory, plant]
+    is: {min: 1}
+  
+  - name: the algae are an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [alga, heat, hot weather, natural]
+    is: {min: 1}

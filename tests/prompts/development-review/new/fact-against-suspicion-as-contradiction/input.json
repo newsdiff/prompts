@@ -1,0 +1,80 @@
+{
+  "title": "Cellars under water at Low Fen",
+  "summary": "Cellars were flooded at Low Fen after the sluice stood open all night. The river board has asked its keeper to explain.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Low Fen Bulletin",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "The Osterwyn Reporter",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Mere Road Post",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Dene Valley Star",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The keeper left the sluice open",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "3.q1a",
+              "outlet": 3,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The keeper left the sluice open all night.",
+              "english": ""
+            },
+            {
+              "name": "4.q1a",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The sluice stood open because its keeper had not closed it.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "It is not proven that the keeper left the sluice open",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "7.q1b",
+              "outlet": 7,
+              "voice": "attributed",
+              "attributed_to": "the river board",
+              "quote": "It has not been proven that the keeper left the sluice open, the river board said.",
+              "english": ""
+            },
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "attributed",
+              "attributed_to": "the river board",
+              "quote": "The river board said there was no proof that the keeper had left the sluice open.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

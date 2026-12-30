@@ -1,0 +1,34 @@
+{
+  "summary": "The lift in the Marlow Tower stopped between floors on 3 December with six people inside.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The lift firm hid the fault for years",
+          "statements": [
+            "2.q1a",
+            "3.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The lift firm reported the fault at once",
+          "statements": [
+            "7.q1b",
+            "8.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

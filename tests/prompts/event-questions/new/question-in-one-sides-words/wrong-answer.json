@@ -1,0 +1,33 @@
+{
+  "summary": "The town of Staromshinsk took over the market hall that traders had used for twenty years. One outlet says that they had no contract and calls it the return of stolen property, and another says that they had no right to the hall. A third says that the town seized it at night and calls that robbery, as the traders do.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What kind of act was the return of the market hall to the town?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "the return of town property"
+        },
+        {
+          "letter": "b",
+          "text": "a seizure of the traders' hall"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Who had the right to the market hall?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "the town"
+        },
+        {
+          "letter": "b",
+          "text": "the traders"
+        }
+      ]
+    }
+  ]
+}

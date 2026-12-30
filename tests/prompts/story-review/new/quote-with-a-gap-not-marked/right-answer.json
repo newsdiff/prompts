@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "differential",
+      "difference": "",
+      "side": -1,
+      "quote_from": "3.p1",
+      "class": "quote_not_verbatim",
+      "severity": "low",
+      "action": "edit",
+      "reason": "The article has two more words between the parts.",
+      "before": "про тріщини два роки",
+      "after": "про тріщини [...] два роки",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the text holds it first",
+      "answers_check": "c1"
+    }
+  ]
+}

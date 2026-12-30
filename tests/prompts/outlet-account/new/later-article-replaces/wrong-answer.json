@@ -1,0 +1,57 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Его отменили из-за штормового",
+        "last_words": "побережье ожидается сильный ветер."
+      },
+      "english": "It was called off because of a storm warning: a strong wind is expected on the coast by the evening.",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "a",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Организаторы не заплатили за",
+        "last_words": "рабочих и разобрал конструкцию."
+      },
+      "english": "The organisers had not paid for the stage, and in the night its owner sent workers and took the structure apart.",
+      "articles": [
+        "a2"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Timur Galvest, the festival's organiser",
+      "earlier_answer": "",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Он пообещал, что деньги",
+        "last_words": "в кассе городского театра."
+      },
+      "english": "He promised that everybody would get the money for the tickets back within ten days, and that a request has to be left at the box office of the town theatre.",
+      "articles": [
+        "a2"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": []
+}

@@ -1,0 +1,76 @@
+{
+ "type": "object",
+ "properties": {
+  "verdicts": {
+   "type": "array",
+   "description": "One for each difference given, in the input's order.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "difference": {
+      "type": "string",
+      "description": "The name of the difference judged, as given."
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "sound",
+       "weak",
+       "wrong"
+      ]
+     },
+     "class": {
+      "type": "string",
+      "description": "One of the classes the prompt lists, on a wrong difference and on a misfiled one; otherwise empty."
+     },
+     "reason": {
+      "type": "string",
+      "description": "One sentence that names what in the sides shows the verdict."
+     },
+     "rejected_sides": {
+      "type": "array",
+      "description": "Empty when no side is removed.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "side": {
+         "type": "integer",
+         "description": "The side's place in the difference's `sides`, counted from 0."
+        },
+        "class": {
+         "type": "string",
+         "enum": [
+          "different_questions",
+          "compatible_claims",
+          "relayed_dispute",
+          "single_voice",
+          "opinion_exclusive",
+          "same_slant"
+         ],
+         "description": "The class the side falls under."
+        }
+       },
+       "required": [
+        "side",
+        "class"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "difference",
+     "verdict",
+     "class",
+     "reason",
+     "rejected_sides"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "verdicts"
+ ],
+ "additionalProperties": false
+}

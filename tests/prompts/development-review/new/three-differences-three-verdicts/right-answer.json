@@ -1,0 +1,25 @@
+{
+  "verdicts": [
+    {
+      "difference": "d2",
+      "verdict": "wrong",
+      "class": "compatible_claims",
+      "reason": "Closed on Monday and open on Wednesday are two moments of one road.",
+      "rejected_sides": []
+    },
+    {
+      "difference": "d3",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side believes the farmers blocked the road; a reader of the other believes the police closed it.",
+      "rejected_sides": []
+    },
+    {
+      "difference": "d7",
+      "verdict": "weak",
+      "class": "",
+      "reason": "Both sides tell of a long queue and differ in how strongly they put it.",
+      "rejected_sides": []
+    }
+  ]
+}

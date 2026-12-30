@@ -1,0 +1,96 @@
+{
+  "title": "Ferry crews walk out at Verbokut",
+  "summary": "Ferries did not run at Verbokut on Monday after talks on pay broke down.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Вербокутський вісник",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Правий берег щодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Сельницька площа",
+      "country_code": "XB"
+    },
+    {
+      "id": 7,
+      "name": "Обрії Сельнича",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Who broke off the talks",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The company walked out of the talks",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "attributed",
+              "attributed_to": "the union",
+              "quote": "З переговорів пішла компанія, заявила профспілка.",
+              "english": "The company walked out of the talks, the union said."
+            },
+            {
+              "name": "5.q1a",
+              "outlet": 5,
+              "voice": "attributed",
+              "attributed_to": "the union",
+              "quote": "За словами профспілки, з переговорів вийшла компанія.",
+              "english": "According to the union, the company walked out of the talks."
+            }
+          ]
+        },
+        {
+          "claim": "The union walked out of the talks",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "2.q1b",
+              "outlet": 2,
+              "voice": "attributed",
+              "attributed_to": "the ferry company",
+              "quote": "З переговорів пішла профспілка, заявила поромна компанія.",
+              "english": "The union walked out of the talks, the ferry company said."
+            },
+            {
+              "name": "5.q1b",
+              "outlet": 5,
+              "voice": "attributed",
+              "attributed_to": "the ferry company",
+              "quote": "Поромна компанія відповіла, що з переговорів вийшла профспілка.",
+              "english": "The ferry company replied that it was the union that had walked out of the talks."
+            },
+            {
+              "name": "3.q1b",
+              "outlet": 3,
+              "voice": "attributed",
+              "attributed_to": "the ferry company",
+              "quote": "Профспілка вийшла з переговорів, повідомила поромна компанія.",
+              "english": "The union walked out of the talks, the ferry company said."
+            },
+            {
+              "name": "7.q1b",
+              "outlet": 7,
+              "voice": "attributed",
+              "attributed_to": "the ferry company",
+              "quote": "За словами поромної компанії, з переговорів вийшла профспілка.",
+              "english": "According to the ferry company, the union walked out of the talks."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

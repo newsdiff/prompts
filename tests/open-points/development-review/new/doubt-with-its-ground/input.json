@@ -1,0 +1,80 @@
+{
+  "title": "Skipper held at Tillowmere",
+  "summary": "Harbor police at Tillowmere are holding the skipper of a trawler over a cargo of tobacco.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Tillowmere Gazetteer",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Dene Valley Star",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "The Osterwyn Reporter",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Mere Road Post",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Whether the skipper smuggled",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The skipper smuggled tobacco",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The skipper was smuggling tobacco.",
+              "english": ""
+            },
+            {
+              "name": "5.q1a",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The skipper smuggled the tobacco in his trawler.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The charge against the skipper does not hold: the search of the trawler found no tobacco",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1b",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The charge does not hold: the search of the trawler found no tobacco.",
+              "english": ""
+            },
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The search of the trawler found no tobacco, and the charge falls with that.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

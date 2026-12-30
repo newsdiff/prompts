@@ -1,0 +1,50 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "differential",
+      "difference": "d1",
+      "side": -1,
+      "quote_from": "",
+      "class": "entry_not_a_difference",
+      "severity": "medium",
+      "action": "edit",
+      "reason": "The two counts are of two days.",
+      "before": "Nine people were in the hospitals by noon on 8 July",
+      "after": "",
+      "remove": true,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the text holds it first",
+      "answers_check": ""
+    },
+    {
+      "on": "development",
+      "development": 1,
+      "field": "differential",
+      "difference": "d2",
+      "side": -1,
+      "quote_from": "",
+      "class": "entry_not_a_difference",
+      "severity": "medium",
+      "action": "edit",
+      "reason": "Both sides say that the city acted.",
+      "before": "How the city's answer is judged",
+      "after": "",
+      "remove": true,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the text holds it first",
+      "answers_check": ""
+    }
+  ]
+}

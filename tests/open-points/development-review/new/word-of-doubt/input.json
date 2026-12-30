@@ -1,0 +1,80 @@
+{
+  "title": "Skipper held at Carrick Dene",
+  "summary": "Harbor police at Carrick Dene are holding the skipper of a fishing boat over a cargo of tobacco.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Carrick Dene Weekly",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Dene Valley Star",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "The Osterwyn Reporter",
+      "country_code": "XB"
+    },
+    {
+      "id": 6,
+      "name": "Low Fen Bulletin",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "What the skipper did",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The skipper smuggled tobacco",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "attributed",
+              "attributed_to": "the harbor police",
+              "quote": "The skipper smuggled tobacco, the harbor police said.",
+              "english": ""
+            },
+            {
+              "name": "5.q1a",
+              "outlet": 5,
+              "voice": "attributed",
+              "attributed_to": "the harbor police",
+              "quote": "Harbor police said the skipper had smuggled tobacco.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The skipper allegedly smuggled tobacco",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "2.q1b",
+              "outlet": 2,
+              "voice": "attributed",
+              "attributed_to": "the harbor police",
+              "quote": "The skipper allegedly smuggled tobacco, the harbor police said.",
+              "english": ""
+            },
+            {
+              "name": "6.q1b",
+              "outlet": 6,
+              "voice": "attributed",
+              "attributed_to": "the harbor police",
+              "quote": "The skipper is alleged to have smuggled tobacco, the harbor police said.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

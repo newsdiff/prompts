@@ -1,0 +1,61 @@
+{
+  "summary": "A tram left its rails on a bend in Tavolozhsk on 3 April. The line was reopened the same evening.",
+  "differences": [
+    {
+      "revises": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "Neglected track sent the tram off the rails",
+          "statements": [
+            "2.q1a",
+            "5.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "A driver who went too fast sent the tram off the rails",
+          "statements": [
+            "7.q1b",
+            "9.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    },
+    {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The mayor had the line reopened the same evening",
+          "statements": [
+            "2.q2a",
+            "7.q2a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The tram company had the line reopened the same evening",
+          "statements": [
+            "5.q2b",
+            "9.q2b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

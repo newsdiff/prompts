@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side believes the old town is finished; a reader of the other only that a lease ran out.",
+      "rejected_sides": []
+    }
+  ]
+}

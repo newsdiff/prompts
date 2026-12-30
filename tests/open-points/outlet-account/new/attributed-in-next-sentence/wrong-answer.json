@@ -1,0 +1,56 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "The fire that destroyed",
+        "last_words": "overnight was started deliberately."
+      },
+      "english": "",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the Arland port authority",
+      "earlier_answer": "",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "The Arland port authority",
+        "last_words": "the fire broke out."
+      },
+      "english": "",
+      "articles": [
+        "a2"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "kind": "reply",
+      "point": "The authority is shifting blame onto the company before any investigation.",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale, director of the terminal's operator Meridian Grain",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Meridian Grain's director, Tomas Vale, called",
+        "last_words": "investigation had begun"
+      },
+      "english": "",
+      "articles": [
+        "a2"
+      ]
+    }
+  ],
+  "repeated": []
+}

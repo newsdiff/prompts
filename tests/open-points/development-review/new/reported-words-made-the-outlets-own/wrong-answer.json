@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side is told that the guard let the thieves in; a reader of the other that they broke a window.",
+      "rejected_sides": []
+    }
+  ]
+}

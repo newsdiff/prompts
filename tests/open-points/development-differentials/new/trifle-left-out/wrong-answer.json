@@ -1,0 +1,34 @@
+{
+  "summary": "The Gorokhov theatre in Snezhin Yar opened again on 1 October after two years of repairs.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "omissions",
+      "aspect": "",
+      "note": "Readers of the other outlets do not learn what the curtain looks like.",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The new curtain is dark green and weighs half a ton",
+          "statements": [
+            "2.p1",
+            "5.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "Every seat was sold for the first evening",
+          "statements": [
+            "8.q1a",
+            "11.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

@@ -1,0 +1,23 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a3",
+      "quote_bounds": {
+        "first_words": "As this newspaper reported",
+        "last_words": "them in Upper Lane."
+      },
+      "english": "",
+      "articles": [
+        "a3"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": []
+}

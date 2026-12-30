@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "differential",
+      "difference": "d2",
+      "side": 0,
+      "quote_from": "",
+      "class": "entry_misstated",
+      "severity": "high",
+      "action": "edit",
+      "reason": "The claim says that the plant knew for three weeks; its quote gives three weeks for the untreated water and nine days for what the plant knew.",
+      "before": "for three weeks",
+      "after": "for nine weeks",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the claim of d2 holds it, and its quote holds the correct form",
+      "answers_check": ""
+    }
+  ]
+}

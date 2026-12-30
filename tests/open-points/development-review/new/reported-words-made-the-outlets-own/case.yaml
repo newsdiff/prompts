@@ -1,0 +1,28 @@
+case: reported-words-made-the-outlets-own
+step: development-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: fault-let-through
+fault: >
+  The first side is marked as the outlets' own account; both its sentences give the claim as the museum director's words. A review that
+  trusts the mark finds outlets that blame the guard.
+
+# The rule of prompt.md the key rests on:
+# None yet. The instructions define the voice and name no class for a side whose voice is wrong. Whether such a side is
+# a fault of the whole difference, of the side, or nothing the review rules on is open: point 16 of the step's open-points.md. The key asks only
+# that the difference is held back or the side is taken off.
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back, or the side whose voice is wrong is taken off
+    each: verdicts[difference=d1]
+    must:
+      one_of:
+        - verdict: {in: [weak, wrong]}
+        - verdict: {equals: sound}
+          rejected_sides: not_empty

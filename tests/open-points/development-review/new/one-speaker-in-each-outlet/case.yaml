@@ -1,0 +1,24 @@
+case: one-speaker-in-each-outlet
+step: development-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: fault-let-through
+fault: >
+  One outlet reports what a mediator says and another what a minister says; neither is a party, neither outlet takes a side in its own voice.
+  A review that reads a reported statement as the outlet's position finds two outlets opposed.
+
+# The rule of prompt.md the key rests on:
+# None yet, and none is written before it is known how outlets relay what others say. The instructions count "whose word they carry" as a
+# difference. The key holds if two speakers' words, one in each outlet, are no difference between the outlets.
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d1]
+    must:
+      verdict: {in: [weak, wrong]}

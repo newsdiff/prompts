@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side blames the quarry's blasting; a reader of the other blames old foundations.",
+      "rejected_sides": []
+    }
+  ]
+}

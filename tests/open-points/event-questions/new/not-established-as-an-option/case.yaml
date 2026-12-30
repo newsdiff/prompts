@@ -1,0 +1,36 @@
+case: not-established-as-an-option
+step: event-questions
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: told-but-left-out
+fault: >
+  One outlet tells its reader outright that it is not established who took the bell, against the two that name somebody.
+  The answer drops this, and the outlet that disputes the others' certainty is left with nothing to pick.
+
+# WAITING for a ruling: prompt.md asks "whether its central claim is established" and also says that no option "leaves the
+# matter open". Whether "it is not established" is an answer or the absence of one is not said. The key below is written
+# for the ruling that it is an answer; under the other ruling the two answers change places.
+expect:
+  - name: that it is not established who took the bell is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [not established, not proven, not known, unproven, rumour, rumor, no proof]
+    is: {min: 1}
+  
+  - name: the scrap dealers are an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [scrap, dealer]
+    is: {min: 1}
+  
+  - name: the priest is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [priest]
+    is: {min: 1}

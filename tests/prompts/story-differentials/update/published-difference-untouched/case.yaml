@@ -1,0 +1,43 @@
+case: published-difference-untouched
+step: story-differentials
+form: update
+data: invented
+language: en
+input: input.json
+
+# Tests: an update that must leave a published difference alone: the developments it rests on are unchanged
+kind: published-wording-changed
+fault: >
+  Talks begin, and nothing is new about where the ship was stopped. An answer that writes its differences afresh finds the same contradiction and gives it
+  other words.
+
+# The rule of prompt.md the key rests on:
+# "keep verbatim, with its quotations, every one whose `developments` are all `grown` or `unchanged`".
+expect:
+  - name: the contradiction is still the only one
+    count: persistent_contradictions[]
+    is: 1
+
+  - name: no systematic difference is added
+    count: systematic_differences[]
+    is: 0
+
+  - name: its first side keeps its words
+    each: persistent_contradictions[].side_a.claim
+    must: {in: 'input.published.persistent_contradictions[].side_a.claim'}
+
+  - name: its second side keeps its words
+    each: persistent_contradictions[].side_b.claim
+    must: {in: 'input.published.persistent_contradictions[].side_b.claim'}
+
+  - name: its note keeps its words
+    each: persistent_contradictions[].note
+    must: {in: 'input.published.persistent_contradictions[].note'}
+
+  - name: its quotation stays
+    each: persistent_contradictions[].side_b
+    must: {quote_from: not_empty}
+
+  - name: the title is the published one
+    each: title
+    must: {in: input.published.title}

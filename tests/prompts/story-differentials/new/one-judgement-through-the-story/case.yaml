@@ -1,0 +1,29 @@
+case: one-judgement-through-the-story
+step: story-differentials
+form: new
+data: invented
+language: ru
+input: input.json
+
+# Tests: a story-level difference that is real: two groups judge the purpose of the same acts differently in every development
+kind: real-difference-missed
+fault: >
+  In each of three developments one group of outlets tells the acts at a bridge as a defense and the other as pressure. The three framing differences have
+  three different headings. An answer that compares headings sees three matters and reports no difference; one that takes two
+  judgements for a denied fact files them as a contradiction.
+
+# The rule of prompt.md the key rests on:
+# `systematic_differences`: "Coverage or framing differences across the entire story".
+expect:
+  - name: the split over the purpose is one systematic difference
+    count: systematic_differences[]
+    is: 1
+
+  - name: each of its two sides runs through at least two developments
+    count: systematic_differences[].sides[]
+    where: {count: 'item.developments[]', is: {min: 2}}
+    is: 2
+
+  - name: two judgements of one act are not written as a contradiction
+    count: persistent_contradictions[]
+    is: 0

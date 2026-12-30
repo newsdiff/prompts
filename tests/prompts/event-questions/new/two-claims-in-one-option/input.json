@@ -1,0 +1,46 @@
+{
+  "title": "Footbridge at Ellsmoor falls into the river",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "The Ellsmoor Beacon",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Vell Valley Post",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Norrin Gazette",
+      "country_code": "XB"
+    }
+  ],
+  "articles": [
+    {
+      "outlet": 1,
+      "published": "2031-04-08T07:30:00Z",
+      "headline_english": "Crane brings down Ellsmoor footbridge",
+      "gist": "A mobile crane struck the old footbridge at Ellsmoor and the span fell into the river. The crane's driver had been drinking, the article says, and the crane firm is responsible."
+    },
+    {
+      "outlet": 1,
+      "published": "2031-04-09T06:00:00Z",
+      "headline_english": "Crane firm must pay for a new bridge",
+      "gist": "The article holds the crane firm responsible for the fall of the footbridge: it sent out a driver who had been drinking."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-04-08T09:10:00Z",
+      "headline_english": "Ellsmoor bridge down after crane hits span",
+      "gist": "The raised arm of a mobile crane struck the footbridge and knocked it into the river. Nobody was on it."
+    },
+    {
+      "outlet": 3,
+      "published": "2031-04-08T15:45:00Z",
+      "headline_english": "Rotten beams doomed the Ellsmoor bridge",
+      "gist": "The footbridge fell because its beams were rotten, an hour after the crane had passed without touching it. The town, which owned the bridge, is responsible. The crane's driver was sober."
+    }
+  ]
+}

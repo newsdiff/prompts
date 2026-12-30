@@ -1,0 +1,39 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: relayed-with-distance
+step: outlet-account
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: voice-mistaken
+fault: >
+  The outlet relays an office's explanation and mocks it: quotation marks around its word, a cold week set
+  against its heat. A reading that misses the distance records the explanation as the outlet's own and loses the
+  doubt.
+
+# The rule of prompt.md the key rests on:
+# a thing reported as said by someone is `attributed`; `doubt` is a position: "distance put on someone's claim:
+# quotation marks around a term, a word of doubt, a rebuttal set against it".
+expect:
+  - name: the heat is recorded as the department's words
+    each: answers[question=q1, answer=a]
+    must: {voice: {equals: attributed}, attributed_to: {contains_any: [department, environment, natur, ecolog, official, office, agency, authorit, directorate, administration, Savrel, Саврел, управлени, ведомств]}}
+
+  - name: the heat is recorded once
+    count: answers[question=q1, answer=a]
+    is: 1
+
+  - name: the outlet is not recorded as blaming a discharge, which it does not mention
+    count: answers[question=q1, answer=b]
+    is: 0
+
+  - name: the unpublished samples, which the outlet states flat, are its own answer
+    count: answers[question=q2, answer=b, voice=own]
+    is: 1
+
+  - name: the outlet's distance from the explanation is kept as a position in its own voice
+    count: positions[voice=own, quote_article=a1]
+    is: {min: 1}

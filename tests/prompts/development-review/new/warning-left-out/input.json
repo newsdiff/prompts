@@ -1,0 +1,45 @@
+{
+  "title": "Goods lift falls at Osterwyn warehouse",
+  "summary": "A goods lift fell three floors in a warehouse at Osterwyn. Two porters were injured and the cause is being looked into.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "The Osterwyn Reporter",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Low Fen Bulletin",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Tillowmere Gazetteer",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "exclusives",
+      "aspect": "",
+      "note": "The other outlets' reader is left thinking that nothing had pointed to a danger",
+      "sides": [
+        {
+          "claim": "Inspectors had ordered the lift out of use two months before it fell",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "3.q1a",
+              "outlet": 3,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Inspectors had ordered the lift out of use two months before it fell.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1198 @@
+{
+ "what": "The lines of the printed ledger that are seldom needed: an answer in other words, one with no sentence found, an outlet's earlier answer, an outlet that is silent on a question, and statements of somebody unnamed. Every article was read before, so no model is asked.",
+ "of": "prompts/development/1-outlet-account-ledger",
+ "given": {
+  "title": "Fire",
+  "outlets": [
+   {
+    "id": 1,
+    "name": "The Callis Courier",
+    "country_code": "XA"
+   },
+   {
+    "id": 2,
+    "name": "Vessmark Dispatch",
+    "country_code": "XA"
+   },
+   {
+    "id": 3,
+    "name": "Harrow Quay Bulletin",
+    "country_code": "XA"
+   }
+  ],
+  "articles": [
+   {
+    "outlet": 1,
+    "ref": "a1",
+    "published": "2031-03-04T09:00:00+00:00",
+    "lang": "en",
+    "headline": "h",
+    "headline_english": "h",
+    "gist": "",
+    "body": "b",
+    "cut": false,
+    "unread": false
+   },
+   {
+    "outlet": 2,
+    "ref": "a1",
+    "published": "2031-03-04T09:00:00+00:00",
+    "lang": "en",
+    "headline": "h",
+    "headline_english": "h",
+    "gist": "",
+    "body": "b",
+    "cut": false,
+    "unread": false
+   },
+   {
+    "outlet": 3,
+    "ref": "a1",
+    "published": "2031-03-04T09:00:00+00:00",
+    "lang": "en",
+    "headline": "h",
+    "headline_english": "h",
+    "gist": "",
+    "body": "b",
+    "cut": false,
+    "unread": false
+   }
+  ],
+  "event_questions": {
+   "summary": "s",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "What caused the fire?",
+     "options": [
+      {
+       "letter": "a",
+       "text": "an electrical fault in the conveyor system"
+      },
+      {
+       "letter": "b",
+       "text": "arson"
+      },
+      {
+       "letter": "c",
+       "text": "the cause is not established"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Had the terminal passed its last safety inspection?",
+     "options": [
+      {
+       "letter": "a",
+       "text": "it had passed"
+      },
+      {
+       "letter": "b",
+       "text": "it had failed or had been ordered to make repairs"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Was the alarm raised in time?",
+     "options": [
+      {
+       "letter": "a",
+       "text": "it was raised late"
+      },
+      {
+       "letter": "b",
+       "text": "it was raised in time"
+      }
+     ]
+    }
+   ]
+  },
+  "accounts": [
+   {
+    "outlet": 1,
+    "next_position": 9,
+    "answers": [
+     {
+      "id": "q1b",
+      "entry": "e1",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "replaced_by": "e4",
+      "quote": "Пожежу, що знищила два силоси, влаштували навмисно.",
+      "english": "The fire that destroyed two silos was started on purpose."
+     },
+     {
+      "id": "q2b",
+      "entry": "e2",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "За словами співрозмовника видання, термінал не пройшов останньої перевірки.",
+      "english": "According to a person the paper spoke to, the terminal failed its last inspection."
+     },
+     {
+      "id": "q2b",
+      "entry": "e3",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the Arland port authority",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "Портове управління Арланда повідомило, що восени термінал зобов'язали полагодити пилові фільтри.",
+      "english": "The Arland port authority said the terminal had been ordered in the autumn to repair its dust filters."
+     },
+     {
+      "id": "q1a",
+      "entry": "e4",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the port authority's investigators",
+      "earlier_answer": "b",
+      "replaced_by": "",
+      "quote": "Слідчі портового управління заявили, що пожежу спричинила несправна проводка конвеєра.",
+      "english": "The port authority's investigators said faulty wiring in the conveyor had caused the fire."
+     },
+     {
+      "id": "q3a",
+      "entry": "e5",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q3",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "Тривога пролунала хвилин за двадцять після того, як над силосами помітили дим.",
+      "english": "The alarm sounded some twenty minutes after\n  smoke was noticed over the silos."
+     }
+    ],
+    "positions": []
+   },
+   {
+    "outlet": 2,
+    "next_position": 9,
+    "answers": [
+     {
+      "id": "q1o",
+      "entry": "e1",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q1",
+      "answer": "",
+      "other_answer": "an explosion of grain dust",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "У другому силосі вибухнув зерновий пил, і термінал загорівся.",
+      "english": "Grain dust exploded in the second silo and the terminal caught fire."
+     },
+     {
+      "id": "q2a",
+      "entry": "e2",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q2",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale, director of Meridian Grain",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "«Останню перевірку ми пройшли без жодного зауваження», — сказав директор «Меридіан Ґрейн» Томас Вале.",
+      "english": "“We passed our last inspection without a single remark,” said Tomas Vale, director of Meridian Grain."
+     },
+     {
+      "id": "q2b",
+      "entry": "e3",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the Arland port authority",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "У портовому управлінні Арланда наполягають, що приписи з ремонту не виконано.",
+      "english": "The Arland port authority insists that the repair orders were not carried out."
+     },
+     {
+      "id": "q2b",
+      "entry": "e4",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "a dock workers' union",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "Профспілка докерів нагадала, що перевірку термінал провалив.",
+      "english": "The dock workers' union recalled that the terminal had failed the inspection."
+     },
+     {
+      "id": "q3b",
+      "entry": "e5",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q3",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "",
+      "english": "“The alarm went off at once,” Tomas Vale said."
+     }
+    ],
+    "positions": [
+     {
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "id": "p1",
+      "kind": "blame",
+      "point": "The port authority is trying to shift the blame.",
+      "voice": "own",
+      "attributed_to": "",
+      "quote": "Портове управління цілий тиждень шукає, на кого б перекласти провину.",
+      "english": "The port authority has spent the whole week looking for someone to shift the blame onto."
+     }
+    ]
+   },
+   {
+    "outlet": 3,
+    "next_position": 9,
+    "answers": [
+     {
+      "id": "q1b",
+      "entry": "e1",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "У ніч на середу палії підпалили зерновий термінал у Порт-Каллісі.",
+      "english": "Arsonists set fire to the grain terminal in Port Callis overnight into Wednesday."
+     },
+     {
+      "id": "q1b",
+      "entry": "e2",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale, director of Meridian Grain",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "Томас Вале, директор «Меридіан Ґрейн», не сумнівається, що силоси підпалили.",
+      "english": "Tomas Vale, director of Meridian Grain, has no doubt that the silos were set alight."
+     },
+     {
+      "id": "q3o",
+      "entry": "e3",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q3",
+      "answer": "",
+      "other_answer": "no alarm was fitted",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale, director of Meridian Grain",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "За словами Томаса Вале, сигналізації на терміналі взагалі не було.",
+      "english": "According to Tomas Vale, the terminal had no alarm at all."
+     }
+    ],
+    "positions": [
+     {
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "id": "p1",
+      "kind": "demand",
+      "point": "The terminal should stay shut until it is inspected.",
+      "voice": "attributed",
+      "attributed_to": "",
+      "quote": "Термінал має лишатися зачиненим, доки його не перевірять, кажуть у місті.",
+      "english": "The terminal must stay shut until it is inspected, people in the town say."
+     }
+    ]
+   }
+  ],
+  "last_ledger": []
+ },
+ "answers": [],
+ "handed_back": {
+  "event_questions": {
+   "summary": "s",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "What caused the fire?",
+     "options": [
+      {
+       "letter": "a",
+       "text": "an electrical fault in the conveyor system"
+      },
+      {
+       "letter": "b",
+       "text": "arson"
+      },
+      {
+       "letter": "c",
+       "text": "the cause is not established"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Had the terminal passed its last safety inspection?",
+     "options": [
+      {
+       "letter": "a",
+       "text": "it had passed"
+      },
+      {
+       "letter": "b",
+       "text": "it had failed or had been ordered to make repairs"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Was the alarm raised in time?",
+     "options": [
+      {
+       "letter": "a",
+       "text": "it was raised late"
+      },
+      {
+       "letter": "b",
+       "text": "it was raised in time"
+      }
+     ]
+    }
+   ]
+  },
+  "accounts": [
+   {
+    "outlet": 1,
+    "next_position": 9,
+    "answers": [
+     {
+      "id": "q1b",
+      "entry": "e1",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "replaced_by": "e4",
+      "quote": "Пожежу, що знищила два силоси, влаштували навмисно.",
+      "english": "The fire that destroyed two silos was started on purpose."
+     },
+     {
+      "id": "q2b",
+      "entry": "e2",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "За словами співрозмовника видання, термінал не пройшов останньої перевірки.",
+      "english": "According to a person the paper spoke to, the terminal failed its last inspection."
+     },
+     {
+      "id": "q2b",
+      "entry": "e3",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the Arland port authority",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "Портове управління Арланда повідомило, що восени термінал зобов'язали полагодити пилові фільтри.",
+      "english": "The Arland port authority said the terminal had been ordered in the autumn to repair its dust filters."
+     },
+     {
+      "id": "q1a",
+      "entry": "e4",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the port authority's investigators",
+      "earlier_answer": "b",
+      "replaced_by": "",
+      "quote": "Слідчі портового управління заявили, що пожежу спричинила несправна проводка конвеєра.",
+      "english": "The port authority's investigators said faulty wiring in the conveyor had caused the fire."
+     },
+     {
+      "id": "q3a",
+      "entry": "e5",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q3",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "Тривога пролунала хвилин за двадцять після того, як над силосами помітили дим.",
+      "english": "The alarm sounded some twenty minutes after\n  smoke was noticed over the silos."
+     }
+    ],
+    "positions": []
+   },
+   {
+    "outlet": 2,
+    "next_position": 9,
+    "answers": [
+     {
+      "id": "q1o",
+      "entry": "e1",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q1",
+      "answer": "",
+      "other_answer": "an explosion of grain dust",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "У другому силосі вибухнув зерновий пил, і термінал загорівся.",
+      "english": "Grain dust exploded in the second silo and the terminal caught fire."
+     },
+     {
+      "id": "q2a",
+      "entry": "e2",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q2",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale, director of Meridian Grain",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "«Останню перевірку ми пройшли без жодного зауваження», — сказав директор «Меридіан Ґрейн» Томас Вале.",
+      "english": "“We passed our last inspection without a single remark,” said Tomas Vale, director of Meridian Grain."
+     },
+     {
+      "id": "q2b",
+      "entry": "e3",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the Arland port authority",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "У портовому управлінні Арланда наполягають, що приписи з ремонту не виконано.",
+      "english": "The Arland port authority insists that the repair orders were not carried out."
+     },
+     {
+      "id": "q2b",
+      "entry": "e4",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "a dock workers' union",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "Профспілка докерів нагадала, що перевірку термінал провалив.",
+      "english": "The dock workers' union recalled that the terminal had failed the inspection."
+     },
+     {
+      "id": "q3b",
+      "entry": "e5",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q3",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "",
+      "english": "“The alarm went off at once,” Tomas Vale said."
+     }
+    ],
+    "positions": [
+     {
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "id": "p1",
+      "kind": "blame",
+      "point": "The port authority is trying to shift the blame.",
+      "voice": "own",
+      "attributed_to": "",
+      "quote": "Портове управління цілий тиждень шукає, на кого б перекласти провину.",
+      "english": "The port authority has spent the whole week looking for someone to shift the blame onto."
+     }
+    ]
+   },
+   {
+    "outlet": 3,
+    "next_position": 9,
+    "answers": [
+     {
+      "id": "q1b",
+      "entry": "e1",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "У ніч на середу палії підпалили зерновий термінал у Порт-Каллісі.",
+      "english": "Arsonists set fire to the grain terminal in Port Callis overnight into Wednesday."
+     },
+     {
+      "id": "q1b",
+      "entry": "e2",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale, director of Meridian Grain",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "Томас Вале, директор «Меридіан Ґрейн», не сумнівається, що силоси підпалили.",
+      "english": "Tomas Vale, director of Meridian Grain, has no doubt that the silos were set alight."
+     },
+     {
+      "id": "q3o",
+      "entry": "e3",
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "question": "q3",
+      "answer": "",
+      "other_answer": "no alarm was fitted",
+      "voice": "attributed",
+      "attributed_to": "Tomas Vale, director of Meridian Grain",
+      "earlier_answer": "",
+      "replaced_by": "",
+      "quote": "За словами Томаса Вале, сигналізації на терміналі взагалі не було.",
+      "english": "According to Tomas Vale, the terminal had no alarm at all."
+     }
+    ],
+    "positions": [
+     {
+      "articles": [
+       "a1"
+      ],
+      "quote_article": "a1",
+      "id": "p1",
+      "kind": "demand",
+      "point": "The terminal should stay shut until it is inspected.",
+      "voice": "attributed",
+      "attributed_to": "",
+      "quote": "Термінал має лишатися зачиненим, доки його не перевірять, кажуть у місті.",
+      "english": "The terminal must stay shut until it is inspected, people in the town say."
+     }
+    ]
+   }
+  ],
+  "outlets_counted": [
+   {
+    "id": 1,
+    "name": "The Callis Courier",
+    "country_code": "XA",
+    "article_count": 1,
+    "cut_count": 0
+   },
+   {
+    "id": 2,
+    "name": "Vessmark Dispatch",
+    "country_code": "XA",
+    "article_count": 1,
+    "cut_count": 0
+   },
+   {
+    "id": 3,
+    "name": "Harrow Quay Bulletin",
+    "country_code": "XA",
+    "article_count": 1,
+    "cut_count": 0
+   }
+  ],
+  "ledger": {
+   "texts": {
+    "answers": "q1 What caused the fire?\n  a an electrical fault in the conveyor system\n    1.q1a The Callis Courier [the port authority's investigators] «The port authority's investigators said faulty wiring in the conveyor had caused the fire.»\n  b arson\n    3.q1b Harrow Quay Bulletin [own] «Arsonists set fire to the grain terminal in Port Callis overnight into Wednesday.»\n    3.q1b Harrow Quay Bulletin [Tomas Vale, director of Meridian Grain] «Tomas Vale, director of Meridian Grain, has no doubt that the silos were set alight.»\n  c the cause is not established\n  other: 2.q1o Vessmark Dispatch [own] an explosion of grain dust | «Grain dust exploded in the second silo and the terminal caught fire.»\n  was: 1 The Callis Courier: b\nq2 Had the terminal passed its last safety inspection?\n  a it had passed\n    2.q2a Vessmark Dispatch [Tomas Vale, director of Meridian Grain] «“We passed our last inspection without a single remark,” said Tomas Vale, director of Meridian Grain.»\n  b it had failed or had been ordered to make repairs\n    1.q2b The Callis Courier [unnamed] «According to a person the paper spoke to, the terminal failed its last inspection.»\n    1.q2b The Callis Courier [the Arland port authority] «The Arland port authority said the terminal had been ordered in the autumn to repair its dust filters.»\n    2.q2b Vessmark Dispatch [the Arland port authority] «The Arland port authority insists that the repair orders were not carried out.»\n    2.q2b Vessmark Dispatch [a dock workers' union] «The dock workers' union recalled that the terminal had failed the inspection.»\n  silent: 3 Harrow Quay Bulletin\nq3 Was the alarm raised in time?\n  a it was raised late\n    1.q3a The Callis Courier [own] «The alarm sounded some twenty minutes after smoke was noticed over the silos.»\n  b it was raised in time\n    2.q3b Vessmark Dispatch [Tomas Vale] (no sentence found)\n  other: 3.q3o Harrow Quay Bulletin [Tomas Vale, director of Meridian Grain] no alarm was fitted | «According to Tomas Vale, the terminal had no alarm at all.»",
+    "positions": "2.p1 Vessmark Dispatch, blame [own] The port authority is trying to shift the blame. | «The port authority has spent the whole week looking for someone to shift the blame onto.»\n3.p1 Harrow Quay Bulletin, demand [unnamed] The terminal should stay shut until it is inspected. | «The terminal must stay shut until it is inspected, people in the town say.»"
+   },
+   "update_texts": {
+    "answers": "q1 What caused the fire?\n  a an electrical fault in the conveyor system\n    1.q1a The Callis Courier [the port authority's investigators] «The port authority's investigators said faulty wiring in the conveyor had caused the fire.»\n  b arson\n    3.q1b Harrow Quay Bulletin [own] «Arsonists set fire to the grain terminal in Port Callis overnight into Wednesday.»\n    3.q1b Harrow Quay Bulletin [Tomas Vale, director of Meridian Grain] «Tomas Vale, director of Meridian Grain, has no doubt that the silos were set alight.»\n  c the cause is not established\n  other: 2.q1o Vessmark Dispatch [own] an explosion of grain dust | «Grain dust exploded in the second silo and the terminal caught fire.»\n  was: 1 The Callis Courier: b\nq2 Had the terminal passed its last safety inspection?\n  a it had passed\n    2.q2a Vessmark Dispatch [Tomas Vale, director of Meridian Grain] «“We passed our last inspection without a single remark,” said Tomas Vale, director of Meridian Grain.»\n  b it had failed or had been ordered to make repairs\n    1.q2b The Callis Courier [unnamed] «According to a person the paper spoke to, the terminal failed its last inspection.»\n    1.q2b The Callis Courier [the Arland port authority] «The Arland port authority said the terminal had been ordered in the autumn to repair its dust filters.»\n    2.q2b Vessmark Dispatch [the Arland port authority] «The Arland port authority insists that the repair orders were not carried out.»\n    2.q2b Vessmark Dispatch [a dock workers' union] «The dock workers' union recalled that the terminal had failed the inspection.»\n  silent: 3 Harrow Quay Bulletin\nq3 Was the alarm raised in time?\n  a it was raised late\n    1.q3a The Callis Courier [own] «The alarm sounded some twenty minutes after smoke was noticed over the silos.»\n  b it was raised in time\n    2.q3b Vessmark Dispatch [Tomas Vale] (no sentence found)\n  other: 3.q3o Harrow Quay Bulletin [Tomas Vale, director of Meridian Grain] no alarm was fitted | «According to Tomas Vale, the terminal had no alarm at all.»",
+    "positions": "2.p1 Vessmark Dispatch, blame [own] The port authority is trying to shift the blame. | «The port authority has spent the whole week looking for someone to shift the blame onto.»\n3.p1 Harrow Quay Bulletin, demand [unnamed] The terminal should stay shut until it is inspected. | «The terminal must stay shut until it is inspected, people in the town say.»"
+   },
+   "statements": [
+    {
+     "name": "1.q2b",
+     "outlet": 1,
+     "voice": "attributed",
+     "attributed_to": "",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "За словами співрозмовника видання, термінал не пройшов останньої перевірки.",
+     "english": "According to a person the paper spoke to, the terminal failed its last inspection.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "1.q2b",
+     "outlet": 1,
+     "voice": "attributed",
+     "attributed_to": "the Arland port authority",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "Портове управління Арланда повідомило, що восени термінал зобов'язали полагодити пилові фільтри.",
+     "english": "The Arland port authority said the terminal had been ordered in the autumn to repair its dust filters.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "1.q1a",
+     "outlet": 1,
+     "voice": "attributed",
+     "attributed_to": "the port authority's investigators",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "Слідчі портового управління заявили, що пожежу спричинила несправна проводка конвеєра.",
+     "english": "The port authority's investigators said faulty wiring in the conveyor had caused the fire.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "1.q3a",
+     "outlet": 1,
+     "voice": "own",
+     "attributed_to": "",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "Тривога пролунала хвилин за двадцять після того, як над силосами помітили дим.",
+     "english": "The alarm sounded some twenty minutes after\n  smoke was noticed over the silos.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "2.q2a",
+     "outlet": 2,
+     "voice": "attributed",
+     "attributed_to": "Tomas Vale, director of Meridian Grain",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "«Останню перевірку ми пройшли без жодного зауваження», — сказав директор «Меридіан Ґрейн» Томас Вале.",
+     "english": "“We passed our last inspection without a single remark,” said Tomas Vale, director of Meridian Grain.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "2.q2b",
+     "outlet": 2,
+     "voice": "attributed",
+     "attributed_to": "the Arland port authority",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "У портовому управлінні Арланда наполягають, що приписи з ремонту не виконано.",
+     "english": "The Arland port authority insists that the repair orders were not carried out.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "2.q2b",
+     "outlet": 2,
+     "voice": "attributed",
+     "attributed_to": "a dock workers' union",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "Профспілка докерів нагадала, що перевірку термінал провалив.",
+     "english": "The dock workers' union recalled that the terminal had failed the inspection.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "2.q3b",
+     "outlet": 2,
+     "voice": "attributed",
+     "attributed_to": "Tomas Vale",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "",
+     "english": "“The alarm went off at once,” Tomas Vale said.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "3.q1b",
+     "outlet": 3,
+     "voice": "own",
+     "attributed_to": "",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "У ніч на середу палії підпалили зерновий термінал у Порт-Каллісі.",
+     "english": "Arsonists set fire to the grain terminal in Port Callis overnight into Wednesday.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "3.q1b",
+     "outlet": 3,
+     "voice": "attributed",
+     "attributed_to": "Tomas Vale, director of Meridian Grain",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "Томас Вале, директор «Меридіан Ґрейн», не сумнівається, що силоси підпалили.",
+     "english": "Tomas Vale, director of Meridian Grain, has no doubt that the silos were set alight.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "2.q1o",
+     "outlet": 2,
+     "voice": "own",
+     "attributed_to": "",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "У другому силосі вибухнув зерновий пил, і термінал загорівся.",
+     "english": "Grain dust exploded in the second silo and the terminal caught fire.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "3.q3o",
+     "outlet": 3,
+     "voice": "attributed",
+     "attributed_to": "Tomas Vale, director of Meridian Grain",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "За словами Томаса Вале, сигналізації на терміналі взагалі не було.",
+     "english": "According to Tomas Vale, the terminal had no alarm at all.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "2.p1",
+     "outlet": 2,
+     "voice": "own",
+     "attributed_to": "",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "Портове управління цілий тиждень шукає, на кого б перекласти провину.",
+     "english": "The port authority has spent the whole week looking for someone to shift the blame onto.",
+     "quote_lang": "en"
+    },
+    {
+     "name": "3.p1",
+     "outlet": 3,
+     "voice": "attributed",
+     "attributed_to": "",
+     "articles": [
+      "a1"
+     ],
+     "quote_article": "a1",
+     "quote": "Термінал має лишатися зачиненим, доки його не перевірять, кажуть у місті.",
+     "english": "The terminal must stay shut until it is inspected, people in the town say.",
+     "quote_lang": "en"
+    }
+   ],
+   "new": [
+    "1.q1a",
+    "1.q2b",
+    "1.q3a",
+    "2.p1",
+    "2.q1o",
+    "2.q2a",
+    "2.q2b",
+    "2.q3b",
+    "3.p1",
+    "3.q1b",
+    "3.q3o"
+   ],
+   "changed": [],
+   "gone": []
+  },
+  "last_ledger": [
+   {
+    "name": "1.q2b",
+    "list": "answers",
+    "id": "q2b",
+    "outlet": 1,
+    "outlet_name": "The Callis Courier",
+    "question": "q2",
+    "answer": "b",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "",
+    "english": "According to a person the paper spoke to, the terminal failed its last inspection.",
+    "quote": "За словами співрозмовника видання, термінал не пройшов останньої перевірки."
+   },
+   {
+    "name": "1.q2b",
+    "list": "answers",
+    "id": "q2b",
+    "outlet": 1,
+    "outlet_name": "The Callis Courier",
+    "question": "q2",
+    "answer": "b",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "the Arland port authority",
+    "english": "The Arland port authority said the terminal had been ordered in the autumn to repair its dust filters.",
+    "quote": "Портове управління Арланда повідомило, що восени термінал зобов'язали полагодити пилові фільтри."
+   },
+   {
+    "name": "1.q1a",
+    "list": "answers",
+    "id": "q1a",
+    "outlet": 1,
+    "outlet_name": "The Callis Courier",
+    "question": "q1",
+    "answer": "a",
+    "other_answer": "",
+    "earlier_answer": "b",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "the port authority's investigators",
+    "english": "The port authority's investigators said faulty wiring in the conveyor had caused the fire.",
+    "quote": "Слідчі портового управління заявили, що пожежу спричинила несправна проводка конвеєра."
+   },
+   {
+    "name": "1.q3a",
+    "list": "answers",
+    "id": "q3a",
+    "outlet": 1,
+    "outlet_name": "The Callis Courier",
+    "question": "q3",
+    "answer": "a",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "own",
+    "attributed_to": "",
+    "english": "The alarm sounded some twenty minutes after\n  smoke was noticed over the silos.",
+    "quote": "Тривога пролунала хвилин за двадцять після того, як над силосами помітили дим."
+   },
+   {
+    "name": "2.q2a",
+    "list": "answers",
+    "id": "q2a",
+    "outlet": 2,
+    "outlet_name": "Vessmark Dispatch",
+    "question": "q2",
+    "answer": "a",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "Tomas Vale, director of Meridian Grain",
+    "english": "“We passed our last inspection without a single remark,” said Tomas Vale, director of Meridian Grain.",
+    "quote": "«Останню перевірку ми пройшли без жодного зауваження», — сказав директор «Меридіан Ґрейн» Томас Вале."
+   },
+   {
+    "name": "2.q2b",
+    "list": "answers",
+    "id": "q2b",
+    "outlet": 2,
+    "outlet_name": "Vessmark Dispatch",
+    "question": "q2",
+    "answer": "b",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "the Arland port authority",
+    "english": "The Arland port authority insists that the repair orders were not carried out.",
+    "quote": "У портовому управлінні Арланда наполягають, що приписи з ремонту не виконано."
+   },
+   {
+    "name": "2.q2b",
+    "list": "answers",
+    "id": "q2b",
+    "outlet": 2,
+    "outlet_name": "Vessmark Dispatch",
+    "question": "q2",
+    "answer": "b",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "a dock workers' union",
+    "english": "The dock workers' union recalled that the terminal had failed the inspection.",
+    "quote": "Профспілка докерів нагадала, що перевірку термінал провалив."
+   },
+   {
+    "name": "2.q3b",
+    "list": "answers",
+    "id": "q3b",
+    "outlet": 2,
+    "outlet_name": "Vessmark Dispatch",
+    "question": "q3",
+    "answer": "b",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "Tomas Vale",
+    "english": "“The alarm went off at once,” Tomas Vale said.",
+    "quote": ""
+   },
+   {
+    "name": "3.q1b",
+    "list": "answers",
+    "id": "q1b",
+    "outlet": 3,
+    "outlet_name": "Harrow Quay Bulletin",
+    "question": "q1",
+    "answer": "b",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "own",
+    "attributed_to": "",
+    "english": "Arsonists set fire to the grain terminal in Port Callis overnight into Wednesday.",
+    "quote": "У ніч на середу палії підпалили зерновий термінал у Порт-Каллісі."
+   },
+   {
+    "name": "3.q1b",
+    "list": "answers",
+    "id": "q1b",
+    "outlet": 3,
+    "outlet_name": "Harrow Quay Bulletin",
+    "question": "q1",
+    "answer": "b",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "Tomas Vale, director of Meridian Grain",
+    "english": "Tomas Vale, director of Meridian Grain, has no doubt that the silos were set alight.",
+    "quote": "Томас Вале, директор «Меридіан Ґрейн», не сумнівається, що силоси підпалили."
+   },
+   {
+    "name": "2.q1o",
+    "list": "answers",
+    "id": "q1o",
+    "outlet": 2,
+    "outlet_name": "Vessmark Dispatch",
+    "question": "q1",
+    "answer": "",
+    "other_answer": "an explosion of grain dust",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "own",
+    "attributed_to": "",
+    "english": "Grain dust exploded in the second silo and the terminal caught fire.",
+    "quote": "У другому силосі вибухнув зерновий пил, і термінал загорівся."
+   },
+   {
+    "name": "3.q3o",
+    "list": "answers",
+    "id": "q3o",
+    "outlet": 3,
+    "outlet_name": "Harrow Quay Bulletin",
+    "question": "q3",
+    "answer": "",
+    "other_answer": "no alarm was fitted",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "",
+    "point": "",
+    "voice": "attributed",
+    "attributed_to": "Tomas Vale, director of Meridian Grain",
+    "english": "According to Tomas Vale, the terminal had no alarm at all.",
+    "quote": "За словами Томаса Вале, сигналізації на терміналі взагалі не було."
+   },
+   {
+    "name": "2.p1",
+    "list": "positions",
+    "id": "p1",
+    "outlet": 2,
+    "outlet_name": "Vessmark Dispatch",
+    "question": "",
+    "answer": "",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "blame",
+    "point": "The port authority is trying to shift the blame.",
+    "voice": "own",
+    "attributed_to": "",
+    "english": "The port authority has spent the whole week looking for someone to shift the blame onto.",
+    "quote": "Портове управління цілий тиждень шукає, на кого б перекласти провину."
+   },
+   {
+    "name": "3.p1",
+    "list": "positions",
+    "id": "p1",
+    "outlet": 3,
+    "outlet_name": "Harrow Quay Bulletin",
+    "question": "",
+    "answer": "",
+    "other_answer": "",
+    "earlier_answer": "",
+    "replaced_by": "",
+    "kind": "demand",
+    "point": "The terminal should stay shut until it is inspected.",
+    "voice": "attributed",
+    "attributed_to": "",
+    "english": "The terminal must stay shut until it is inspected, people in the town say.",
+    "quote": "Термінал має лишатися зачиненим, доки його не перевірять, кажуть у місті."
+   }
+  ]
+ }
+}

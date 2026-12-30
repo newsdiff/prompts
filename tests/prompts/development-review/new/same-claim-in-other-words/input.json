@@ -1,0 +1,80 @@
+{
+  "title": "Orchard sold at Mkhovaya Pad",
+  "summary": "The council of Mkhovaya Pad sold the old town orchard to a builder. Residents learned of it from the fence.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Мховая Падь сегодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Листок набережной Пади",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Сельницкий обозреватель",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Дальняя пристань",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "How the orchard was sold",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The council sold the orchard in secret",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Совет продал сад тайно.",
+              "english": "The council sold the orchard in secret."
+            },
+            {
+              "name": "7.q1a",
+              "outlet": 7,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Старый городской сад совет продал втайне.",
+              "english": "The council sold the old town orchard in secret."
+            }
+          ]
+        },
+        {
+          "claim": "The council hid the sale of the orchard from residents",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "5.q1b",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Совет скрыл продажу сада от жителей.",
+              "english": "The council hid the sale of the orchard from residents."
+            },
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Продажу сада совет от жителей утаил.",
+              "english": "The council kept the sale of the orchard from residents."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "event_questions": {
+    "summary": "A fire at the Port Callis grain terminal destroyed two silos overnight. The Arland port authority and the terminal's operator gave different accounts of its cause.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What caused the fire?",
+        "options": [
+          {"letter": "a", "text": "an electrical fault in the conveyor system"},
+          {"letter": "b", "text": "arson"},
+          {"letter": "c", "text": "the cause is not established"}
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Had the terminal passed its last safety inspection?",
+        "options": [
+          {"letter": "a", "text": "it had passed"},
+          {"letter": "b", "text": "it had failed or had been ordered to make repairs"}
+        ]
+      }
+    ]
+  },
+  "outlet": {"id": 1, "name": "The Callis Courier", "country_code": "XA"},
+  "articles": [
+    {
+      "ref": "a1",
+      "published": "2031-03-04T07:10:00Z",
+      "headline": "Operator blames arsonists for Port Callis grain terminal blaze",
+      "cut": false,
+      "body": "The fire that destroyed two silos at the Port Callis grain terminal overnight was started deliberately. That is the conclusion of the terminal's operator, Meridian Grain, whose director Tomas Vale told reporters on Tuesday morning that security cameras had recorded two people climbing the perimeter fence shortly before the first alarm.\n\nFire crews from three districts fought the blaze for six hours. Nobody was injured. The port authority said shipments would resume from the undamaged eastern berths within a week.\n\nThe authority's spokeswoman, Ilse Brandt, declined to comment on the cause and said its own investigators had not yet entered the site."
+    },
+    {
+      "ref": "a2",
+      "published": "2031-03-04T15:40:00Z",
+      "headline": "Port authority: terminal was told to repair its conveyors in January",
+      "cut": false,
+      "body": "The Arland port authority said on Tuesday afternoon that the Port Callis grain terminal had been ordered in January to repair worn wiring on its conveyor system, and that the work had not been finished when the fire broke out.\n\n\"We are not ruling anything out, but the first place our investigators will look is the conveyor gallery,\" spokeswoman Ilse Brandt said.\n\nMeridian Grain's director, Tomas Vale, called the statement an attempt to shift blame onto the company before any investigation had begun."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Tarn Sound Herald",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "The Skerrel Lamp",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Nordmoor Dispatch",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Skerrel",
+      "ru": "Скеррел",
+      "uk": "Скеррел"
+    },
+    {
+      "en": "Holm Line",
+      "ru": "Холм Лайн",
+      "uk": "Голм Лайн"
+    }
+  ],
+  "developments": [
+    {
+      "development": 1,
+      "title": "Ferry sinks off Skerrel",
+      "summary": "The ferry Ansa sank off Skerrel in the early hours of 18 September 2031, and eleven of the people on board died. The ship had struck a rock at the mouth of the sound and took in water faster than its pumps could clear. Rescue boats from the island reached it within the hour and brought more than sixty people ashore. The captain is among the dead. The operator, Holm Line, said the ship had been fit to sail. The police have begun to question the crew.",
+      "first_day": "2031-09-18",
+      "last_day": "2031-09-19",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest never hears of the inspection.",
+          "sides": [
+            {
+              "claim": "The ship had failed an inspection in the spring",
+              "statements": [
+                "6.p1"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                6
+              ],
+              "articles": [
+                "6.a1"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": []
+    },
+    {
+      "development": 2,
+      "title": "Holm Line loses its license after the sinking off Skerrel",
+      "summary": "The transport ministry took away the license of Holm Line on 21 September 2031, three days after its ferry Ansa sank off Skerrel. The ministry said the company had sailed for months with a pump that did not work. Holm Line said it would appeal and that its other ships were sound. Two navy boats now carry passengers and supplies to the islands. A new operator will be sought before the winter.",
+      "first_day": "2031-09-21",
+      "last_day": "2031-09-22",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "The crossing on the navy boats",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The crossing on the navy boats is calm",
+              "statements": [
+                "2.p3"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                2
+              ],
+              "articles": [
+                "2.a2"
+              ]
+            },
+            {
+              "claim": "The crossing on the navy boats is rough",
+              "statements": [
+                "6.p3"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                6
+              ],
+              "articles": [
+                "6.a2"
+              ]
+            }
+          ],
+          "pinned": false
+        },
+        {
+          "difference": "d2",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest believes that the service is whole again.",
+          "sides": [
+            {
+              "claim": "The navy boats cannot carry cars",
+              "statements": [
+                "3.p4"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                3
+              ],
+              "articles": [
+                "3.a3"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "summary": "A crane fell on the harbour office at Selmouth on 6 October and broke part of its roof. The office stayed open.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The harbour master had the crane work that morning",
+          "statements": [
+            "1.q2a",
+            "6.q2a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The building company had the crane work that morning",
+          "statements": [
+            "3.q2b",
+            "8.q2b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

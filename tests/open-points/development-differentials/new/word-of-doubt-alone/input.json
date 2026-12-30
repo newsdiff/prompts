@@ -1,0 +1,47 @@
+{
+  "title": "Statue missing from the museum in Lesnograd",
+  "first_day": "2031-06-14",
+  "last_day": "2031-06-16",
+  "event_summary": "A bronze statue is missing from the museum in Lesnograd.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Лесноградский листок",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "Музейная улица",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Голос Залива",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Вечерний причал",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Lesnograd",
+      "ru": "Лесноград",
+      "uk": "Лісноград"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 What became of the statue?\n  a the museum sold it\n    2.q1a Лесноградский листок [Oleg Varnin, former curator] «The museum sold the statue, the former curator Oleg Varnin says.»\n    4.q1a Музейная улица [Oleg Varnin, former curator] «Музей продал статую, говорит бывший хранитель Олег Варнин.»\n    6.q1a Голос Залива [Oleg Varnin, former curator] «Oleg Varnin, once a curator there, says the museum sold it.»\n    9.q1a Вечерний причал [Oleg Varnin, former curator] «По словам бывшего хранителя Олега Варнина, музей якобы продал статую.»\n  b it was stolen",
+    "positions": "9.p1 Вечерний причал, doubt [own] The sale of the statue is only alleged. | «По словам бывшего хранителя Олега Варнина, музей якобы продал статую.»"
+  }
+}

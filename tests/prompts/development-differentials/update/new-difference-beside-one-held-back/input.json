@@ -1,0 +1,86 @@
+{
+  "title": "Swimming pool closes in Kestrivka",
+  "first_day": "2031-11-30",
+  "last_day": "2031-12-02",
+  "event_summary": "The swimming pool in Kestrivka closed.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Кестрівський дзвін",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Наш берег",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Лаврійська нива",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 11,
+      "name": "Сьома верста",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Kestrivka",
+      "ru": "Кестривка",
+      "uk": "Кестрівка"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 Why was the pool closed?\n  a cracks in its roof\n    3.q1a Кестрівський дзвін [own] «Cracks were found in the roof, and the pool was shut the same day.»\n    5.q1a Наш берег [own] «The pool was closed because of cracks in the roof.»\n  b the town ran out of money to heat it\n    8.q1b Лаврійська нива [own] «The town can no longer pay to heat the water.»\n    11.q1b Сьома верста [own] «The town has run out of money to heat the pool.»",
+    "positions": ""
+  },
+  "changed": {
+    "new": [
+      "11.q1b",
+      "3.q1a",
+      "5.q1a",
+      "8.q1b"
+    ],
+    "changed": [],
+    "gone": []
+  },
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Last evening at the pool",
+      "note": "",
+      "shown": false,
+      "sides": [
+        {
+          "claim": "The last swimmers took their leave calmly",
+          "statements": [
+            "3.p1",
+            "8.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The last swimmers quarrelled with the staff",
+          "statements": [
+            "5.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "summary": "The swimming pool in Kestrivka closed on 30 November, and no day is set for its reopening."
+}

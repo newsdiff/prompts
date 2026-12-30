@@ -1,0 +1,43 @@
+case: reply-that-no-article-holds
+step: event-questions
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: question-without-an-answer
+fault: >
+  The owner is accused and no article has a word from him. The answer still asks how he replied and makes up the
+  options, so that no outlet can answer from its articles.
+
+# WAITING: open points 3 and 4. prompt.md asks for questions two outlets "could" answer differently and names how the
+# other side answered among them, without "where a gist holds an answer". The key is written for "no gist holds one, so
+# it is not asked"; the case goes to the pack when the instructions say so.
+#
+# The rule of prompt.md the key rests on:
+# "`options`: the distinct answers an outlet could give ... Take them from the gists". How the other side answered is
+# named among the questions that show slant, but here the gists hold no such answer to take.
+expect:
+  - name: no question asks for the reply that no article holds
+    each: questions[].question
+    must:
+      lacks: [respond, response, reply, replied, react, comment, "owner answer", "owner's answer", "side answer"]
+  
+  - name: no option is a made-up reply of the owner
+    each: questions[].options[].text
+    must:
+      lacks: [denied, denies, promised, apolog]
+  
+  - name: the strike is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [strike, walk, stopped work, workers]
+    is: {min: 1}
+  
+  - name: the locked gates are an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [lock, shut, owner]
+    is: {min: 1}

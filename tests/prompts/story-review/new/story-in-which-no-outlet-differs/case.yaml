@@ -1,0 +1,26 @@
+case: story-in-which-no-outlet-differs
+step: story-review
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a draft without a difference: finding none is a complete result.
+kind: sound-thing-removed
+fault: >
+  The outlets tell the story alike, so its lists of differences are empty. A reviewer that takes this for a gap holds the story, or writes a dispute into it.
+
+# The rule of prompt.md the key rests on:
+# "A sound text comes back untouched." A finding with the action none is not counted here: the text still has the class `thin` until change 4 under "Still to change" in the step's open-points.md.
+expect:
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

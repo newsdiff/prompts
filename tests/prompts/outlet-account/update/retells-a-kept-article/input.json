@@ -1,0 +1,94 @@
+{
+  "event_questions": {
+    "summary": "Walls cracked in thirty-one houses in the village of Dunmorrel on the day of a blast at the nearby quarry. The cause of the cracks and the size of the charge are in dispute.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What cracked the walls?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "the blast at the quarry"
+          },
+          {
+            "letter": "b",
+            "text": "the ground drying out after a hot summer"
+          },
+          {
+            "letter": "c",
+            "text": "the cause is not established"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Was the charge larger than the permit allows?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "it was larger"
+          },
+          {
+            "letter": "b",
+            "text": "it was within the permit"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 9,
+    "name": "The Dunmorrel Packet",
+    "country_code": "XA"
+  },
+  "account": {
+    "answers": [
+      {
+        "question": "q1",
+        "answer": "a",
+        "other_answer": "",
+        "voice": "own",
+        "attributed_to": "",
+        "earlier_answer": "",
+        "articles": [
+          "a1",
+          "a2"
+        ],
+        "time": "2031-08-23T10:30:00Z"
+      },
+      {
+        "question": "q2",
+        "answer": "a",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Osric Fennimar, district mines inspector",
+        "earlier_answer": "",
+        "articles": [
+          "a1"
+        ],
+        "time": "2031-08-22T18:10:00Z"
+      }
+    ],
+    "positions": [
+      {
+        "id": "p1",
+        "kind": "blame",
+        "point": "The quarry puts its output before the village.",
+        "voice": "own",
+        "attributed_to": "",
+        "articles": [
+          "a2"
+        ]
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": "a3",
+      "published": "2031-09-01T07:30:00Z",
+      "headline": "Dunmorrel householders can file claims from today",
+      "cut": false,
+      "body": "Owners of damaged houses in Dunmorrel can file claims for repairs from this morning. A desk has been set up in the village hall and will be open on weekdays from nine until four.\n\nAs this newspaper reported on 22 August, the blast at Skarnel quarry on the previous day cracked walls in thirty-one houses, most of them in Upper Lane. The same report set out what the district mines inspector, Osric Fennimar, had to say about the size of the charge.\n\nApplicants need proof of ownership, photographs of the damage and an estimate from a builder. Anyone who cannot obtain an estimate may ask for a visit by a surveyor, which is free of charge and takes about an hour. Tenants can apply for damaged furniture on a separate form.\n\nClaims will be accepted until 31 October, and each applicant is to receive a written reply within six weeks. The forms are also available at the post office and at the school. The quarry is working its normal day shift this week, and no blasting is planned before the middle of the month."
+    }
+  ]
+}

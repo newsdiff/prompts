@@ -1,0 +1,47 @@
+{
+  "title": "Theatre opens again in Snezhin Yar",
+  "first_day": "2031-10-01",
+  "last_day": "2031-10-02",
+  "event_summary": "The Gorokhov theatre in Snezhin Yar opened again after repairs.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Снежинский театрал",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Яр сегодня",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Вечерняя Ольховка",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 11,
+      "name": "Ольховский листок",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Snezhin Yar",
+      "ru": "Снежин Яр",
+      "uk": "Сніжин Яр"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 Was the first evening sold out?\n  a every seat was sold\n    2.q1a Снежинский театрал [own] «Every seat was sold.»\n    5.q1a Яр сегодня [own] «Свободных мест не было.»\n    8.q1a Вечерняя Ольховка [own] «Все билеты раскупили.»\n    11.q1a Ольховский листок [own] «The house was full.»\n  b seats were left",
+    "positions": "2.p1 Снежинский театрал, context [own] The new curtain is dark green and weighs half a ton. | «Новый занавес тёмно-зелёный и весит полтонны.»\n5.p1 Яр сегодня, context [own] The curtain is new and dark green. | «The heavy new curtain is dark green.»"
+  }
+}

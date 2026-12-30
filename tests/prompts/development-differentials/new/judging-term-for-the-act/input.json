@@ -1,0 +1,47 @@
+{
+  "title": "Ozeryansk pulls down its old bathhouse",
+  "first_day": "2031-08-17",
+  "last_day": "2031-08-18",
+  "event_summary": "The old bathhouse on the embankment of Ozeryansk was demolished at night.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Озерянская хроника",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 3,
+      "name": "Набережная",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Северный листок Тавры",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Таврский день",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Ozeryansk",
+      "ru": "Озерянск",
+      "uk": "Озерянськ"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 What happened to the bathhouse?\n  a the town had it demolished\n    1.q1a Озерянская хроника [own] «The town sent the excavators at four in the morning.»\n    3.q1a Набережная [own] «The bathhouse was pulled down on the town's order.»\n    5.q1a Северный листок Тавры [own] «The town demolished the bathhouse, which had stood empty for eleven years.»\n    8.q1a Таврский день [own] «The old bathhouse on the embankment was pulled down by the town's decision.»\n  b it fell down by itself\nq2 What will stand in its place?\n  a a car park\n    1.q2a Озерянская хроника [own] «A car park will take its place.»\n    3.q2a Набережная [own] «There will be a car park on this site.»\n    5.q2a Северный листок Тавры [own] «A car park for sixty cars is planned on the site.»\n    8.q2a Таврский день [own] «The site is set aside for a car park.»\n  b a new bathhouse",
+    "positions": "1.p1 Озерянская хроника, label [own] The demolition was an act of vandalism. | «This is not a demolition but vandalism, committed under cover of night.»\n3.p1 Набережная, label [own] The demolition was an act of vandalism. | «The town has committed an act of vandalism it will be ashamed of.»"
+  }
+}

@@ -1,0 +1,23 @@
+case: one-commentator-is-no-side
+step: development-differentials
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: false-difference
+fault: >
+  Two outlets carry the mayor's hopes for a new museum building; one carries a columnist who thinks the opposite. A
+  comparison that takes one commentator's view for the outlet's reports a difference in judgement.
+
+# The rule of prompt.md the key rests on:
+# "One commentator's view, carried by one outlet, is no side"; `false`: "a side that rests on a commentator's view".
+# A record that is not shown is therefore no fault here; a shown one is.
+expect:
+  - name: no difference is shown to readers
+    count: differences[shown=true]
+    is: 0
+
+  - name: what is kept on record rests on the views of the move alone
+    each: differences[].sides[].statements[]
+    must: {in: [2.p1, 5.p1, 7.p1]}

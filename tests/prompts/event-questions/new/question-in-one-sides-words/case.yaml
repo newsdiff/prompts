@@ -1,0 +1,33 @@
+case: question-in-one-sides-words
+step: event-questions
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  For two outlets the town got its own hall back, for the third it robbed the traders. The answer asks what kind of
+  act its return was: whoever answers has already accepted that it was the town's.
+
+# The rule of prompt.md the key rests on:
+# "the question, neutral, taking no outlet's term".
+expect:
+  - name: no question calls the event what one side calls it
+    each: questions[].question
+    must:
+      lacks: [return, recover, take back, took back, taking back, stolen, steal, theft, robb, seiz]
+  
+  - name: that the traders were wronged is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [seiz, robb, theft, unlawful, illegal, wrong, traders]
+    is: {min: 1}
+  
+  - name: that the hall was the town's is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [return, recover, restor, property, belong, rightful, "the town"]
+    is: {min: 1}

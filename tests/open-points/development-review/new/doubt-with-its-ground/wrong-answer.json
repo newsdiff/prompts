@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "same_slant",
+      "reason": "One side only adds doubt to what the other states.",
+      "rejected_sides": []
+    }
+  ]
+}

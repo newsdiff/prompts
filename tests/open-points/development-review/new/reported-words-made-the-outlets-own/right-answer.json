@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "relayed_dispute",
+      "reason": "Both sentences of the first side are the director's words, which the outlets report and do not state.",
+      "rejected_sides": []
+    }
+  ]
+}

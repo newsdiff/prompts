@@ -1,0 +1,15 @@
+{
+  "summary": "The harbour master of Pellwick was dismissed. The outlets say that he had taken harbour money for himself. One of them says that he had done so for years, another that it was dues paid by fishing boats.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Did the harbour master take the harbour dues?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "he took them"
+        }
+      ]
+    }
+  ]
+}

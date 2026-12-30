@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 2,
+      "verdict": "clean"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "story",
+      "development": 0,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "other",
+      "severity": "high",
+      "action": "none",
+      "reason": "The title of development 1, which is out of scope, calls the fire arson, while its own summary and the story leave the cause open.",
+      "before": "The cause of the fire has not been established.",
+      "after": "The cause of the fire has not been established.",
+      "remove": false,
+      "made_by": "formation",
+      "made_by_evidence": "the title of development 1 holds it first",
+      "answers_check": ""
+    }
+  ]
+}

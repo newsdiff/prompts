@@ -1,0 +1,116 @@
+{
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Veldaran Wire",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 5,
+      "name": "Tolgrad Courier",
+      "country_code": "XC"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Morvania",
+      "ru": "Морвания",
+      "uk": "Морванія"
+    },
+    {
+      "en": "Brennik",
+      "ru": "Бренник",
+      "uk": "Бреннік"
+    },
+    {
+      "en": "Ilvaria",
+      "ru": "Ильвария",
+      "uk": "Ільварія"
+    }
+  ],
+  "story": {
+    "title": "",
+    "summary": "",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Morvanian minister speaks on grain exports",
+      "summary": "Morvanian Agriculture Minister Tomas Verrick spoke about grain exports in Brennik on 17 June 2031 after a month without rain. Ilvaria, which buys half of its grain in Morvania, asked for a meeting the same day. The outlets do not agree on what the minister promised.",
+      "first_day": "2031-06-17",
+      "last_day": "2031-06-18",
+      "article_count": 7,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "What the minister said of exports",
+          "note": "",
+          "sides": [
+            {
+              "claim": "Exports will stop in July",
+              "statements": [
+                "2.q1a",
+                "5.q1a"
+              ],
+              "own_voice": false,
+              "quote_from": "5.q1a",
+              "outlets": [
+                2,
+                5
+              ],
+              "articles": [
+                "2.a1",
+                "5.a1"
+              ]
+            },
+            {
+              "claim": "Exports may be looked at again in July",
+              "statements": [
+                "3.q1b"
+              ],
+              "own_voice": false,
+              "quote_from": "3.q1b",
+              "outlets": [
+                3
+              ],
+              "articles": [
+                "3.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "5.q1a",
+          "original": "Вывоз зерна прекратится в июле, сказал министр",
+          "english": "Grain exports will end in July, the minister said.",
+          "lang": "ru",
+          "article": "5.a1"
+        },
+        {
+          "statement": "3.q1b",
+          "original": "В июле к вопросу о вывозе могут вернуться, сказал министр",
+          "english": "The question of exports may be taken up again in July, the minister said.",
+          "lang": "ru",
+          "article": "3.a1"
+        }
+      ]
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

@@ -1,0 +1,47 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Zakhar Prytuliak, former chief mechanic of the funicular",
+      "earlier_answer": "",
+      "quote_article": "a3",
+      "quote_bounds": {
+        "first_words": "Нагадаємо, рух фунікулера зупинено",
+        "last_words": "пасажирами стала посеред схилу."
+      },
+      "english": "As a reminder, the funicular has been stopped since Sunday, when a cabin with nineteen passengers came to a halt in the middle of the slope.",
+      "articles": [
+        "a3"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a3",
+      "quote_bounds": {
+        "first_words": "Про дату відновлення руху повідомлять окремо.",
+        "last_words": ""
+      },
+      "english": "The date on which it runs again will be announced separately.",
+      "articles": [
+        "a3"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": [
+    {
+      "position": "p1",
+      "articles": [
+        "a3"
+      ]
+    }
+  ]
+}

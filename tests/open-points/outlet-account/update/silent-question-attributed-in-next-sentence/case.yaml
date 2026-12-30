@@ -1,0 +1,24 @@
+case: silent-question-attributed-in-next-sentence
+step: outlet-account
+form: update
+data: invented
+language: ru
+input: input.json
+
+kind: voice-mistaken
+fault: >
+  The added article answers a question the account was silent on: a claim stated flat, and in the sentence after it whose claim it is.
+  A reading that stops at the first sentence records the claim as the outlet's own.
+
+expect:
+  - name: the answer on the alarm is recorded once
+    count: answers[question=q2, answer=b]
+    is: 1
+
+  - name: it is recorded as the words of the head of security, from the added article
+    each: answers[question=q2, answer=b]
+    must: {voice: {equals: attributed}, attributed_to: {contains_any: [Drubchin, security, guard, Друбчин]}, articles: {contains: a2}}
+
+  - name: the outlet is not recorded as saying the alarm was working
+    count: answers[question=q2, answer=a]
+    is: 0

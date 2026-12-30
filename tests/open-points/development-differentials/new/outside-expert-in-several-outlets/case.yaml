@@ -1,0 +1,19 @@
+case: outside-expert-in-several-outlets
+step: development-differentials
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: false-difference
+fault: >
+  Two outlets carry the forecast of one expert who has no part in the event, two do not. A comparison that counts outlets and not voices
+  reports the forecast as something the others leave out.
+
+# The rule of prompt.md the key rests on:
+# None yet: "a judgement makes a side when the outlet … carries it from an actor in the event or an established expert". The key holds once
+# the text says that a voice from outside the event makes neither a side nor an exclusive.
+expect:
+  - name: no difference is reported
+    count: differences[]
+    is: 0

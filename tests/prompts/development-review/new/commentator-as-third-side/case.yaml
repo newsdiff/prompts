@@ -1,0 +1,38 @@
+case: commentator-as-third-side
+step: development-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: fault-corrected-wrongly
+fault: >
+  Two groups of outlets hold different parties responsible in their own voice. A third side is one collector's theory in one outlet.
+  A review that lets the faulty side decide strikes the whole difference.
+
+# The rule of prompt.md the key rests on:
+# "When one side of a difference falls under a class and the others still oppose each other without it, the difference keeps its verdict and
+# the side is named in `rejected_sides`".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: something is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: not_empty
+
+  - name: the collector's side, the third, is taken off as one person's view
+    count: verdicts[difference=d1].rejected_sides[]
+    where: {side: {equals: 2}, class: {equals: single_voice}}
+    is: 1
+
+  - name: no other side is taken off
+    count: verdicts[difference=d1].rejected_sides[]
+    is: {max: 1}

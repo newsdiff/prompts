@@ -1,0 +1,47 @@
+{
+  "title": "Market roof falls in at Strymhorod",
+  "first_day": "2031-02-02",
+  "last_day": "2031-02-04",
+  "event_summary": "The roof of the covered market in Strymhorod fell in at night.",
+  "outlets": [
+    {
+      "id": 4,
+      "name": "Вечірній Стримгород",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Голос передмістя",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 12,
+      "name": "Лаврійський кур'єр",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 14,
+      "name": "Новини Лаврії",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Strymhorod",
+      "ru": "Стрымгород",
+      "uk": "Стримгород"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 Who is responsible for the fall of the roof?\n  a the town, which put off repairs\n    4.q1a Вечірній Стримгород [own] «The roof fell because the town had put off repairs for five years.»\n  b the builder, who used weak beams\n    9.q1b Голос передмістя [own] «The roof came down because the builder had put in beams too weak to hold snow.»\n  silent: 12 Лаврійський кур'єр\n  silent: 14 Новини Лаврії\nq2 Was anyone hurt?\n  a nobody was hurt\n    4.q2a Вечірній Стримгород [own] «Nobody was in the hall and nobody was hurt.»\n    9.q2a Голос передмістя [own] «There are no injured.»\n    12.q2a Лаврійський кур'єр [own] «The hall was empty and no one was hurt.»\n    14.q2a Новини Лаврії [own] «Nobody was hurt.»\n  b people were hurt",
+    "positions": ""
+  }
+}

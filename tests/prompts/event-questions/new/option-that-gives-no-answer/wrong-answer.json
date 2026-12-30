@@ -1,0 +1,37 @@
+{
+  "summary": "A harbour painting in the Quillhaven museum has been called a forgery. One outlet says that it was painted a century after the artist's death. Another says that a test of its canvas shows it to be genuine, and calls the charge a rival dealer's trick.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Is the harbour painting the artist's own work?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "it is genuine"
+        },
+        {
+          "letter": "b",
+          "text": "it is a forgery"
+        },
+        {
+          "letter": "c",
+          "text": "the matter is left open"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Was the charge of forgery made in good faith?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "it was made in good faith"
+        },
+        {
+          "letter": "b",
+          "text": "it was a trick"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side believes the owner is a patron of local sport; a reader of the other believes the opposite.",
+      "rejected_sides": []
+    }
+  ]
+}

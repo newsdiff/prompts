@@ -1,0 +1,26 @@
+case: fact-from-a-development-out-of-scope
+step: story-review
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a fact of the story that only a development out of scope reports: it is supported.
+kind: sound-thing-removed
+fault: >
+  The story tells of a loss that the development in scope does not mention. The development out of scope reports it, and a reviewer that looks only at what is in scope strikes it.
+
+# The rule of prompt.md the key rests on:
+# Input: "raised only when no development in this list, in scope or not, reports it".
+expect:
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

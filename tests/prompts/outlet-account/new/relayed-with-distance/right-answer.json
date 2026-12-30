@@ -1,0 +1,71 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the regional environment department",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "По версии ведомства, рыба",
+        "last_words": "ней не осталось кислорода."
+      },
+      "english": "By the department's account the fish died because of the heat: the water warmed up and no oxygen was left in it.",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Результаты проб воды не",
+        "last_words": "у пристани их нет."
+      },
+      "english": "The results of the water tests have not been published: they are neither on the department's site nor on the board at the landing stage.",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "kind": "doubt",
+      "point": "The department's heat is not to be believed: the week was cold.",
+      "voice": "own",
+      "attributed_to": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "«Жара» эта пришлась",
+        "last_words": "в пальто"
+      },
+      "english": "This \"heat\" fell in a week when people in Kremsha went about in overcoats.",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "kind": "judgement",
+      "point": "The department's thorough study exists only in its own statement.",
+      "voice": "own",
+      "attributed_to": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Изучили её, видимо, так тщательно",
+        "last_words": "не осталось"
+      },
+      "english": "They studied it so thoroughly, it seems, that not a trace of the study remained.",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "repeated": []
+}

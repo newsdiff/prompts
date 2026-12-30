@@ -1,0 +1,28 @@
+case: standing-name-for-a-party
+step: development-review
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: fault-let-through
+fault: >
+  One outlet calls the council's majority "the clique", as it does in every report; the event is the opening of a bridge. A review that
+  has learned that a loaded word is a real difference passes it, though the word judges the party and not the act.
+
+# The rule of prompt.md the key rests on:
+# `weak`: "a term an outlet applies to a party in all its reporting, whatever the event".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d1]
+    must:
+      verdict: {in: [weak, wrong]}
+
+  - name: it is a real difference a reader would not remember, not a wrong one
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: weak}

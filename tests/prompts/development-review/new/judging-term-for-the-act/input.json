@@ -1,0 +1,80 @@
+{
+  "title": "Lime avenue felled at Mkhovaya Pad",
+  "summary": "The town of Mkhovaya Pad felled the lime avenue on its embankment in one night. The council says the trees were diseased.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Мховая Падь сегодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Листок набережной Пади",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Сельницкий обозреватель",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Дальняя пристань",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "What the felling was",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The felling of the avenue was an act of vandalism",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.p1",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Вырубка липовой аллеи — это вандализм.",
+              "english": "The felling of the lime avenue is vandalism."
+            },
+            {
+              "name": "5.p1",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Аллею уничтожили за одну ночь, и это был акт вандализма.",
+              "english": "The avenue was destroyed in one night, and it was an act of vandalism."
+            }
+          ]
+        },
+        {
+          "claim": "The avenue was felled",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "7.q1b",
+              "outlet": 7,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Липовую аллею на набережной вырубили за одну ночь.",
+              "english": "The lime avenue on the embankment was felled in one night."
+            },
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Аллею на набережной вырубили ночью.",
+              "english": "The avenue on the embankment was felled at night."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

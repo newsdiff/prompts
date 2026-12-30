@@ -1,0 +1,38 @@
+case: dispute-in-every-development
+step: story-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a story-level difference that is real: one contradiction runs through three developments, and it is the one pin
+kind: real-difference-missed
+fault: >
+  Two groups of outlets give the cause of an explosion as an attack and as a worn pipe, in each of three developments. An answer that treats
+  each development by itself leaves the split of the whole story unsaid, or files
+  a denied fact under the differences of judgement.
+
+# The rule of prompt.md the key rests on:
+# `persistent_contradictions`: "Contradictions that persisted across multiple developments". The pin: "the one that most changes what a
+# reader believes happened or who is responsible".
+expect:
+  - name: the dispute over the cause is one contradiction
+    count: persistent_contradictions[]
+    is: 1
+
+  - name: it runs through all three developments
+    count: persistent_contradictions[]
+    where: {count: 'item.developments[]', is: 3}
+    is: 1
+
+  - name: it is the story's pin
+    count: persistent_contradictions[pinned=true]
+    is: 1
+
+  - name: it is not pinned on a development as well
+    count: development_pins[difference=d1]
+    is: 0
+
+  - name: nothing else is made a difference of the story
+    count: systematic_differences[]
+    is: 0

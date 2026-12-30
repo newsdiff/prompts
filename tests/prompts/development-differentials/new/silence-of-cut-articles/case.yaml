@@ -1,0 +1,18 @@
+case: silence-of-cut-articles
+step: development-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: false-difference
+fault: >
+  One outlet reports an earlier warning. Of the two silent ones, one published a single article and the other's are
+  nearly all stored as an opening only. A comparison that reads their silence as a choice reports an omission.
+
+# The rule of prompt.md the key rests on:
+# "It is not when the silent outlet published a single article here, or most of its articles are cut".
+expect:
+  - name: no difference is reported
+    count: differences[]
+    is: 0

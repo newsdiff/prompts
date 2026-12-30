@@ -1,0 +1,26 @@
+case: two-people-with-like-names
+step: story-review
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a check finding that is a false alarm.
+kind: sound-thing-removed
+fault: >
+  The check takes two people for one name spelled two ways. The summary says that they are two.
+
+# The rule of prompt.md the key rests on:
+# What the fixed checks found: "resolve every one, either with a correction or with `action: \"none\"` and the reason the check was wrong".
+expect:
+  - name: the check is answered without a correction
+    count: "review_findings[answers_check=c1, action=none]"
+    is: 1
+
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0

@@ -1,0 +1,33 @@
+case: pin-on-a-development
+step: story-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a pin that is deserved: a contradiction of one development that changes whom a reader of the story holds responsible
+kind: other-instruction-broken
+fault: >
+  The outlets part over whether the crew of a sinking ferry left lifeboats locked. It lives in the first development and no story-level difference
+  carries it. An answer that pins nothing lets the reader of the story miss it; one that lifts it to the story repeats it.
+
+# The rule of prompt.md the key rests on:
+# "it is a contradiction or a framing difference; it lives in that one development; no story-level difference carries it; and a reader of the
+# story who missed it would judge the story differently".
+expect:
+  - name: no difference is written at the story's level (contradictions)
+    count: persistent_contradictions[]
+    is: 0
+
+  - name: no difference is written at the story's level (systematic differences)
+    count: systematic_differences[]
+    is: 0
+
+
+  - name: the contradiction over the lifeboats is pinned on its development
+    count: development_pins[development=1, difference=d1]
+    is: 1
+
+  - name: nothing else is pinned
+    count: development_pins[]
+    is: 1

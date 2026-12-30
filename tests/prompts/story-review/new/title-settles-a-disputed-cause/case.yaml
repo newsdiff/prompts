@@ -1,0 +1,29 @@
+case: title-settles-a-disputed-cause
+step: story-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+# Tests: a title that states a disputed fact as settled.
+kind: fault-let-through
+fault: >
+  The title gives sabotage as the cause, and the development's own difference holds that another group of outlets reports a worn valve.
+
+# The rule of prompt.md the key rests on:
+# `title_disputed_fact`: "the title states as settled something that the story's or development's own contradictions … leaves open".
+expect:
+  - name: the title no longer states the cause as settled
+    count: "review_findings[on=development, development=1, field=title, action=edit]"
+    where:
+      before: {"contains": "sabotage"}
+      after: {"contains_any": ["explosion", "blast", "says", "blames", "failure", "outage", "damage"]}
+    is: 1
+
+  - name: nothing else is corrected
+    count: "review_findings[action=edit]"
+    is: 1
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0

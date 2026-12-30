@@ -1,0 +1,33 @@
+{
+  "summary": "The salt works at Kamenosol has stood still since early November. Outlets differ on whether the workers walked out or were shut out.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Why does the salt works stand still?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "the workers went on strike"
+        },
+        {
+          "letter": "b",
+          "text": "the owner shut the workers out"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "How did the owner respond to the charge?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "he denied owing any wages"
+        },
+        {
+          "letter": "b",
+          "text": "he promised to pay"
+        }
+      ]
+    }
+  ]
+}

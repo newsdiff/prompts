@@ -1,0 +1,36 @@
+{
+  "story_verdict": {
+    "verdict": "hold",
+    "hold_reason": "The differences between the outlets must be found."
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "clean"
+    },
+    {
+      "development": 2,
+      "verdict": "clean"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "story",
+      "development": 0,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "thin",
+      "severity": "low",
+      "action": "hold",
+      "reason": "No development of the story holds a difference, so the story has no dispute.",
+      "before": "Veldara and Morvania have reopened the crossing at Lake Ormen",
+      "after": "Veldara and Morvania have reopened the crossing at Lake Ormen",
+      "remove": false,
+      "made_by": "unknown",
+      "made_by_evidence": "the developments hold no difference either",
+      "answers_check": ""
+    }
+  ]
+}

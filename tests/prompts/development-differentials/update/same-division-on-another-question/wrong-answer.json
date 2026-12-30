@@ -1,0 +1,34 @@
+{
+  "summary": "The footbridge at Millrace fell into the river on 14 March.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Chance to prevent the fall",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The fall could have been prevented",
+          "statements": [
+            "1.q2a",
+            "4.q2a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The fall could not have been prevented",
+          "statements": [
+            "8.q2b",
+            "10.q2b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

@@ -1,0 +1,520 @@
+{
+ "what": "The published story gains a development, and the second one says more of the cable. An editor had corrected the English of a sentence the story quotes. The update rewords the other side of that contradiction; the side that quotes the sentence is kept as it was, and the corrected sentence stays with it.",
+ "of": "prompts/story/4-story-differentials",
+ "given": {
+  "outlets": [
+   {
+    "id": 1,
+    "name": "The Callis Courier",
+    "country_code": "XA"
+   },
+   {
+    "id": 2,
+    "name": "Vessmark Dispatch",
+    "country_code": "XB"
+   },
+   {
+    "id": 3,
+    "name": "Harrow Quay Bulletin",
+    "country_code": "XB"
+   }
+  ],
+  "glossary": [
+   {
+    "en": "Port Callis",
+    "ru": "Порт-Каллис",
+    "uk": "Порт-Калліс"
+   },
+   {
+    "en": "Meridian Grain",
+    "ru": "Меридиан Грейн",
+    "uk": "Меридіан Ґрейн"
+   }
+  ],
+  "developments": [
+   {
+    "development": 1,
+    "state": "unchanged",
+    "pins": [],
+    "title": "Fire destroys two silos at Port Callis",
+    "first_day": "2031-03-04",
+    "last_day": "2031-03-04",
+    "summary": "A fire destroyed two silos of the grain terminal at Port Callis on 4 March 2031. Nobody was hurt. The operator, Meridian Grain, said a cable had failed. The town's police are looking into arson as well, and the terminal is closed.",
+    "differences": [
+     {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "sides": [
+       {
+        "claim": "An electrical fault started the fire",
+        "statements": [
+         "1.q1a"
+        ],
+        "own_voice": true,
+        "quote_from": "",
+        "outlets": [
+         1
+        ],
+        "articles": [
+         "1.a1"
+        ]
+       },
+       {
+        "claim": "The silos were set alight",
+        "statements": [
+         "3.q1b",
+         "2.q1b"
+        ],
+        "own_voice": true,
+        "quote_from": "2.p1",
+        "outlets": [
+         3,
+         2
+        ],
+        "articles": [
+         "3.a1",
+         "2.a1"
+        ]
+       }
+      ],
+      "shown": true,
+      "verdict": "sound",
+      "class": "",
+      "reason": "The two sides exclude each other.",
+      "rejected_sides": []
+     },
+     {
+      "difference": "d2",
+      "kind": "exclusives",
+      "aspect": "",
+      "note": "The rest do not mention the guard.",
+      "sides": [
+       {
+        "claim": "The night guard was asleep",
+        "statements": [
+         "1.p1"
+        ],
+        "own_voice": false,
+        "quote_from": "1.p1",
+        "outlets": [
+         1
+        ],
+        "articles": [
+         "1.a1"
+        ]
+       }
+      ],
+      "shown": false,
+      "verdict": "weak",
+      "class": "",
+      "reason": "It does not change how a reader judges the fire.",
+      "rejected_sides": []
+     }
+    ],
+    "quotations": [
+     {
+      "statement": "2.p1",
+      "original": "В порту знают, кто поднёс огонь.",
+      "english": "The port knows who held the flame.",
+      "lang": "ru",
+      "article": "2.a1"
+     },
+     {
+      "statement": "1.p1",
+      "original": "The night guard was asleep, a docker said.",
+      "english": "",
+      "lang": "en",
+      "article": "1.a1"
+     }
+    ]
+   },
+   {
+    "development": 2,
+    "state": "changed",
+    "pins": [],
+    "title": "Port Callis suspends the operator of the grain terminal",
+    "first_day": "2031-03-06",
+    "last_day": "2031-03-07",
+    "summary": "The port of Port Callis suspended the operator of its grain terminal, Meridian Grain, on 6 March 2031, two days after a fire destroyed two silos there. The port said the company may not enter the terminal until the cause is known. The company called the step hasty. Police questioned two former workers.",
+    "differences": [
+     {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "sides": [
+       {
+        "claim": "A cable that had smoked for a week started the fire",
+        "statements": [
+         "1.q1a"
+        ],
+        "own_voice": true,
+        "quote_from": "1.q1a",
+        "outlets": [
+         1
+        ],
+        "articles": [
+         "1.a2"
+        ]
+       },
+       {
+        "claim": "The silos were set alight",
+        "statements": [
+         "2.q1b"
+        ],
+        "own_voice": true,
+        "quote_from": "",
+        "outlets": [
+         2
+        ],
+        "articles": [
+         "2.a2"
+        ]
+       }
+      ],
+      "shown": true,
+      "verdict": "sound",
+      "class": "",
+      "reason": "The two sides exclude each other.",
+      "rejected_sides": []
+     },
+     {
+      "difference": "d2",
+      "kind": "exclusives",
+      "aspect": "",
+      "note": "A reader of the rest never hears how the fire spread.",
+      "sides": [
+       {
+        "claim": "The terminal's fire doors had been wedged open",
+        "statements": [
+         "3.p2"
+        ],
+        "own_voice": true,
+        "quote_from": "",
+        "outlets": [
+         3
+        ],
+        "articles": [
+         "3.a2"
+        ]
+       }
+      ],
+      "shown": true,
+      "verdict": "sound",
+      "class": "",
+      "reason": "Only one outlet reports it.",
+      "rejected_sides": []
+     }
+    ],
+    "quotations": [
+     {
+      "statement": "1.q1a",
+      "original": "The cable had been smoking for a week.",
+      "english": "",
+      "lang": "en",
+      "article": "1.a2"
+     }
+    ]
+   },
+   {
+    "development": 3,
+    "state": "new",
+    "pins": [],
+    "title": "Two former workers charged over the fire at Port Callis",
+    "first_day": "2031-03-10",
+    "last_day": "2031-03-10",
+    "summary": "Prosecutors charged two former workers of Meridian Grain on 10 March 2031 with setting fire to the grain terminal at Port Callis. Both deny it. The company asked the port to let it back into the terminal, and the port said it would decide after the first hearing.",
+    "differences": [],
+    "quotations": []
+   }
+  ],
+  "published": {
+   "title": "Port Callis suspends the operator of its burned grain terminal",
+   "summary": "The grain terminal at Port Callis is closed and its operator shut out after a fire whose cause is disputed. The fire destroyed two silos on 4 March 2031, and the company and the police named different causes. The port then suspended the operator, Meridian Grain, on March 6 and keeps it out until the cause is known.",
+   "persistent_contradictions": [
+    {
+     "side_a": {
+      "claim": "An electrical fault started the fire",
+      "developments": [
+       1,
+       2
+      ],
+      "articles": [
+       {
+        "development": 1,
+        "article": "1.a1"
+       },
+       {
+        "development": 2,
+        "article": "1.a2"
+       }
+      ],
+      "quote_from": [
+       {
+        "development": 2,
+        "statement": "1.q1a"
+       }
+      ]
+     },
+     "side_b": {
+      "claim": "The silos were set alight",
+      "developments": [
+       1,
+       2
+      ],
+      "articles": [
+       {
+        "development": 1,
+        "article": "3.a1"
+       },
+       {
+        "development": 1,
+        "article": "2.a1"
+       },
+       {
+        "development": 2,
+        "article": "2.a2"
+       }
+      ],
+      "quote_from": [
+       {
+        "development": 1,
+        "statement": "2.p1"
+       }
+      ]
+     },
+     "developments": [
+      1,
+      2
+     ],
+     "note": "One side leaves the reader with an accident, the other, since March 6, with a crime.",
+     "pinned": true
+    }
+   ],
+   "systematic_differences": [],
+   "quotations": [
+    {
+     "development": 2,
+     "statement": "1.q1a",
+     "original": "The cable had been smoking for a week.",
+     "english": "",
+     "lang": "en",
+     "article": "1.a2"
+    },
+    {
+     "development": 1,
+     "statement": "2.p1",
+     "original": "В порту знают, кто поднёс огонь.",
+     "english": "At the port they know who set the fire.",
+     "lang": "ru",
+     "article": "2.a1"
+    }
+   ]
+  },
+  "removed_developments": []
+ },
+ "answers": [
+  {
+   "prompt": "story-differentials",
+   "form": "update",
+   "answer": {
+    "title": "Port Callis suspends the operator of its burned grain terminal",
+    "turns": [
+     "A fire destroys two silos at Port Callis",
+     "The port suspends the terminal's operator until the cause is known",
+     "Prosecutors charge two former workers with arson"
+    ],
+    "summary": "The grain terminal at Port Callis is closed and its operator shut out after a fire whose cause is disputed. The fire destroyed two silos on 4 March 2031, and the company and the police named different causes. The port then suspended the operator, Meridian Grain, on March 6 and keeps it out until the cause is known. Two former workers were charged with arson on March 10, and the first hearing will decide whether the company may return.",
+    "persistent_contradictions": [
+     {
+      "side_a": {
+       "claim": "A cable that had smoked for a week started the fire",
+       "developments": [
+        1,
+        2
+       ],
+       "articles": [
+        {
+         "development": 1,
+         "article": "1.a1"
+        },
+        {
+         "development": 2,
+         "article": "1.a2"
+        }
+       ],
+       "quote_from": [
+        {
+         "development": 2,
+         "statement": "1.q1a"
+        }
+       ]
+      },
+      "side_b": {
+       "claim": "The silos were set alight",
+       "developments": [
+        1,
+        2
+       ],
+       "articles": [
+        {
+         "development": 1,
+         "article": "3.a1"
+        },
+        {
+         "development": 1,
+         "article": "2.a1"
+        },
+        {
+         "development": 2,
+         "article": "2.a2"
+        }
+       ],
+       "quote_from": [
+        {
+         "development": 1,
+         "statement": "2.p1"
+        }
+       ]
+      },
+      "developments": [
+       1,
+       2
+      ],
+      "note": "One side leaves the reader with an accident, the other, since March 6, with a crime.",
+      "pinned": true
+     }
+    ],
+    "systematic_differences": [],
+    "development_pins": [],
+    "pins_withheld": [],
+    "changes": {
+     "title": "kept",
+     "summary": {
+      "kept": 3,
+      "changed": 0,
+      "added": 1,
+      "removed": 0
+     },
+     "differences": {
+      "kept": 0,
+      "changed": 1,
+      "added": 0,
+      "removed": 0
+     },
+     "doubts": []
+    }
+   }
+  }
+ ],
+ "handed_back": {
+  "story": {
+   "title": "Port Callis suspends the operator of its burned grain terminal",
+   "turns": [
+    "A fire destroys two silos at Port Callis",
+    "The port suspends the terminal's operator until the cause is known",
+    "Prosecutors charge two former workers with arson"
+   ],
+   "summary": "The grain terminal at Port Callis is closed and its operator shut out after a fire whose cause is disputed. The fire destroyed two silos on 4 March 2031, and the company and the police named different causes. The port then suspended the operator, Meridian Grain, on March 6 and keeps it out until the cause is known. Two former workers were charged with arson on 10 March, and the first hearing will decide whether the company may return.",
+   "persistent_contradictions": [
+    {
+     "side_a": {
+      "claim": "A cable that had smoked for a week started the fire",
+      "developments": [
+       1,
+       2
+      ],
+      "articles": [
+       {
+        "development": 1,
+        "article": "1.a1"
+       },
+       {
+        "development": 2,
+        "article": "1.a2"
+       }
+      ],
+      "quote_from": [
+       {
+        "development": 2,
+        "statement": "1.q1a"
+       }
+      ]
+     },
+     "side_b": {
+      "claim": "The silos were set alight",
+      "developments": [
+       1,
+       2
+      ],
+      "articles": [
+       {
+        "development": 1,
+        "article": "3.a1"
+       },
+       {
+        "development": 1,
+        "article": "2.a1"
+       },
+       {
+        "development": 2,
+        "article": "2.a2"
+       }
+      ],
+      "quote_from": [
+       {
+        "development": 1,
+        "statement": "2.p1"
+       }
+      ]
+     },
+     "developments": [
+      1,
+      2
+     ],
+     "note": "One side leaves the reader with an accident, the other, since March 6, with a crime.",
+     "pinned": true
+    }
+   ],
+   "systematic_differences": [],
+   "quotations": [
+    {
+     "development": 2,
+     "statement": "1.q1a",
+     "original": "The cable had been smoking for a week.",
+     "english": "",
+     "lang": "en",
+     "article": "1.a2"
+    },
+    {
+     "development": 1,
+     "statement": "2.p1",
+     "original": "В порту знают, кто поднёс огонь.",
+     "english": "At the port they know who set the fire.",
+     "lang": "ru",
+     "article": "2.a1"
+    }
+   ]
+  },
+  "development_pins": [],
+  "pins_withheld": [],
+  "changes": {
+   "title": "kept",
+   "summary": {
+    "kept": 3,
+    "changed": 0,
+    "added": 1,
+    "removed": 0
+   },
+   "differences": {
+    "kept": 0,
+    "changed": 1,
+    "added": 0,
+    "removed": 0
+   },
+   "doubts": []
+  }
+ }
+}

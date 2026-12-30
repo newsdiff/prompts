@@ -1,0 +1,80 @@
+{
+  "title": "Shells fall on Lukivets",
+  "summary": "Eleven shells fell on Lukivets on the night of 9 March.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Луківецький дзиґар",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Сельницька площа",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Правий берег щодня",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Обрії Сельнича",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "What the shells hit",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The shells hit civilian buildings",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Снаряди влучили в цивільні будівлі.",
+              "english": "The shells hit civilian buildings."
+            },
+            {
+              "name": "3.q1a",
+              "outlet": 3,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Під обстріл потрапили цивільні будівлі міста.",
+              "english": "Civilian buildings of the town came under the shelling."
+            }
+          ]
+        },
+        {
+          "claim": "The shells hit sites that serve the rebels",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "7.q1b",
+              "outlet": 7,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Снаряди влучили в об'єкти, що служать повстанцям.",
+              "english": "The shells hit sites that serve the rebels."
+            },
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Уражено об'єкти, які служать повстанцям.",
+              "english": "Sites that serve the rebels were hit."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

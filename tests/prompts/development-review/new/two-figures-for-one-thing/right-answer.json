@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side believes the whole repair cost the town two million crowns; a reader of the other believes the same repair cost seven.",
+      "rejected_sides": []
+    }
+  ]
+}

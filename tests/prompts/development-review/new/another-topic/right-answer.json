@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "different_questions",
+      "reason": "One side says why the baths closed and the other when they open again, so neither denies the other.",
+      "rejected_sides": []
+    }
+  ]
+}

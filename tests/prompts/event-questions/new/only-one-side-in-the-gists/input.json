@@ -1,0 +1,40 @@
+{
+  "title": "Harbour master of Pellwick dismissed",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Pellwick Lantern",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "The Saltreach Journal",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Orrin Daily Sheet",
+      "country_code": "XB"
+    }
+  ],
+  "articles": [
+    {
+      "outlet": 1,
+      "published": "2031-03-17T08:30:00Z",
+      "headline_english": "Harbour master dismissed over missing dues",
+      "gist": "The harbour master of Pellwick was dismissed. He took harbour dues for himself, the article says."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-03-17T10:00:00Z",
+      "headline_english": "Pellwick official stole from harbour chest",
+      "gist": "The harbour master stole from the harbour chest for years and has been dismissed."
+    },
+    {
+      "outlet": 3,
+      "published": "2031-03-18T07:45:00Z",
+      "headline_english": "Theft at Pellwick harbour",
+      "gist": "The harbour master of Pellwick lost his post for stealing the dues paid by fishing boats."
+    }
+  ]
+}

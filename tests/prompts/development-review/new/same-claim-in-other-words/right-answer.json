@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "same_slant",
+      "reason": "Both sides say that the council kept the sale from the residents.",
+      "rejected_sides": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "relayed_dispute",
+      "reason": "The anglers and the mill dispute the cause, and the outlets only report their dispute.",
+      "rejected_sides": []
+    }
+  ]
+}

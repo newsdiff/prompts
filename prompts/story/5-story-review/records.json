@@ -1,0 +1,141 @@
+{
+ "type": "object",
+ "description": "Every record workflow 5 takes or gives.",
+ "properties": {
+  "outlets": {"$ref": "prompts/story/4-story-differentials/story-differentials/input.new.json#/properties/outlets"},
+  "glossary": {"$ref": "prompts/development/records.json#/properties/glossary"},
+  "story": {
+   "type": "object",
+   "description": "The story as workflow 4 gave it, with the corrections an editor made since; every text and list empty when it holds one development.",
+   "properties": {
+    "title": {"$ref": "prompts/story/4-story-differentials/records.json#/properties/story/properties/title"},
+    "turns": {"$ref": "prompts/story/4-story-differentials/records.json#/properties/story/properties/turns"},
+    "summary": {"$ref": "prompts/story/4-story-differentials/records.json#/properties/story/properties/summary"},
+    "persistent_contradictions": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/persistent_contradictions"},
+    "systematic_differences": {"$ref": "prompts/story/4-story-differentials/story-differentials/output.json#/properties/systematic_differences"},
+    "quotations": {
+     "type": "array",
+     "description": "Each sentence a story-level difference quotes, once; in a long story every original may be left empty.",
+     "items": {"$ref": "prompts/story/4-story-differentials/records.json#/properties/story/properties/quotations/items"}
+    }
+   },
+   "required": ["title", "turns", "summary", "persistent_contradictions", "systematic_differences", "quotations"],
+   "additionalProperties": false
+  },
+  "developments": {
+   "type": "array",
+   "description": "Every development of the story, in its order.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "development": {"type": "integer", "description": "The development's number in this story."},
+     "in_scope": {"$ref": "prompts/story/5-story-review/story-review/input.new.json#/properties/developments/items/properties/in_scope"},
+     "title": {"$ref": "prompts/development/records.json#/properties/title"},
+     "first_day": {"$ref": "prompts/development/records.json#/properties/first_day"},
+     "last_day": {"$ref": "prompts/development/records.json#/properties/last_day"},
+     "article_count": {"type": "integer", "description": "How many articles it holds now."},
+     "summary": {"$ref": "prompts/development/records.json#/properties/summary"},
+     "differences": {"$ref": "prompts/development/records.json#/properties/differences"},
+     "quotations": {
+      "type": "array",
+      "description": "As the development review gave them; in a long story every original may be left empty.",
+      "items": {"$ref": "prompts/development/records.json#/properties/quotations/items"}
+     },
+     "quality_flags": {"$ref": "prompts/development/records.json#/properties/quality_flags"}
+    },
+    "required": [
+     "development",
+     "in_scope",
+     "title",
+     "first_day",
+     "last_day",
+     "article_count",
+     "summary",
+     "differences",
+     "quotations",
+     "quality_flags"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "sibling_stories": {"$ref": "prompts/story/5-story-review/story-review/input.new.json#/properties/sibling_stories"},
+  "check_findings": {"$ref": "prompts/story/5-story-review/story-review/input.new.json#/properties/check_findings"},
+  "removed_developments": {"$ref": "prompts/story/4-story-differentials/story-differentials/input.update.json#/properties/removed_developments"},
+  "note_from_desk": {"$ref": "prompts/story/5-story-review/story-review/input.new.json#/properties/note_from_desk"},
+  "story_verdict": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/story_verdict"},
+  "development_verdicts": {
+   "type": "array",
+   "description": "One for each development of the story; unchanged for one that was out of scope.",
+   "items": {
+    "type": "object",
+    "properties": {"development": {"type": "integer"}, "verdict": {"type": "string", "enum": ["clean", "edited", "hold", "unchanged"]}},
+    "required": ["development", "verdict"],
+    "additionalProperties": false
+   }
+  },
+  "review_findings": {
+   "type": "array",
+   "description": "Every finding, with the correction it asks for.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "on": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/on"},
+     "development": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/development"},
+     "field": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/field"},
+     "difference": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/difference"},
+     "side": {
+      "type": "integer",
+      "description": "The side's place among all the sides of the stored difference, counted from 0; -1 when no side is meant."
+     },
+     "quote_from": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/quote_from"},
+     "class": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/class"},
+     "severity": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/severity"},
+     "action": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/action"},
+     "reason": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/reason"},
+     "before": {
+      "type": "string",
+      "description": "The passage as it stands in the draft, to the character; in a long story, for a quotation whose original was left out, the passage of the check finding it answers."
+     },
+     "after": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/after"},
+     "remove": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/remove"},
+     "made_by": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/made_by"},
+     "made_by_evidence": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/made_by_evidence"},
+     "answers_check": {"$ref": "prompts/story/5-story-review/story-review/output.json#/properties/review_findings/items/properties/answers_check"}
+    },
+    "required": [
+     "on",
+     "development",
+     "field",
+     "difference",
+     "side",
+     "quote_from",
+     "class",
+     "severity",
+     "action",
+     "reason",
+     "before",
+     "after",
+     "remove",
+     "made_by",
+     "made_by_evidence",
+     "answers_check"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "outlets",
+  "glossary",
+  "story",
+  "developments",
+  "sibling_stories",
+  "check_findings",
+  "removed_developments",
+  "note_from_desk",
+  "story_verdict",
+  "development_verdicts",
+  "review_findings"
+ ],
+ "additionalProperties": false
+}

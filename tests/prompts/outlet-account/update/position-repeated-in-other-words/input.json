@@ -1,0 +1,101 @@
+{
+  "event_questions": {
+    "summary": "The town council of Lumazh had forty-two old lime trees on the riverside boulevard felled. Residents and the council disagree about the reason and about whether anyone was told.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Why were the trees felled?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "they were diseased and dangerous"
+          },
+          {
+            "letter": "b",
+            "text": "to clear the ground for a car park"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Were residents told before the felling?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "they were told"
+          },
+          {
+            "letter": "b",
+            "text": "they were not told"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 4,
+    "name": "Лумажская хроника",
+    "country_code": "XB"
+  },
+  "account": {
+    "answers": [
+      {
+        "question": "q1",
+        "answer": "a",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Rodion Teshlin, deputy mayor",
+        "earlier_answer": "",
+        "articles": [
+          "a2"
+        ],
+        "time": "2031-10-07T12:20:00Z"
+      },
+      {
+        "question": "q2",
+        "answer": "b",
+        "other_answer": "",
+        "voice": "own",
+        "attributed_to": "",
+        "earlier_answer": "",
+        "articles": [
+          "a1",
+          "a2"
+        ],
+        "time": "2031-10-07T12:20:00Z"
+      }
+    ],
+    "positions": [
+      {
+        "id": "p1",
+        "kind": "judgement",
+        "point": "The town hall treats residents as a nuisance and thinks of them only when it is too late.",
+        "voice": "own",
+        "attributed_to": "",
+        "articles": [
+          "a1",
+          "a2"
+        ]
+      },
+      {
+        "id": "p2",
+        "kind": "reply",
+        "point": "Leaving the trees standing would have been irresponsible.",
+        "voice": "attributed",
+        "attributed_to": "Rodion Teshlin, deputy mayor, for the council",
+        "articles": [
+          "a2"
+        ]
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": "a3",
+      "published": "2031-10-15T08:30:00Z",
+      "headline": "На бульваре в Лумаже готовят место для молодых клёнов",
+      "cut": false,
+      "body": "На Прибрежном бульваре Лумажа, где в начале месяца срубили сорок две старые липы, начали готовить почву под саженцы. Во вторник рабочие привезли два грузовика грунта и огородили участок от лодочной станции до летней эстрады.\n\nО вырубке жителей, напомним, никто не предупредил: ни объявлений, ни писем они не получали. О том, что вместо лип на бульваре появятся клёны, люди узнали от водителя грузовика. Складывается впечатление, что горожане для ратуши — что-то вроде назойливых соседей: о них вспоминают, когда они уже стоят под окнами.\n\nСаженцы, по словам бригадира Антипа Велигорова, высадят до конца октября, если раньше не ударят морозы. Деревьев будет тридцать, каждое высотой около двух метров. Поливать их первые два года будет та же бригада.\n\nУчасток останется закрытым для пешеходов до 25 октября, обойти его можно по Бондарной улице. Летняя эстрада работает по обычному расписанию, воскресный концерт духового оркестра не отменён."
+    }
+  ]
+}

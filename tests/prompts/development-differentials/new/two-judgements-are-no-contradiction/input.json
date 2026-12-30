@@ -1,0 +1,41 @@
+{
+  "title": "Tarn Mills footbridge opens",
+  "first_day": "2031-09-09",
+  "last_day": "2031-09-10",
+  "event_summary": "The rebuilt footbridge at Tarn Mills opened to the public.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Tarn Mills Gazette",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "East Bank Letter",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 10,
+      "name": "Corrow Evening Mail",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 12,
+      "name": "The Lowfield Record",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 Did the bridge open on time?\n  a it opened on time\n  b it opened four months late\n    3.q1b Tarn Mills Gazette [own] «The bridge opened on Tuesday, four months late.»\n    6.q1b East Bank Letter [own] «It took four months more than promised.»\n    10.q1b Corrow Evening Mail [own] «The opening came four months after the date on the hoarding.»\n    12.q1b The Lowfield Record [own] «Four months late, the ribbon was cut.»",
+    "positions": "3.p1 Tarn Mills Gazette, judgement [own] The bridge gives the town its river back. | «With one graceful span the town has its river back.»\n6.p1 East Bank Letter, credit [own] The bridge is the best thing the town has built in a generation. | «Nothing the town has built in a generation comes close to it.»\n10.p1 Corrow Evening Mail, judgement [own] The bridge is an embarrassment to the town that paid for it. | «The bridge is an embarrassment, and the town that paid for it knows it.»\n12.p1 The Lowfield Record, judgement [own] The bridge is a costly failure. | «What opened on Tuesday is a costly failure with a handrail.»"
+  }
+}

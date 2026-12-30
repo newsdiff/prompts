@@ -1,0 +1,46 @@
+{
+  "title": "Salt works at Kamenosol stands still",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Каменосольский вестник",
+      "country_code": "XE"
+    },
+    {
+      "id": 2,
+      "name": "Степная сорока",
+      "country_code": "XE"
+    },
+    {
+      "id": 3,
+      "name": "The Northmere Standard",
+      "country_code": "XF"
+    }
+  ],
+  "articles": [
+    {
+      "outlet": 1,
+      "published": "2031-11-05T06:40:00Z",
+      "headline_english": "Salt workers walk out at Kamenosol",
+      "gist": "The salt works at Kamenosol stands still because its workers went on strike for higher pay."
+    },
+    {
+      "outlet": 1,
+      "published": "2031-11-06T06:30:00Z",
+      "headline_english": "Strike at salt works enters second day",
+      "gist": "The strike goes on. The article calls the workers' demands excessive."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-11-05T13:00:00Z",
+      "headline_english": "Workers found the gates locked",
+      "gist": "The owner locked the gates of the salt works and shut the workers out after they asked for wages owed since August."
+    },
+    {
+      "outlet": 3,
+      "published": "2031-11-06T10:00:00Z",
+      "headline_english": "Owner starves salt workers of pay",
+      "gist": "The owner of the salt works owes three months' wages and has shut the workers out."
+    }
+  ]
+}

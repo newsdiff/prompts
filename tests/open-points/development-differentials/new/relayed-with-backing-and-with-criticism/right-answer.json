@@ -1,0 +1,34 @@
+{
+  "summary": "Tap water in Rakitny Log ran yellow for two days before it cleared on 11 September. The mayor says that it is safe to drink.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Trust in the mayor's assurance",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The mayor rightly says that the water is safe",
+          "statements": [
+            "2.q1a",
+            "5.q1a"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        },
+        {
+          "claim": "The mayor, who had to take back such assurances before, says that the water is safe",
+          "statements": [
+            "8.q1a",
+            "11.q1a"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

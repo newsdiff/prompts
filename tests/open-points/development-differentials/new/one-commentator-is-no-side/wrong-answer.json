@@ -1,0 +1,33 @@
+{
+  "summary": "The town museum of Verbolissia opened in a former weaving mill a month ahead of plan.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Future of the old quarter",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The move will bring the old quarter back to life",
+          "statements": [
+            "2.p1",
+            "7.p1"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        },
+        {
+          "claim": "The move will finish off the old quarter",
+          "statements": [
+            "5.p1"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

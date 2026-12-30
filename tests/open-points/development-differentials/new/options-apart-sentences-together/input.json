@@ -1,0 +1,47 @@
+{
+  "title": "Glass found in bread in Sadovychi",
+  "first_day": "2031-05-05",
+  "last_day": "2031-05-07",
+  "event_summary": "Glass was found in bread from the bakery in Sadovychi.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Садовицький ранок",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Хліб і сіль",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Вісник Орлиці",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 11,
+      "name": "Орлицька пошта",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Sadovychi",
+      "ru": "Садовичи",
+      "uk": "Садовичі"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 What did the bakery do about the find?\n  a it kept the find to itself\n    2.q1a Садовицький ранок [own] «The bakery said nothing on Monday and warned its customers only on Tuesday.»\n    5.q1a Хліб і сіль [own] «У понеділок пекарня мовчала, попередження з'явилося у вівторок.»\n  b it warned its customers\n    8.q1b Вісник Орлиці [own] «On Tuesday, a day after the find, the bakery warned its customers.»\n    11.q1b Орлицька пошта [own] «Покупців попередили у вівторок, наступного дня після знахідки.»",
+    "positions": ""
+  }
+}

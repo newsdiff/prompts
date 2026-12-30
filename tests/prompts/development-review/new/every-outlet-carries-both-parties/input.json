@@ -1,0 +1,91 @@
+{
+  "title": "Walls crack in a village by the quarry",
+  "summary": "Walls cracked in eleven houses of a village near the quarry at Verkhny Selnik.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Сельницкий обозреватель",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Дальняя пристань",
+      "country_code": "XA"
+    },
+    {
+      "id": 9,
+      "name": "Луговой край",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Why the walls cracked",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The quarry's blasting cracked the walls",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "attributed",
+              "attributed_to": "the village elder",
+              "quote": "Стены треснули от взрывов в карьере, сказал староста.",
+              "english": "The quarry's blasting cracked the walls, the village elder said."
+            },
+            {
+              "name": "4.q1a",
+              "outlet": 4,
+              "voice": "attributed",
+              "attributed_to": "the village elder",
+              "quote": "По словам старосты, дома потрескались из-за взрывных работ в карьере.",
+              "english": "According to the village elder, the houses cracked because of the quarry's blasting."
+            },
+            {
+              "name": "9.q1a",
+              "outlet": 9,
+              "voice": "attributed",
+              "attributed_to": "the village elder",
+              "quote": "Староста винит в трещинах взрывы в карьере.",
+              "english": "The village elder blames the cracks on the blasting at the quarry."
+            }
+          ]
+        },
+        {
+          "claim": "The walls cracked because the foundations are old",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "1.q1b",
+              "outlet": 1,
+              "voice": "attributed",
+              "attributed_to": "the quarry's director",
+              "quote": "Трещины появились из-за старых фундаментов, ответил директор карьера.",
+              "english": "The cracks came from old foundations, the quarry's director replied."
+            },
+            {
+              "name": "4.q1b",
+              "outlet": 4,
+              "voice": "attributed",
+              "attributed_to": "the quarry's director",
+              "quote": "Директор карьера объяснил трещины ветхостью фундаментов.",
+              "english": "The quarry's director explained the cracks by the age of the foundations."
+            },
+            {
+              "name": "9.q1b",
+              "outlet": 9,
+              "voice": "attributed",
+              "attributed_to": "the quarry's director",
+              "quote": "Фундаменты домов старые, поэтому стены и треснули, заявил директор карьера.",
+              "english": "The foundations of the houses are old, and that is why the walls cracked, the quarry's director said."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

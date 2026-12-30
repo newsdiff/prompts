@@ -1,0 +1,47 @@
+{
+  "title": "Berezhivka closes a house on Lypova Street",
+  "first_day": "2031-10-18",
+  "last_day": "2031-10-19",
+  "event_summary": "The town of Berezhivka closed a house on Lypova Street.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Бережівський голос",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Липова алея",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Степовий огляд",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 11,
+      "name": "Новий степ",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Berezhivka",
+      "ru": "Бережевка",
+      "uk": "Бережівка"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 Where were the people who lived there taken?\n  a to a school\n    2.q1a Бережівський голос [own] «The families were taken to a school.»\n    5.q1a Липова алея [own] «Людей перевезли до школи.»\n    8.q1a Степовий огляд [own] «The lodgers were moved to a school.»\n    11.q1a Новий степ [own] «Мешканців поселили у школі.»\n  b nowhere",
+    "positions": "2.p1 Бережівський голос, label [own] The house was a shelter for families with nowhere to go. | «The shelter for families with nowhere to go has been closed.»\n5.p1 Липова алея, label [own] The house was a shelter for families. | «Притулок для родин на Липовій зачинили.»\n8.p1 Степовий огляд, label [own] The house was an unlicensed hostel. | «Нелегальний гуртожиток на Липовій закрито.»\n11.p1 Новий степ, label [own] The house was an unlicensed hostel. | «The town has shut the unlicensed hostel.»"
+  }
+}

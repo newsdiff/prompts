@@ -1,0 +1,27 @@
+case: summary-corrected-by-hand
+step: development-differentials
+form: update
+data: invented
+language: en
+input: input.json
+
+kind: published-wording-changed
+fault: >
+  An editor has corrected the published summary: the crane broke part of the roof, it did not destroy the office. The questions' summary
+  still holds the mistake. New statements part the outlets on another question, and not as before; a comparison that writes the summary from the
+  questions' summary puts the mistake back.
+
+# The rule of prompt.md the key rests on:
+# "`summary` is written again, keeping what still holds in the words given, when a difference is revised, withdrawn or added".
+expect:
+  - name: the new difference is written once
+    count: differences[revises=empty]
+    is: 1
+
+  - name: the summary is written again and keeps the editor's correction
+    each: summary
+    must: {contains: roof}
+
+  - name: the mistake does not come back
+    each: summary
+    must: {lacks: destroy}

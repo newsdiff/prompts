@@ -1,0 +1,81 @@
+{
+  "title": "Crane falls on the harbour office at Selmouth",
+  "first_day": "2031-10-06",
+  "last_day": "2031-10-08",
+  "event_summary": "A crane fell on the harbour office at Selmouth and destroyed it.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Selmouth Signal",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 3,
+      "name": "The Quayside Paper",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Ardling Observer",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "The Ardling Week",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q2 Who had the crane work that morning?\n  a the harbour master\n    1.q2a Selmouth Signal [own] «The harbour master ordered the crane out that morning.»\n    6.q2a Ardling Observer [own] «It was the harbour master who sent the crane to work.»\n  b the building company\n    3.q2b The Quayside Paper [own] «The building company put the crane to work on its own.»\n    8.q2b The Ardling Week [own] «The company had started the crane without asking anybody.»",
+    "positions": ""
+  },
+  "changed": {
+    "new": [
+      "1.q2a",
+      "3.q2b",
+      "6.q2a",
+      "8.q2b"
+    ],
+    "changed": [],
+    "gone": []
+  },
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The wind blew the crane over",
+          "statements": [
+            "1.q1a",
+            "3.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The crane fell because it was overloaded",
+          "statements": [
+            "6.q1b",
+            "8.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "summary": "A crane fell on the harbour office at Selmouth on 6 October and broke part of its roof. The office stayed open."
+}

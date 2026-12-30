@@ -1,0 +1,90 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Його підрізали знизу: біля",
+        "last_words": "і гора втратила опору."
+      },
+      "english": "It was cut away from below: clay was dug at its foot in the summer, and the hill lost its support.",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the Dzvynoriv town council",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "У міській раді пояснили,",
+        "last_words": "не вщухали дві доби."
+      },
+      "english": "The town council explained that the slope had slid because of heavy rain that did not let up for two days.",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Схил зрушить знову.",
+        "last_words": ""
+      },
+      "english": "The slope will move again.",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the Dzvynoriv town council",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Там запевнили, що небезпека",
+        "last_words": "розчистять до кінця тижня."
+      },
+      "english": "They gave the assurance that the danger has passed and the road will be cleared by the end of the week.",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "kind": "call",
+      "point": "The people living under the slope must be moved out at once.",
+      "voice": "own",
+      "attributed_to": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Людей звідти треба",
+        "last_words": "не чекаючи наступної зливи"
+      },
+      "english": "People must be moved out of there today, without waiting for the next downpour.",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "repeated": []
+}

@@ -1,0 +1,28 @@
+decides: Whether each shown difference not yet judged is sound, weak or wrong.
+about: |
+  A difference is sound when it is real and correctly formed. It is weak when it is real, but not one
+  a reader would remember. It is wrong when it is no difference between the outlets.
+  A sound difference stays shown to readers; a weak or wrong one is held back and kept on record
+  with the reason. A side the review rejects stays on record in its difference and is not shown.
+  A verdict stands until the comparison revises the difference.
+  The fixed rules are tested in [test_development_review.py](../../../tests/rules/test_development_review.py).
+  Every outlet, person, place and country code (XA, XB) in the tests is invented.
+
+rules: rules/development_review.py
+takes: [title, outlets, ledger, summary, differences]
+gives: [differences, quotations, single_country]
+
+steps:
+  - title: Judge if each difference is real
+    only_when: at least one shown difference has no verdict
+    prompt: development-review
+    input: review_input
+    writes: review
+
+  - title: Record the verdicts, hold back what was not judged sound and the rejected sides
+    rule: record_verdicts
+    writes: differences
+
+  - title: Give each side its outlets, its articles and any quoted sentence, and note if all outlets are of one country
+    rule: resolve_differences
+    writes: [differences, quotations, single_country]

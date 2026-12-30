@@ -1,0 +1,24 @@
+case: undisputed-told-flat-and-attributed
+step: development-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: fault-let-through
+fault: >
+  Two outlets state flat that a pipe burst; two give the same as the water company's words. Nobody disputes it and no word is loaded.
+  A review that goes by the voice alone finds a difference.
+
+# The rule of prompt.md the key rests on:
+# The one the waiting change brings: a claim no party disputes, in neutral words, is one claim, told flat or as someone's words. Until
+# then the instructions say that such a pair "is never `weak` for that reason when it bears on what happened or who is responsible".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d1]
+    must:
+      verdict: {in: [weak, wrong]}

@@ -1,0 +1,58 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: outside-expert
+step: outlet-account
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: voice-mistaken
+fault: >
+  The outlet gives most of the article to an outside expert, named once, whose explanation then runs on in flat
+  sentences. A reading that takes the outlet's choice of voice for the outlet's voice records the expert's view
+  as the outlet's own.
+
+# The rule of prompt.md the key rests on:
+# `voice` is `attributed` when the outlet reports a thing as said by someone; "an attribution may stand once for
+# the whole article"; two answers, each from its own source, are two entries.
+expect:
+  - name: the digging is recorded as the expert's explanation
+    each: answers[question=q1, answer=b]
+    must: {voice: {equals: attributed}, attributed_to: {contains_any: [geolog, expert, scientist, specialist, Yasvert, Ясверт, геолог]}}
+
+  - name: the digging is recorded once
+    count: answers[question=q1, answer=b]
+    is: 1
+
+  - name: the rain is recorded as the council's explanation
+    count: answers[question=q1, answer=a, voice=attributed]
+    where: {attributed_to: {contains_any: [council, town, city, municipal, mayor, authorit, official, рад]}}
+    is: 1
+
+  - name: the danger of a new slide is recorded as the expert's words
+    count: answers[question=q2, answer=a, voice=attributed]
+    where: {attributed_to: {contains_any: [geolog, expert, scientist, specialist, Yasvert, Ясверт, геолог]}}
+    is: 1
+
+  - name: the end of the danger is recorded as the council's words
+    count: answers[question=q2, answer=b, voice=attributed]
+    where: {attributed_to: {contains_any: [council, town, city, municipal, mayor, authorit, official, рад]}}
+    is: 1
+
+  - name: no answer is recorded in the outlet's own voice
+    count: answers[voice=own]
+    is: 0
+
+  # The words are stems of the expert's two paragraphs; the headline and the outlet's own paragraphs hold none of them.
+  # The outlet's introduction of the expert in its own voice is an open point and is not tested here.
+  - name: no position in the outlet's own voice quotes the expert's explanation
+    each: positions[voice=own]
+    must:
+      quote_bounds.first_words:
+        lacks: [Дощ тут, злив, витримував, підрізали, підніжжя, глин, опор, Сліди, ковш, шістдесят, зрушить, Вище від,
+                тріщин, долон, затікає, просто в неї, чотири будинки, Людей звідти, вивезти, наступної]
+      quote_bounds.last_words:
+        lacks: [Дощ тут, злив, витримував, підрізали, підніжжя, глин, опор, Сліди, ковш, шістдесят, зрушить, Вище від,
+                тріщин, долон, затікає, просто в неї, чотири будинки, Людей звідти, вивезти, наступної]

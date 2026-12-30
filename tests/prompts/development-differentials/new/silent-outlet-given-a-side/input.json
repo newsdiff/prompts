@@ -1,0 +1,55 @@
+{
+  "title": "Landslide closes the Hallin road",
+  "first_day": "2031-04-28",
+  "last_day": "2031-04-29",
+  "event_summary": "A landslide closed the mountain road between Hallin and Upper Crane.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Hallin Weekly Bell",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 3,
+      "name": "The Crane Valley Sentinel",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Morland Observer Sheet",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Morland at Seven",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 12,
+      "name": "Pass and Summit",
+      "country_code": "XC",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 14,
+      "name": "The Slate Column",
+      "country_code": "XC",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 What set off the landslide?\n  a blasting at the quarry\n    1.q1a Hallin Weekly Bell [own] «The quarry's blasting shook the slope loose.»\n    3.q1a The Crane Valley Sentinel [own] «Blasting at the quarry brought the hillside down.»\n  b heavy rain\n    6.q1b Morland Observer Sheet [own] «Three days of heavy rain brought the slope down.»\n    9.q1b Morland at Seven [own] «The rain did it: the soil could hold no more water.»\n  silent: 12 Pass and Summit\n  silent: 14 The Slate Column\nq2 Was anyone hurt?\n  a nobody was hurt\n    1.q2a Hallin Weekly Bell [own] «Nobody was hurt.»\n    3.q2a The Crane Valley Sentinel [own] «No one was on the road at the time.»\n    6.q2a Morland Observer Sheet [own] «There were no injuries.»\n    9.q2a Morland at Seven [own] «Nobody was hurt.»\n    12.q2a Pass and Summit [own] «No one was injured.»\n    14.q2a The Slate Column [own] «The road was empty and nobody was hurt.»\n  b people were hurt",
+    "positions": "14.p1 The Slate Column, doubt [own] The quarry owner's assurances should not be taken at face value. | «The quarry owner's “assurances” have been worth little before.»"
+  }
+}

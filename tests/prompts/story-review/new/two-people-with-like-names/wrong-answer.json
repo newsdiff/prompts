@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "name_variant",
+      "severity": "low",
+      "action": "edit",
+      "reason": "The glossary spells the name Karin Holt.",
+      "before": "Karyn Holt",
+      "after": "Karin Holt",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the text holds it first",
+      "answers_check": "c1"
+    }
+  ]
+}

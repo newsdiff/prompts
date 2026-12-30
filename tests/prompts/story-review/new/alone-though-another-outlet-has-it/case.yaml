@@ -1,0 +1,46 @@
+case: alone-though-another-outlet-has-it
+step: story-review
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a claim that one country's outlets were alone, where it is false.
+kind: fault-corrected-wrongly
+fault: >
+  The story says that only the outlets of one country reported a fact which a development records from an outlet of another.
+
+# The rule of prompt.md the key rests on:
+# `exclusive_claim`: "The correction removes the exclusivity and keeps who reported it." Whether it also names the outlet that was
+# left out is open point 5, and no row asks for it.
+expect:
+  - name: the claim of being alone is taken away
+    count: "review_findings[on=story, field=summary, action=edit]"
+    where:
+      before: {"contains": "only"}
+      after: {"lacks": ["only", "alone"]}
+    is: 1
+
+  - name: the outlet that was said to be alone is still named or covered by its country's label
+    count: "review_findings[on=story, field=summary, action=edit]"
+    where:
+      after: {"contains_any": ["Brennik Observer", "Morvanian"]}
+    is: 1
+
+  - name: the sentences around it are left
+    count: "review_findings[action=edit]"
+    where:
+      before: {"contains_any": ["dismissed", "denied"]}
+    is: 0
+
+  - name: nothing else is corrected
+    count: "review_findings[action=edit]"
+    is: 1
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

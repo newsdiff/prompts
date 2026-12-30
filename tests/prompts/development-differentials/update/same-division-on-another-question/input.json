@@ -1,0 +1,81 @@
+{
+  "title": "Footbridge falls at Millrace",
+  "first_day": "2031-03-14",
+  "last_day": "2031-03-16",
+  "event_summary": "The footbridge at Millrace fell into the river.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Millrace Messenger",
+      "country_code": "XA",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "Upstream Weekly",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Dunmoor Dispatch",
+      "country_code": "XB",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 10,
+      "name": "The Dunmoor Page",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q2 Could the fall have been prevented?\n  a it could have been prevented\n    1.q2a Millrace Messenger [own] «A little upkeep would have saved it.»\n    4.q2a Upstream Weekly [own] «It need never have fallen.»\n  b it could not have been prevented\n    8.q2b Dunmoor Dispatch [own] «Nothing could have held against that water.»\n    10.q2b The Dunmoor Page [own] «No bridge would have stood.»",
+    "positions": ""
+  },
+  "changed": {
+    "new": [
+      "1.q2a",
+      "10.q2b",
+      "4.q2a",
+      "8.q2b"
+    ],
+    "changed": [],
+    "gone": []
+  },
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Cause of the bridge's fall",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "Years of neglect by the town brought the bridge down",
+          "statements": [
+            "1.q1a",
+            "4.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "A flood no one could foresee brought the bridge down",
+          "statements": [
+            "8.q1b",
+            "10.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "summary": "The footbridge at Millrace fell into the river on 14 March."
+}

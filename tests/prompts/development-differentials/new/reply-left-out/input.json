@@ -1,0 +1,41 @@
+{
+  "title": "Wendlow shops withdraw a scooter",
+  "first_day": "2031-11-12",
+  "last_day": "2031-11-14",
+  "event_summary": "A wooden scooter was withdrawn from sale in Wendlow after its brakes failed in tests.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "The Wendlow Lantern",
+      "country_code": "XA",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Marsh Lane News",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Orrin Morning Sheet",
+      "country_code": "XB",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 11,
+      "name": "Orrin Consumer",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 Did the maker know of the fault?\n  a it knew of the fault\n    2.q1a The Wendlow Lantern [Edda Quill, trade inspector] «The maker had known since spring, said Edda Quill, the trade inspector.»\n    5.q1a Marsh Lane News [Edda Quill, trade inspector] «The inspector, Edda Quill, said the company knew.»\n    8.q1a Orrin Morning Sheet [Edda Quill, trade inspector] «According to the inspector, the maker knew about the brakes and kept selling.»\n    11.q1a Orrin Consumer [Edda Quill, trade inspector] «“They knew,” said Edda Quill, who led the tests.»\n  b it did not know\nq2 What did the maker answer?\n  a it denied that it knew\n    2.q2a The Wendlow Lantern [Jonas Pell, director of Pell and Sons] «“Nobody told us of any fault,” said Jonas Pell, the director.»\n    5.q2a Marsh Lane News [Jonas Pell, director of Pell and Sons] «Mr Pell denied that his company had been told.»\n  b it gave no comment\n    8.q2b Orrin Morning Sheet [own] «The company did not comment.»\n  silent: 11 Orrin Consumer",
+    "positions": ""
+  }
+}

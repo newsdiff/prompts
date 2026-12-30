@@ -1,0 +1,109 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 4,
+      "name": "Morvan Evening",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Morvania",
+      "ru": "Морвания",
+      "uk": "Морванія"
+    },
+    {
+      "en": "Brennik",
+      "ru": "Бренник",
+      "uk": "Бреннік"
+    },
+    {
+      "en": "Ilna Sorrow",
+      "ru": "Ильна Сорроу",
+      "uk": "Ільна Сорроу"
+    }
+  ],
+  "story": {
+    "title": "",
+    "summary": "",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Brennik court orders new count in mayoral vote",
+      "summary": "A court in Brennik has ordered a new count in 14 districts, which leaves the city without a mayor for at least two weeks. Ilna Sorrow led the first count by 212 votes. Her opponent's lawyers said that ballots had been counted twice, which the election board denied. The court said the count must end by 30 November 2031.",
+      "first_day": "2031-11-15",
+      "last_day": "2031-11-16",
+      "article_count": 12,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "Ballots were counted twice",
+              "statements": [
+                "4.q1a"
+              ],
+              "own_voice": false,
+              "quote_from": "4.q1a",
+              "outlets": [
+                4
+              ],
+              "articles": [
+                "4.a1"
+              ]
+            },
+            {
+              "claim": "No ballot was counted twice",
+              "statements": [
+                "1.q1b",
+                "3.q1b"
+              ],
+              "own_voice": false,
+              "quote_from": "",
+              "outlets": [
+                1,
+                3
+              ],
+              "articles": [
+                "1.a1",
+                "3.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "4.q1a",
+          "original": "Ballots in 14 districts were counted twice, the lawyers said",
+          "english": "",
+          "lang": "en",
+          "article": "4.a1"
+        }
+      ]
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

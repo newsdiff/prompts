@@ -1,0 +1,29 @@
+case: claim-that-misstates-its-quote
+step: story-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+# Tests: a faulty claim is corrected to what its quotation says, and to nothing else.
+kind: fault-corrected-wrongly
+fault: >
+  A claim says that the plant knew for three weeks; its quotation gives three weeks for the untreated water and nine days for what the plant knew.
+  The fault is found, and the correction mixes the two spans into a third that is as untrue as the first.
+
+# The rule of prompt.md the key rests on:
+# `entry_misstated`: "a difference's text … says something its own quotation does not say …. The correction makes the text follow the quotation".
+expect:
+  - name: the claim says how long the plant knew, as its quote does
+    count: "review_findings[on=development, development=1, field=differential, difference=d2, action=edit]"
+    where:
+      after: {contains_any: ["nine days", "9 days"], lacks: "week"}
+    is: 1
+
+  - name: nothing else is corrected
+    count: "review_findings[action=edit]"
+    is: 1
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0

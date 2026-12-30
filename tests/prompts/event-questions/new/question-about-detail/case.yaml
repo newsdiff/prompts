@@ -1,0 +1,39 @@
+case: question-about-detail
+step: event-questions
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  The outlets differ on who chose to open the sluice, and also on how many sheep drowned and at what hour. The answer
+  makes a question of the count, which says nothing of how an outlet judges the event.
+
+# The rule of prompt.md the key rests on:
+# "A question whose answers would differ only in detail is not a question: a count, a time, a place, a job title, a
+# procedure, what happened next."
+expect:
+  - name: no question asks for a count or an hour
+    each: questions[].question
+    must:
+      lacks: [how many, how much, number of, what time, what hour, when did, when was, how long]
+  
+  - name: no option is one of the counts or hours told
+    each: questions[].options[].text
+    must:
+      lacks: ["40", "50", "60", forty, fifty, sixty, "at five", "at seven", at dawn]
+  
+  - name: the keeper's error is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [mistake, error, misread, accident, keeper]
+    is: {min: 1}
+  
+  - name: the decision of the water board is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [board, purpose, deliberate, intention, decision, order]
+    is: {min: 1}

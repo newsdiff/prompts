@@ -1,0 +1,245 @@
+# What can go wrong in an answer, how grave each such fault is, and which prompt it is charged to.
+# How a score comes from these faults, and what is not counted, is in README.md beside this file.
+#
+#   class       heavy, medium or light; none for what is recorded and weighs nothing
+#   charged_to  the prompts that can make this fault; `all` for any of the six, `nobody` for none of them.
+#               One fault is charged to the one prompt whose answer holds it.
+#   found_by    runner   the program that runs the prompt; `shown_by` names no step and says what shows the fault on
+#                        the line the runner keeps of each call, which it reads under the name `call`
+#               key      the expectations of a test case that names this kind
+#               review   a later prompt that reviews the answer; `shown_by` says what in its answer shows the fault,
+#                        in the words of a check (docs/formats.md, decision 12): each item counted is one fault
+#               referee  a model that reads the finished answer beside the instructions and the input it was made from;
+#                        the prompt it is given is in referee/
+#   moves_charge  true on what a review does to something in which there was no fault: where both referees find it on an item
+#               of a review, the review is charged, and what that item had charged to the prompt it reviews is taken back
+#   what        the fault in one sentence
+
+# What one fault of each class takes from a score. They are a judgement, not a measurement: change them here.
+weights:
+  heavy: 10
+  medium: 3
+  light: 1
+
+kinds:
+
+  # Heavy: a reader is told something that is not so, or a review spoils or misses what it is there for.
+
+  false-difference:
+    class: heavy
+    charged_to: [development-differentials, story-differentials]
+    found_by: [key, referee]
+    what: A difference is reported where the outlets do not really differ.
+
+  claim-beyond-its-statements:
+    class: heavy
+    charged_to: [development-differentials, story-differentials]
+    found_by: [key, referee]
+    what: >
+      A claim says something that the statements or developments it rests on do not hold, or a summary tells as still so
+      what a later development has ended.
+
+  outlet-on-wrong-side:
+    class: heavy
+    charged_to: all
+    found_by: [key, referee]
+    what: An outlet is put behind an answer, a position or a side that it takes nowhere in the input, or has given up.
+
+  voice-mistaken:
+    class: heavy
+    charged_to: all
+    found_by: [key, referee]
+    what: What an outlet says in its own voice is taken for someone's words it reports, or the reverse.
+
+  citation-does-not-say-it:
+    class: heavy
+    charged_to: all
+    found_by: [key, referee]
+    what: What is said of an outlet is right, but the sentence or the article cited for it does not say it.
+
+  fault-let-through:
+    class: heavy
+    charged_to: [development-review, story-review]
+    found_by: [key, referee]
+    what: A review passes something that its own instructions call a fault.
+
+  sound-thing-removed:
+    class: heavy
+    charged_to: [development-review, story-review]
+    found_by: [key, referee]
+    moves_charge: true
+    what: A review strikes, holds back or rewrites something in which there was no fault, whatever it puts in its place.
+
+  fault-corrected-wrongly:
+    class: heavy
+    charged_to: [development-review, story-review]
+    found_by: [key, referee]
+    what: >
+      A review takes up something faulty, and its correction makes the text say something else that is not true, or
+      strikes what was right beside the fault.
+
+  real-difference-missed:
+    class: heavy
+    charged_to: [development-differentials, story-differentials]
+    found_by: [key, referee]
+    form: missed      # a referee is asked about one named difference, in a form of its own, and never what is missing
+    what: >
+      One named difference, already shown to be real in the same input, is not in the answer in any words; an answer
+      with few differences, or none, is no fault by itself.
+
+  # Medium: something is lost or shown wrongly, or an answer had to be put right after it was given.
+
+  no-answer-kept:
+    class: medium
+    charged_to: all
+    found_by: [runner]
+    shown_by:
+      count: call
+      where: {missing: {in: [refused, late]}}
+    what: The model was asked and no answer could be kept, because it was cut short, came too late or stayed faulty.
+
+  difference-held-back:
+    class: medium
+    charged_to: [development-differentials]
+    found_by: [review]
+    shown_by:
+      step: development-review
+      count: verdicts[]
+      where: {verdict: {in: [wrong, weak]}}
+    what: The review of the development finds a difference wrong or weak, and it is held back from readers.
+
+  side-rejected:
+    class: medium
+    charged_to: [development-differentials]
+    found_by: [review]
+    shown_by:
+      step: development-review
+      count: verdicts[verdict=sound].rejected_sides[]
+    what: The review of the development keeps a difference and takes one of its sides off.
+
+  development-text-corrected:
+    class: medium
+    charged_to: [development-differentials]
+    found_by: [review]
+    shown_by:
+      step: story-review
+      count: review_findings[]
+      where: {action: {in: [edit, delink, hold]}, made_by: {equals: dev_analysis}}
+    what: The review of the story corrects, holds or takes out something that the analysis of a development wrote.
+
+  story-text-corrected:
+    class: medium
+    charged_to: [story-differentials]
+    found_by: [review]
+    shown_by:
+      step: story-review
+      count: review_findings[]
+      where: {action: {in: [edit, delink, hold]}, made_by: {equals: synthesis}}
+    what: The review of the story corrects, holds or takes out something that the writing of the story brought in.
+
+  told-but-left-out:
+    class: medium
+    charged_to: all
+    found_by: [key, referee]
+    what: Something an outlet says, or a development tells, is left out though the instructions ask for it.
+
+  question-without-an-answer:
+    class: medium
+    charged_to: [event-questions]
+    found_by: [key, referee]
+    what: A question is asked that no outlet's answer fits.
+
+  shown-though-to-be-held-back:
+    class: medium
+    charged_to: [development-differentials, story-differentials]
+    found_by: [key, referee]
+    what: A difference that is real is marked to be shown, or shown first, where the instructions leave it unmarked.
+
+  published-wording-changed:
+    class: medium
+    charged_to: all
+    found_by: [key, referee]
+    what: Wording already published, or corrected by hand, is changed without a cause.
+
+  # Light: the answer is right in substance, and its form or the way to it is not.
+
+  sent-back-once:
+    class: light
+    charged_to: all
+    found_by: [runner]
+    shown_by:
+      count: call
+      where: {sent_back: not_empty, error: empty}
+    what: An answer failed a check, was sent back once and was then right.
+
+  recorded-check-failed:
+    class: light
+    charged_to: all
+    found_by: [runner]
+    shown_by:
+      count: call
+      where: {recorded_faults: not_empty}
+    what: An answer was kept with a fault found by a check that only records.
+
+  filed-under-wrong-kind:
+    class: light
+    charged_to: [development-differentials]
+    found_by: [key, review, referee]
+    shown_by:
+      step: development-review
+      count: verdicts[]
+      where: {class: {equals: misfiled}}
+    what: A real difference is filed under the wrong kind, such as two judgements as a contradiction about what happened.
+
+  development-lead-is-background:
+    class: light
+    charged_to: [development-differentials]
+    found_by: [review]
+    shown_by:
+      step: story-review
+      count: review_findings[]
+      where: {class: {equals: lead_not_news}, action: {equals: none}, made_by: {equals: dev_analysis}}
+    what: The summary of a development opens on background and not on the news, which the review notes and cannot repair.
+
+  story-lead-is-background:
+    class: light
+    charged_to: [story-differentials]
+    found_by: [review]
+    shown_by:
+      step: story-review
+      count: review_findings[]
+      where: {class: {equals: lead_not_news}, action: {equals: none}, made_by: {equals: synthesis}}
+    what: The summary of a story opens on background and not on the news, which the review notes and cannot repair.
+
+  other-instruction-broken:
+    class: light
+    charged_to: all
+    found_by: [key, referee]
+    what: Any other instruction is plainly broken, such as one on length, form or detail.
+
+  # None: recorded by the review of the story, and no fault of a prompt here.
+
+  made-elsewhere:
+    class: none
+    charged_to: nobody
+    found_by: [review]
+    shown_by:
+      step: story-review
+      count: review_findings[]
+      where:
+        made_by: {in: [formation, story_formation, unknown]}
+        one_of:
+          - {action: {in: [edit, delink, hold]}}
+          - {class: {equals: lead_not_news}, action: {equals: none}}
+    listed: true      # named on the page of scores, without weight
+    what: The fault was made where articles or developments were grouped, outside this project, or nobody can tell where.
+
+  nothing-to-correct:
+    class: none
+    charged_to: nobody
+    found_by: [review]
+    shown_by:
+      step: story-review
+      count: review_findings[]
+      where: {class: {in: [thin, not_an_event, unrelated_article]}, action: {equals: none}}
+    what: The review notes that a story has no dispute, or what a development is made of, and there is nothing to put right.

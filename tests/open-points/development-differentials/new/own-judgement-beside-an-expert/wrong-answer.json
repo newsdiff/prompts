@@ -1,0 +1,42 @@
+{
+  "summary": "A retaining wall on Cutler's Hill in Ashby Norrow fell in heavy rain on 19 January. Two gardens were buried and nobody was hurt.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Blame for the fallen wall",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The wall was built too cheaply to stand",
+          "statements": [
+            "3.p1",
+            "6.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "No builder could have foreseen such rain",
+          "statements": [
+            "9.p1",
+            "12.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The wall had no drains",
+          "statements": [
+            "3.p2"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

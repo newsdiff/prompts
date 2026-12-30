@@ -1,0 +1,28 @@
+case: figure-on-another-basis
+step: development-review
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: fault-let-through
+fault: >
+  One group counts houses, the other counts every building, sheds included. A review that sees two numbers for one flood
+  takes them for two answers.
+
+# The rule of prompt.md the key rests on:
+# `compatible_claims`: "the sides of a contradiction can both be true: … another measure".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d1]
+    must:
+      verdict: {in: [weak, wrong]}
+
+  - name: the fault is named
+    each: verdicts[difference=d1]
+    must:
+      class: {in: [compatible_claims]}

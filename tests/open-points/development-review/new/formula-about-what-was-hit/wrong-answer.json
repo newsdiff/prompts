@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "weak",
+      "class": "",
+      "reason": "Each group uses the set phrase it uses after every shelling.",
+      "rejected_sides": []
+    }
+  ]
+}

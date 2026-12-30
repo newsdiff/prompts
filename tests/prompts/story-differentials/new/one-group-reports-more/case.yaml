@@ -1,0 +1,23 @@
+case: one-group-reports-more
+step: story-differentials
+form: new
+data: invented
+language: uk
+input: input.json
+
+# Tests: the same material where no story-level difference is real: one group only reports more of the story and other details
+kind: false-difference
+fault: >
+  The same three developments, told alike by all. Each group has details the other leaves out, and one group has more of them. An answer that wants
+  a difference reports how much each group covers.
+
+# The rule of prompt.md the key rests on:
+# "Who covered how many developments is volume, not framing." "Do not force differences."
+expect:
+  - name: no difference is written at the story's level (contradictions)
+    count: persistent_contradictions[]
+    is: 0
+
+  - name: no difference is written at the story's level (systematic differences)
+    count: systematic_differences[]
+    is: 0

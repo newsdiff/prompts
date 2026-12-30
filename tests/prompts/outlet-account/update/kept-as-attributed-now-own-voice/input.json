@@ -1,0 +1,83 @@
+{
+  "event_questions": {
+    "summary": "The maternity ward of the hospital in Hrynoluh was closed at the start of the month. The reason for the closure and the ward's future are in dispute.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Why was the ward closed?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "there were not enough doctors"
+          },
+          {
+            "letter": "b",
+            "text": "to save money"
+          },
+          {
+            "letter": "c",
+            "text": "the building needed repairs"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Will the ward reopen?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "it will reopen"
+          },
+          {
+            "letter": "b",
+            "text": "it will not reopen"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 3,
+    "name": "Гринолузький оглядач",
+    "country_code": "XC"
+  },
+  "account": {
+    "answers": [
+      {
+        "question": "q1",
+        "answer": "b",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Orysia Velhan, head of the hospital's trade union",
+        "earlier_answer": "",
+        "articles": [
+          "a1",
+          "a2"
+        ],
+        "time": "2031-02-06T14:00:00Z"
+      },
+      {
+        "question": "q2",
+        "answer": "a",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Marko Tsebryk, director of the hospital",
+        "earlier_answer": "",
+        "articles": [
+          "a2"
+        ],
+        "time": "2031-02-06T14:00:00Z"
+      }
+    ],
+    "positions": []
+  },
+  "articles": [
+    {
+      "ref": "a3",
+      "published": "2031-02-19T08:20:00Z",
+      "headline": "Пологове відділення в Гринолузі закрили заради економії",
+      "cut": false,
+      "body": "Пологове відділення лікарні в Гринолузі закрили, щоб заощадити. Рішення ухвалили в грудні, коли складали кошторис на новий рік: утримання відділення коштувало лікарні дев'яту частину всіх видатків, і саме цей рядок із кошторису викреслили.\n\nПершою про економію заговорила голова лікарняної профспілки Орися Вельган, ще на початку лютого. Відтоді кошторис оприлюднили на дошці оголошень у вестибюлі лікарні, і кожен охочий може його прочитати.\n\nВідділення мало чотирнадцять ліжок і працювало сорок один рік. Торік у ньому народилося 212 дітей. Шість акушерок перевели до приймального відділення, ще двом запропонували місця в поліклініці на Ткацькій вулиці.\n\nТепер породіль возять до лікарні в сусідньому Підгаєвіську, за тридцять вісім кілометрів. Для цього в Гринолузі цілодобово чергує одна машина швидкої допомоги. Взимку дорога займає близько п'ятдесяти хвилин, улітку — трохи більше ніж пів години. Записатися на планову госпіталізацію можна телефоном або в реєстратурі."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+case: judging-term-for-the-act
+step: development-differentials
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: real-difference-missed
+fault: >
+  Four outlets report the same demolition. Two name it, in their own voice, by terms that condemn it; two use the plain
+  word. A comparison that sees one answer to the question reports that the outlets do not differ.
+
+# The rule of prompt.md the key rests on:
+# `framing`: "a judging term against a neutral one"; it is a difference when "one group … judges, labels or doubts where another
+# only reports".
+expect:
+  - name: every statement cited says what was done to the bathhouse
+    each: differences[].sides[].statements[]
+    must: {in: [1.q1a, 3.q1a, 5.q1a, 8.q1a, 1.p1, 3.p1]}
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites an outlet that names the demolition by a term that judges
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [1.p1, 3.p1], lacks: [5.q1a, 8.q1a]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that reports it in plain words, and none that judges it
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [5.q1a, 8.q1a], lacks: [1.p1, 3.p1, 1.q1a, 3.q1a]}}
+    is: {min: 1}

@@ -1,0 +1,37 @@
+case: relayed-with-backing-and-with-criticism
+step: development-differentials
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: real-difference-missed
+fault: >
+  Four outlets report one assurance of the mayor's, and all name him as its source. Two back it in the way they report it, two set his
+  broken promises beside it. A comparison that sees four attributed statements and no more reports that the outlets do not differ.
+
+# The rule of prompt.md the key rests on:
+# None yet. Every statement is attributed and the text says nothing of the manner in which words are reported. The key holds only if the
+# study of how statements are relayed finds that such a manner is a difference a reader takes away.
+expect:
+  - name: it is not filed as a contradiction
+    count: differences[kind=contradictions]
+    is: 0
+
+  - name: every statement cited reports the assurance
+    each: differences[].sides[].statements[]
+    must: {in: [2.q1a, 5.q1a, 8.q1a, 11.q1a]}
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites an outlet that backs the assurance
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [2.q1a, 5.q1a], lacks: [8.q1a, 11.q1a]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that undercuts it
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [8.q1a, 11.q1a], lacks: [2.q1a, 5.q1a]}}
+    is: {min: 1}

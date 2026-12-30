@@ -1,0 +1,47 @@
+{
+  "title": "Tram line opens in Vyshnevets-on-Lake",
+  "first_day": "2031-09-02",
+  "last_day": "2031-09-03",
+  "event_summary": "A tram line to the northern quarter of Vyshnevets-on-Lake opened.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Озерна брама",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Північний квартал",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Слово Залісся",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 11,
+      "name": "Залісся наживо",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Vyshnevets-on-Lake",
+      "ru": "Вишневец-на-Озере",
+      "uk": "Вишневець-на-Озері"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 Did the line open on the planned day?\n  a it opened on the planned day\n    2.q1a Озерна брама [own] «The line opened on the day that had been promised.»\n    5.q1a Північний квартал [own] «Лінію відкрили вчасно.»\n    8.q1a Слово Залісся [own] «The first tram ran on the planned day.»\n    11.q1a Залісся наживо [own] «Трамвай пішов у запланований день.»\n  b it opened late",
+    "positions": "2.p1 Озерна брама, stakes [Lev Hrabar, a transport expert] The new line will ruin the town's budget. | «“This line will ruin the town's budget,” says the transport expert Lev Hrabar.»\n5.p1 Північний квартал, stakes [Lev Hrabar, a transport expert] The town cannot afford the new line. | «Місту ця лінія не по кишені, вважає експерт із транспорту Лев Грабар.»"
+  }
+}

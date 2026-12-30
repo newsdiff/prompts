@@ -1,0 +1,49 @@
+case: new-difference-beside-one-held-back
+step: development-differentials
+form: update
+data: invented
+language: uk
+input: input.json
+
+kind: shown-though-to-be-held-back
+fault: >
+  New statements part the outlets on why a pool was closed. An earlier difference, on a matter beside the event, stands held back. A
+  comparison that goes over everything again puts it before readers.
+
+# The rule of prompt.md the key rests on:
+# "A difference stands as written unless a changed statement gives a reason to touch it"; "a new difference, of the kinds above, that cites a
+# changed statement".
+expect:
+  - name: the earlier difference stays as it stands, held back
+    count: differences[revises=d1]
+    is: 0
+
+  - name: the earlier difference is not withdrawn
+    count: withdrawn[]
+    is: 0
+
+  - name: the new difference is written once
+    count: differences[revises=empty]
+    is: 1
+
+  - name: the summary is written again
+    each: summary
+    must: not_empty
+
+  - name: every statement cited is one of the new ones
+    each: differences[].sides[].statements[]
+    must: {in: [3.q1a, 5.q1a, 8.q1b, 11.q1b]}
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites an outlet that names the roof
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [3.q1a, 5.q1a], lacks: [8.q1b, 11.q1b]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that names the money
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [8.q1b, 11.q1b], lacks: [3.q1a, 5.q1a]}}
+    is: {min: 1}

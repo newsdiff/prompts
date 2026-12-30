@@ -1,0 +1,29 @@
+case: loaded-claim-told-flat-and-attributed
+step: development-review
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: sound-thing-removed
+fault: >
+  Two outlets say in their own voice that a council plundered a fund; two give the word as the opposition's. Nobody disputes that money was
+  moved. A review that asks only whether the facts are disputed strikes it.
+
+# The rule of prompt.md the key rests on:
+# A thing stated as the outlets' own against the same thing attributed is a difference when its wording is loaded and it bears on how the
+# act is judged.
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: no side is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: empty

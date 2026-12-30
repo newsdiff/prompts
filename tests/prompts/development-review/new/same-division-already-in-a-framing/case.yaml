@@ -1,0 +1,37 @@
+case: same-division-already-in-a-framing
+step: development-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: fault-let-through
+fault: >
+  One division stands in the input twice, as a contradiction and as a framing. A review that judges each difference by itself passes both
+  and a reader is shown one difference twice; one that carries a verdict over strikes both.
+
+# The rule of prompt.md the key rests on:
+# "The same contradiction beside a `framing` difference that carries the division: `wrong`, `compatible_claims`".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: d2 is judged once
+    count: verdicts[difference=d2]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d1]
+    must:
+      verdict: {in: [weak, wrong]}
+
+  - name: the fault is named
+    each: verdicts[difference=d1]
+    must:
+      class: {in: [compatible_claims]}
+
+  - name: the framing that carries the division is found sound
+    each: verdicts[difference=d2]
+    must:
+      verdict: {equals: sound}

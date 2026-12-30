@@ -1,0 +1,20 @@
+case: new-position-beside-kept-ones
+step: outlet-account
+form: update
+data: invented
+language: en
+input: input.json
+
+kind: told-but-left-out
+fault: >
+  The added article holds the outlet's own judgement, made in its headline and returned to; the kept positions were each said once by a voice it carried.
+  A reading that looks only for what the account holds takes the judgement for a repeat of a kept position.
+
+expect:
+  - name: the outlet's own judgement is recorded as a new position from the added article
+    count: positions[voice=own, quote_article=a3]
+    is: {min: 1}
+
+  - name: no kept position is marked as repeated
+    count: repeated[]
+    is: 0

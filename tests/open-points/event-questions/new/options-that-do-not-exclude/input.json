@@ -1,0 +1,40 @@
+{
+  "title": "Storm tears the roof off the Tarnhill grain store",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Tarnhill Times",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Vell Valley Post",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Norrin Gazette",
+      "country_code": "XB"
+    }
+  ],
+  "articles": [
+    {
+      "outlet": 1,
+      "published": "2031-12-03T08:00:00Z",
+      "headline_english": "Roof gone, harvest spoiled",
+      "gist": "A storm tore the roof off the grain store at Tarnhill. The article is about the spoiled harvest and the dear bread to come."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-12-03T09:30:00Z",
+      "headline_english": "Night watchman hurt at Tarnhill",
+      "gist": "The storm tore off the roof of the grain store and hurt the night watchman. The article is about him, and tells also of the spoiled harvest."
+    },
+    {
+      "outlet": 3,
+      "published": "2031-12-04T07:00:00Z",
+      "headline_english": "Builder's cheap roof failed",
+      "gist": "The roof of the grain store failed in an ordinary wind because the builder had saved on nails. Harvest spoiled, watchman hurt."
+    }
+  ]
+}

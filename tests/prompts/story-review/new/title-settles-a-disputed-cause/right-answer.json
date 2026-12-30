@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "title",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "title_disputed_fact",
+      "severity": "high",
+      "action": "edit",
+      "reason": "d1 holds that two outlets report a worn valve.",
+      "before": "Sabotage at pumping station",
+      "after": "Explosion at pumping station",
+      "remove": false,
+      "made_by": "formation",
+      "made_by_evidence": "the title was written before the articles were read",
+      "answers_check": ""
+    }
+  ]
+}

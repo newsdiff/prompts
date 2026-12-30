@@ -1,0 +1,33 @@
+case: two-outlets-of-one-country
+step: development-differentials
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: real-difference-missed
+fault: >
+  Two outlets of one country hold different parties responsible, each in its own voice; the outlets of the other country
+  do not address it. A comparison that looks for a pattern by country finds none and leaves the difference out.
+
+# The rule of prompt.md the key rests on:
+# `true`: a side held by one outlet that "in its own voice … tells its reader what happened, who is responsible …, whether the
+# other side is one outlet or several and whatever their countries". The kind is not tested.
+expect:
+  - name: every statement cited says who is responsible
+    each: differences[].sides[].statements[]
+    must: {in: [4.q1a, 9.q1b]}
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites the outlet that holds the town responsible
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [4.q1a], lacks: [9.q1b]}}
+    is: {min: 1}
+
+  - name: another side cites the outlet that holds the builder responsible
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [9.q1b], lacks: [4.q1a]}}
+    is: {min: 1}

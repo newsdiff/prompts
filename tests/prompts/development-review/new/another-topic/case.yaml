@@ -1,0 +1,28 @@
+case: another-topic
+step: development-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: fault-let-through
+fault: >
+  One group tells why the baths closed, the other when they will open again. The aspect is wide enough to hold both. A review that
+  trusts the aspect passes two topics as two sides.
+
+# The rule of prompt.md the key rests on:
+# `different_questions`: "the sides answer different questions, so neither opposes the other".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d1]
+    must:
+      verdict: {in: [weak, wrong]}
+
+  - name: the fault is named
+    each: verdicts[difference=d1]
+    must:
+      class: {in: [different_questions]}

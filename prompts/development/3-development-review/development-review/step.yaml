@@ -1,0 +1,67 @@
+step: development-review
+
+tier: judgement
+reads_raw_articles: false   # it is given no article, no headline: of an article it sees the one sentence each cited statement rests on
+
+version: 4
+
+forms:                      # one form: an update changes which differences are sent, never what is asked of them
+  new:
+    prompt: [prompt.md]
+    input: input.new.json
+
+answer: output.json
+
+sealed_with: [texts.md]      # what a check by a rule sends the model
+
+# Every one sends the answer back: an answer that fails one leaves a difference without a verdict that can be used,
+# and no difference passes unjudged.
+# No check asks for a verdict of one kind: an answer that calls every difference sound, or none, passes them all.
+checks:
+  - name: every difference given gets a verdict
+    on_fail: retry
+    each: input.differences[]
+    must:
+      difference:
+        in: verdicts[].difference
+
+  - name: every verdict is on a difference that was given
+    on_fail: retry
+    each: verdicts[].difference
+    must:
+      in: input.differences[].difference
+
+  - name: a difference gets one verdict only
+    on_fail: retry
+    count: verdicts[]
+    per: difference
+    is: {max: 1}
+
+  - name: a wrong difference has a class of the table, a sound one none or misfiled, a weak one none
+    on_fail: retry
+    each: verdicts[]
+    must:
+      one_of:
+        - verdict: {equals: sound}
+          class: {in: ["", misfiled]}
+        - verdict: {equals: weak}
+          class: empty
+        - verdict: {equals: wrong}
+          class: {in: [different_questions, compatible_claims, relayed_dispute, single_voice, opinion_exclusive, same_slant]}
+
+  - name: a side is rejected once
+    on_fail: retry
+    each: verdicts[]
+    must:
+      count: item.rejected_sides[]
+      per: side
+      is: {max: 1}
+
+  - name: every verdict gives its reason
+    on_fail: retry
+    each: verdicts[]
+    must: {reason: not_empty}
+
+  - name: a side rejected on a sound difference is one that can go
+    on_fail: retry
+    rule: rejected_sides_can_go

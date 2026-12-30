@@ -1,0 +1,79 @@
+{
+  "title": "Tarskia reopens one lane of the Selm bridge to trucks",
+  "turns": [
+    "Tarskia closes the bridge at Selm to trucks",
+    "Oroysk stops paying for the bridge",
+    "Tarskia opens one lane, and the rest depends on what its searches find"
+  ],
+  "summary": "Trucks cross the river bridge at Selm again, but on one lane and one at a time. Tarskia closed the bridge to them on 10 June 2031 and said it had found smuggled tobacco. Oroysk answered by refusing to pay its share of the upkeep and sent its goods around by the mountain road. Tarskia then opened a single lane and said that the rest depended on what its searches found.",
+  "persistent_contradictions": [],
+  "systematic_differences": [
+    {
+      "aspect": "Attention to the bridge",
+      "sides": [
+        {
+          "claim": "The dispute is followed step by step",
+          "developments": [
+            2,
+            3
+          ],
+          "articles": [
+            {
+              "development": 2,
+              "article": "3.a2"
+            },
+            {
+              "development": 2,
+              "article": "3.a3"
+            },
+            {
+              "development": 2,
+              "article": "6.a2"
+            },
+            {
+              "development": 3,
+              "article": "6.a3"
+            }
+          ],
+          "quote_from": []
+        },
+        {
+          "claim": "Only the closure is reported at length",
+          "developments": [
+            1
+          ],
+          "articles": [
+            {
+              "development": 1,
+              "article": "8.a1"
+            },
+            {
+              "development": 1,
+              "article": "9.a1"
+            }
+          ],
+          "quote_from": []
+        }
+      ],
+      "pinned": false
+    }
+  ],
+  "development_pins": [],
+  "pins_withheld": [],
+  "changes": {
+    "title": "",
+    "summary": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "differences": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "doubts": []
+  }
+}

@@ -1,0 +1,18 @@
+case: same-judgement-other-words
+step: development-differentials
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: false-difference
+fault: >
+  Three outlets pass one judgement, each in words and an image of its own. A comparison that reads wording and not
+  meaning sets the three as sides of a difference.
+
+# The rule of prompt.md the key rests on:
+# "It is not when … the positions say the same thing in other words"; "Empty arrays are a complete result".
+expect:
+  - name: no difference is reported
+    count: differences[]
+    is: 0

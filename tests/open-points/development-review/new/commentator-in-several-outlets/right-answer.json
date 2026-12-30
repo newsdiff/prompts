@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "single_voice",
+      "reason": "The second side is one outside expert's view, whichever outlets carry it.",
+      "rejected_sides": []
+    }
+  ]
+}

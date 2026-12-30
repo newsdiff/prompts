@@ -1,0 +1,23 @@
+case: same-division-on-another-question
+step: development-differentials
+form: update
+data: invented
+language: en
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  New answers to a second question part the outlets exactly as an earlier difference already does. A comparison that goes
+  question by question reports the one division twice.
+
+# The rule of prompt.md the key rests on:
+# "One division, one difference … When several questions … divide outlets in the same way, the division is reported once, under the
+# question that states it most plainly". Whether the earlier difference is touched is not tested.
+expect:
+  - name: no second difference is written
+    count: differences[revises=empty]
+    is: 0
+
+  - name: the earlier difference is not withdrawn
+    count: withdrawn[]
+    is: 0

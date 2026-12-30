@@ -1,0 +1,34 @@
+{
+  "summary": "The library in Sosnoverkh closed on 1 June for repairs.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Closing of the library",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The library is closed until the autumn",
+          "statements": [
+            "2.q1a",
+            "4.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The director says the library is closed until the autumn",
+          "statements": [
+            "6.q1a",
+            "9.q1a"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

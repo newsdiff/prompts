@@ -1,0 +1,23 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "b",
+      "quote_article": "a4",
+      "quote_bounds": {
+        "first_words": "Рыбу погубила жара.",
+        "last_words": ""
+      },
+      "english": "The heat killed the fish.",
+      "articles": [
+        "a4"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": []
+}

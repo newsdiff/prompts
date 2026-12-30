@@ -1,0 +1,23 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Nobody was killed.",
+        "last_words": ""
+      },
+      "english": "",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": []
+}

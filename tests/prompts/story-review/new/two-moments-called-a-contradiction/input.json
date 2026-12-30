@@ -1,0 +1,151 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Veldaran Wire",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 4,
+      "name": "Morvan Evening",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Morvania",
+      "ru": "Морвания",
+      "uk": "Морванія"
+    },
+    {
+      "en": "Brennik",
+      "ru": "Бренник",
+      "uk": "Бреннік"
+    }
+  ],
+  "story": {
+    "title": "",
+    "summary": "",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Heat wave fills Brennik hospitals",
+      "summary": "Hospitals in Brennik took in dozens of people as the temperature stayed above 40 degrees for a third day. Nine people were being treated by noon on 8 July 2031 and 31 by the evening of 9 July. The city opened schools as cool rooms, and the opposition said it had acted a day late.",
+      "first_day": "2031-07-08",
+      "last_day": "2031-07-09",
+      "article_count": 9,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "Nine people were in the hospitals by noon on 8 July",
+              "statements": [
+                "1.q1a",
+                "2.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1,
+                2
+              ],
+              "articles": [
+                "1.a1",
+                "2.a1"
+              ]
+            },
+            {
+              "claim": "There were 31 people in the hospitals by the evening of 9 July",
+              "statements": [
+                "3.q1b",
+                "4.q1b"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                3,
+                4
+              ],
+              "articles": [
+                "3.a1",
+                "4.a1"
+              ]
+            }
+          ]
+        },
+        {
+          "difference": "d2",
+          "kind": "framing",
+          "aspect": "How the city's answer is judged",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The city acted in time",
+              "statements": [
+                "1.q2a",
+                "2.q2a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1,
+                2
+              ],
+              "articles": [
+                "1.a1",
+                "2.a1"
+              ]
+            },
+            {
+              "claim": "The city acted a day late",
+              "statements": [
+                "4.q2b"
+              ],
+              "own_voice": true,
+              "quote_from": "4.q2b",
+              "outlets": [
+                4
+              ],
+              "articles": [
+                "4.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "4.q2b",
+          "original": "Город опоздал на целый день",
+          "english": "The city was a whole day late.",
+          "lang": "ru",
+          "article": "4.a1"
+        }
+      ]
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

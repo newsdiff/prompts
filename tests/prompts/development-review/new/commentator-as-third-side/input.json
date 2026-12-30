@@ -1,0 +1,86 @@
+{
+  "title": "Coins stolen from the museum at Verkhny Selnik",
+  "summary": "A case of silver coins was stolen by night from the museum of Verkhny Selnik.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Сельницкий обозреватель",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Мховая Падь сегодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Дальняя пристань",
+      "country_code": "XB"
+    },
+    {
+      "id": 7,
+      "name": "Луговой край",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Blame for the theft",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The guards are to blame: they slept through the alarm",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Виноваты сторожа: они проспали сигнал тревоги.",
+              "english": "The guards are to blame: they slept through the alarm."
+            },
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Вина лежит на сторожах, которых не разбудила даже сигнализация.",
+              "english": "The blame lies with the guards, whom not even the alarm woke."
+            }
+          ]
+        },
+        {
+          "claim": "The museum's managers are to blame: they had switched the alarm off",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "4.q1b",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Виновато руководство музея: оно отключило сигнализацию.",
+              "english": "The museum's managers are to blame: they had switched the alarm off."
+            }
+          ]
+        },
+        {
+          "claim": "A rival museum paid the thieves",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "7.q1c",
+              "outlet": 7,
+              "voice": "attributed",
+              "attributed_to": "a coin collector who comments on museums",
+              "quote": "Ворам заплатил музей-соперник, считает коллекционер монет, который комментирует дела музеев.",
+              "english": "A rival museum paid the thieves, believes a coin collector who comments on museums."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

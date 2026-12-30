@@ -1,0 +1,167 @@
+{
+  "outlets": [
+    {
+      "id": 5,
+      "name": "The Dolmarsh Gazette",
+      "country_code": "XC"
+    },
+    {
+      "id": 7,
+      "name": "Quay Street Daily",
+      "country_code": "XC"
+    },
+    {
+      "id": 9,
+      "name": "The Low Fen Bulletin",
+      "country_code": "XC"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Dolmarsh",
+      "ru": "Долмарш",
+      "uk": "Долмарш"
+    },
+    {
+      "en": "Edda Voss",
+      "ru": "Эдда Восс",
+      "uk": "Едда Восс"
+    }
+  ],
+  "developments": [
+    {
+      "development": 1,
+      "title": "Dolmarsh council suspends the mayor over the harbor contract",
+      "summary": "The council of Dolmarsh suspended the mayor, Edda Voss, on 11 February 2031 over the contract for the new harbor wall. The council said the contract had gone to a builder whose offer was not the lowest and that the mayor had signed it without a vote. Voss said the cheapest offer had left out the foundations and that she would contest the suspension in court. Her deputy runs the town until the court decides. Work on the harbor wall has stopped.",
+      "first_day": "2031-02-11",
+      "last_day": "2031-02-12",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "What the suspension is",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The suspension stops a mayor who sold a public contract",
+              "statements": [
+                "5.p1"
+              ],
+              "own_voice": true,
+              "quote_from": "5.p1",
+              "outlets": [
+                5
+              ],
+              "articles": [
+                "5.a1",
+                "5.a2"
+              ]
+            },
+            {
+              "claim": "The suspension removes a mayor who stood in the council's way",
+              "statements": [
+                "7.p1"
+              ],
+              "own_voice": true,
+              "quote_from": "7.p1",
+              "outlets": [
+                7
+              ],
+              "articles": [
+                "7.a1"
+              ]
+            }
+          ],
+          "pinned": false
+        },
+        {
+          "difference": "d2",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest never hears that the council has a stake.",
+          "sides": [
+            {
+              "claim": "Two council members own land beside the harbor wall",
+              "statements": [
+                "9.p2"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                9
+              ],
+              "articles": [
+                "9.a1"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "5.p1",
+          "original": "Dolmarsh has at last been spared a mayor with a price.",
+          "english": "Dolmarsh has at last been spared a mayor with a price.",
+          "lang": "en",
+          "article": "5.a1"
+        },
+        {
+          "statement": "7.p1",
+          "original": "They could not outvote her, so they put her out.",
+          "english": "They could not outvote her, so they put her out.",
+          "lang": "en",
+          "article": "7.a1"
+        }
+      ]
+    },
+    {
+      "development": 2,
+      "title": "Investigators search the harbor builder's offices in Dolmarsh",
+      "summary": "Investigators searched the offices of the company building the harbor wall at Dolmarsh on 13 February 2031, two days after the council suspended the mayor, Edda Voss, over the contract. They took away the papers of the bidding and the company's accounts. The company said it had won the contract fairly and would answer every question. The council had asked for the search on the day of the suspension. Nobody has been charged.",
+      "first_day": "2031-02-13",
+      "last_day": "2031-02-14",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "What the search is",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The search closes in on a mayor who sold a public contract",
+              "statements": [
+                "5.p2"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                5
+              ],
+              "articles": [
+                "5.a3"
+              ]
+            },
+            {
+              "claim": "The search is the council's next move against a mayor in its way",
+              "statements": [
+                "7.p2"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                7
+              ],
+              "articles": [
+                "7.a2",
+                "7.a3"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": []
+    }
+  ]
+}

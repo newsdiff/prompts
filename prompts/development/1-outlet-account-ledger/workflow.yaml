@@ -1,0 +1,47 @@
+decides: What questions the event raises, what each outlet tells its reader, and all accounts side by side.
+about: |
+  A development is one piece of news inside 48 hours as several outlets report it.
+  What the model writes from one outlet's unread articles is a reading; that outlet's
+  account holds all its readings put together. A statement is either an answer to one of the
+  questions, or a position, which tells the reader how to judge the news. An answer is one of
+  the options offered with the question, or is given in other words. The ledger is the
+  statements of all outlets, set side by side.
+  In the tests q1a is option a of question 1, q1o an answer to it in other words, p1 an
+  outlet's first position and a1 its first article.
+  The fixed rules are tested in [test_outlet_account_ledger.py](../../../tests/rules/test_outlet_account_ledger.py).
+  Every outlet, person, place and country code (XA, XB) in the tests is invented.
+
+rules: rules/outlet_account_ledger.py
+takes: [title, outlets, articles, event_questions, accounts, last_ledger]
+gives: [event_questions, accounts, outlets_counted, ledger, last_ledger]
+
+steps:
+  - title: Take out what was said only in articles that no longer belong to this news
+    rule: drop_articles_that_left
+    writes: accounts
+
+  - title: List the questions the news raises
+    only_when: no event questions are kept yet
+    prompt: event-questions
+    input: event_questions_input
+    writes: event_questions
+
+  - title: Record what each outlet tells its reader
+    each: outlets
+    only_when: the outlet has an unread article
+    prompt: outlet-account
+    input: outlet_account_input
+    writes: readings
+
+  - title: Add what each outlet newly says to its account, and mark the answers it has changed
+    rule: lay_readings_into_accounts
+    writes: accounts
+
+  - title: Lay all outlets' statements side by side and note what is new, changed or gone
+    layout: ledger-layout.yaml
+    input: ledger_input
+    writes: ledger
+
+  - title: Count each outlet's articles, and keep the ledger to compare with next time
+    rule: finish_ledger
+    writes: [outlets_counted, last_ledger]

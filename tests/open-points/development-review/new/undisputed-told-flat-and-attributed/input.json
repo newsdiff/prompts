@@ -1,0 +1,80 @@
+{
+  "title": "Square under water at Mkhovaya Pad",
+  "summary": "The main square of Mkhovaya Pad was flooded early on Tuesday when a water pipe burst.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Мховая Падь сегодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Листок набережной Пади",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Сельницкий обозреватель",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Дальняя пристань",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "What flooded the square",
+      "note": "",
+      "sides": [
+        {
+          "claim": "A water pipe burst under the square",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Под площадью лопнула водопроводная труба.",
+              "english": "A water pipe burst under the square."
+            },
+            {
+              "name": "5.q1a",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Площадь затопило из-за лопнувшей под ней трубы.",
+              "english": "The square was flooded by a pipe that burst under it."
+            }
+          ]
+        },
+        {
+          "claim": "The water company says a pipe burst under the square",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "7.q1b",
+              "outlet": 7,
+              "voice": "attributed",
+              "attributed_to": "the water company",
+              "quote": "Под площадью лопнула труба, сообщила водопроводная компания.",
+              "english": "A pipe burst under the square, the water company said."
+            },
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "attributed",
+              "attributed_to": "the water company",
+              "quote": "По данным водопроводной компании, под площадью лопнула труба.",
+              "english": "According to the water company, a pipe burst under the square."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

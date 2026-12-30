@@ -1,0 +1,95 @@
+{
+ "type": "object",
+ "properties": {
+  "outlets": {
+   "type": "array",
+   "description": "Only those that report this story.",
+   "items": {"$ref": "prompts/development/records.json#/properties/outlets/items"}
+  },
+  "glossary": {"$ref": "prompts/development/records.json#/properties/glossary"},
+  "developments": {
+   "type": "array",
+   "description": "The story's developments, the earliest first; two at least.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "development": {
+      "type": "integer",
+      "description": "The development's number in this story."
+     },
+     "title": {"$ref": "prompts/development/records.json#/properties/title"},
+     "summary": {"$ref": "prompts/development/records.json#/properties/summary"},
+     "first_day": {"$ref": "prompts/development/records.json#/properties/first_day"},
+     "last_day": {"$ref": "prompts/development/records.json#/properties/last_day"},
+     "differences": {
+      "type": "array",
+      "description": "The differences shown to readers.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "difference": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/difference"},
+        "kind": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/kind"},
+        "aspect": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/aspect"},
+        "note": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/note"},
+        "sides": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/sides"},
+        "pinned": {
+         "type": "boolean",
+         "description": "Whether it is shown to a reader first as things stand."
+        }
+       },
+       "required": [
+        "difference",
+        "kind",
+        "aspect",
+        "note",
+        "sides",
+        "pinned"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "quotations": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "statement": {"$ref": "prompts/development/records.json#/properties/quotations/items/properties/statement"},
+        "original": {"$ref": "prompts/development/records.json#/properties/quotations/items/properties/original"},
+        "english": {
+         "type": "string",
+         "description": "The same in English; of an English sentence the sentence again."
+        },
+        "lang": {"$ref": "prompts/development/records.json#/properties/quotations/items/properties/lang"},
+        "article": {"$ref": "prompts/development/records.json#/properties/quotations/items/properties/article"}
+       },
+       "required": [
+        "statement",
+        "original",
+        "english",
+        "lang",
+        "article"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "development",
+     "title",
+     "summary",
+     "first_day",
+     "last_day",
+     "differences",
+     "quotations"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "outlets",
+  "glossary",
+  "developments"
+ ],
+ "additionalProperties": false
+}

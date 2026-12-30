@@ -1,0 +1,124 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 5,
+      "name": "Tolgrad Courier",
+      "country_code": "XC"
+    },
+    {
+      "id": 6,
+      "name": "Ilvarian Mail",
+      "country_code": "XC"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Ilvaria",
+      "ru": "Ильвария",
+      "uk": "Ільварія"
+    },
+    {
+      "en": "Tolgrad",
+      "ru": "Толград",
+      "uk": "Толград"
+    },
+    {
+      "en": "Morvania",
+      "ru": "Морвания",
+      "uk": "Морванія"
+    }
+  ],
+  "story": {
+    "title": "",
+    "summary": "",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Ilvaria blames Morvania for explosion at Tolgrad pumping station",
+      "summary": "An explosion at a pumping station on 3 June 2031 cut the water supply to half of Tolgrad. The Ilvarian interior ministry said that agents working for Morvania had planted a charge. The Morvanian government denied it, and the station's engineers said that a worn valve had failed. Engineers expect to restart the pumps on 9 June.",
+      "first_day": "2031-06-03",
+      "last_day": "2031-06-04",
+      "article_count": 11,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "Agents working for Morvania blew up the station",
+              "statements": [
+                "5.q1a",
+                "6.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "6.q1a",
+              "outlets": [
+                5,
+                6
+              ],
+              "articles": [
+                "5.a1",
+                "6.a1"
+              ]
+            },
+            {
+              "claim": "A worn valve failed",
+              "statements": [
+                "1.q1b",
+                "3.q1b"
+              ],
+              "own_voice": false,
+              "quote_from": "3.q1b",
+              "outlets": [
+                1,
+                3
+              ],
+              "articles": [
+                "1.a1",
+                "3.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "6.q1a",
+          "original": "The station was blown up by Morvanian agents",
+          "english": "",
+          "lang": "en",
+          "article": "6.a1"
+        },
+        {
+          "statement": "3.q1b",
+          "original": "Зношений клапан не витримав тиску, кажуть інженери",
+          "english": "A worn valve gave way under the pressure, the engineers say.",
+          "lang": "uk",
+          "article": "3.a1"
+        }
+      ]
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

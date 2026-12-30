@@ -1,0 +1,66 @@
+{
+  "event_questions": {
+    "summary": "Three landscapes disappeared overnight from the town museum in Olshemyssk. How they were taken out, and whether the alarm was working, is being established.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "How did the paintings leave the museum?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "burglars broke in and took them"
+          },
+          {
+            "letter": "b",
+            "text": "someone on the staff took them out"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Was the alarm working that night?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "it was working"
+          },
+          {
+            "letter": "b",
+            "text": "it was switched off or out of order"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 8,
+    "name": "Ольшемысский листок",
+    "country_code": "XB"
+  },
+  "account": {
+    "answers": [
+      {
+        "question": "q1",
+        "answer": "a",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Platon Ryzhukhin, district police investigator",
+        "earlier_answer": "",
+        "articles": [
+          "a1"
+        ],
+        "time": "2031-11-20T09:15:00Z"
+      }
+    ],
+    "positions": []
+  },
+  "articles": [
+    {
+      "ref": "a2",
+      "published": "2031-11-21T07:50:00Z",
+      "headline": "Музей в Ольшемысске открылся после кражи",
+      "cut": false,
+      "body": "Городской музей Ольшемысска в пятницу снова принимает посетителей. Закрытым остаётся только зал на втором этаже, откуда в ночь на четверг пропали три пейзажа.\n\nВ ту ночь сигнализация в здании не работала. Об этом рассказал начальник музейной охраны Савелий Друбчин: по его словам, систему отключили ещё во вторник, когда меняли проводку, и включить её обратно не успели.\n\nДиректор музея Инга Мельстрова от разговора о сигнализации отказалась и сообщила лишь, что опись коллекции закончат к понедельнику.\n\nВсе три пропавшие картины небольшие, самая крупная — шестьдесят на сорок сантиметров. На них изображены река в половодье, мельница и зимняя дорога. В музей они попали двадцать шесть лет назад вместе с собранием местного аптекаря и с тех пор ни разу не покидали город.\n\nОстальные залы открыты с десяти до шести, в субботу — до восьми вечера. Билеты, купленные на четверг, действительны до конца месяца. Экскурсии для школьников перенесены на следующую неделю."
+    }
+  ]
+}

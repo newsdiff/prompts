@@ -1,0 +1,76 @@
+{
+  "title": "Wells closed at Hlybokhvyl",
+  "first_day": "2031-07-05",
+  "last_day": "2031-07-07",
+  "event_summary": "Three wells in the village of Hlybokhvyl were closed after the water turned brown.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Польова пошта",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Глибохвильські новини",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Рівнинний вісник",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Hlybokhvyl",
+      "ru": "Глыбохвыль",
+      "uk": "Глибохвиль"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 What spoiled the water?\n  a waste from the dye works\n    2.q1a Польова пошта [own] «The water was poisoned by waste from the dye works.»\n  b an old rusted pipe\n    5.q1b Глибохвильські новини [own] «The water was spoiled by an old rusted pipe.»\n    8.q1b Рівнинний вісник [own] «The water went bad because of an old rusted pipe.»\nq2 What was done?\n  a the wells were closed\n    2.q2a Польова пошта [own] «The wells have been closed.»\n    5.q2a Глибохвильські новини [own] «The wells were closed.»\n    8.q2a Рівнинний вісник [own] «The wells were closed on Saturday.»\n  b nothing was done",
+    "positions": ""
+  },
+  "changed": {
+    "new": [
+      "8.q1b",
+      "8.q2a"
+    ],
+    "changed": [],
+    "gone": []
+  },
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "Waste from the dye works poisoned the water",
+          "statements": [
+            "2.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "An old rusted pipe spoiled the water",
+          "statements": [
+            "5.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "summary": "Three wells in the village of Hlybokhvyl were closed on 5 July after the water turned brown."
+}

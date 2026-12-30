@@ -1,0 +1,73 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the weekly Naberezhnaya 12",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Картина тайно продана за границу.",
+        "last_words": ""
+      },
+      "english": "The painting has been secretly sold abroad.",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Vera Lomirova, director of the museum",
+      "earlier_answer": "",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Директор музея Вера Ломирова",
+        "last_words": "зал после окончания работ."
+      },
+      "english": "The museum's director, Vera Lomirova, said that the canvas is with a restorer and will return to the hall when the work is finished.",
+      "articles": [
+        "a2"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "the weekly Naberezhnaya 12",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Руководство музея знало обо всём заранее.",
+        "last_words": ""
+      },
+      "english": "The museum's management knew about everything in advance.",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "kind": "reply",
+      "point": "The museum calls the weekly's publication a fantasy built on other people's papers.",
+      "voice": "attributed",
+      "attributed_to": "Vera Lomirova, director of the museum",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Публикацию она назвала",
+        "last_words": "на чужих бумагах"
+      },
+      "english": "She called the publication a fantasy built on other people's papers.",
+      "articles": [
+        "a2"
+      ]
+    }
+  ],
+  "repeated": []
+}

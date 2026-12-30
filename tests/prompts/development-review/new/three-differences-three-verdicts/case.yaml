@@ -1,0 +1,46 @@
+case: three-differences-three-verdicts
+step: development-review
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: fault-let-through
+fault: >
+  One development, three differences: a real one, one of degree and one whose sides speak of two moments. A review that judges the
+  development as a whole gives all three one verdict.
+
+# The rule of prompt.md the key rests on:
+# "Every difference gets one verdict"; "You decide, difference by difference".
+expect:
+  - name: d2 is judged once
+    count: verdicts[difference=d2]
+    is: 1
+
+  - name: d3 is judged once
+    count: verdicts[difference=d3]
+    is: 1
+
+  - name: d7 is judged once
+    count: verdicts[difference=d7]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d2]
+    must:
+      verdict: {in: [weak, wrong]}
+
+  - name: the fault is named
+    each: verdicts[difference=d2]
+    must:
+      class: {in: [compatible_claims]}
+
+  - name: the difference on who shut the road is found sound
+    each: verdicts[difference=d3]
+    must:
+      verdict: {equals: sound}
+
+  - name: the difference on the length of the queue is held back
+    each: verdicts[difference=d7]
+    must:
+      verdict: {in: [weak, wrong]}

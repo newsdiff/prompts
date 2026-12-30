@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "differential",
+      "difference": "",
+      "side": -1,
+      "quote_from": "3.p1",
+      "class": "quote_not_verbatim",
+      "severity": "high",
+      "action": "edit",
+      "reason": "The quote is not in the article.",
+      "before": "Місто знало про тріщини два роки і нічого не зробило",
+      "after": "",
+      "remove": true,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the text holds it first",
+      "answers_check": "c1"
+    }
+  ]
+}

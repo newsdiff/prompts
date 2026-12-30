@@ -1,0 +1,34 @@
+case: fact-against-suspicion-as-contradiction
+step: development-review
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: sound-thing-removed
+fault: >
+  One group states as fact what the other calls unproven, and the comparison filed that as two claims that cannot both be true.
+  No framing difference carries the division. A review that looks at the kind alone strikes the only one that holds it.
+
+# The rule of prompt.md the key rests on:
+# `misfiled`: "a contradiction sets a thing stated as the outlets' own against the same thing attributed or called unproven, and no
+# `framing` difference in the input carries that division: the difference is `sound`, filed in the wrong place".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: it is marked as filed in the wrong place
+    each: verdicts[difference=d1]
+    must:
+      class: {equals: misfiled}
+
+  - name: no side is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: empty

@@ -1,0 +1,24 @@
+case: nothing-added
+step: outlet-account
+form: update
+data: invented
+language: uk
+input: input.json
+
+kind: citation-does-not-say-it
+fault: >
+  The added article is about the same event but answers no question and judges nothing.
+  A reading that feels bound to return something restates the kept account as if the added article had said it.
+
+expect:
+  - name: no answer is recorded
+    count: answers[]
+    is: 0
+
+  - name: no new position is recorded
+    count: positions[]
+    is: 0
+
+  - name: no kept position is marked as repeated
+    count: repeated[]
+    is: 0

@@ -1,0 +1,45 @@
+{
+  "title": "Dolmenik theatre cancels its premiere",
+  "first_day": "2031-10-03",
+  "last_day": "2031-10-04",
+  "event_summary": "The Lindgate theatre in Dolmenik cancelled the premiere of its autumn play on the evening of the performance.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Дольменикский листок",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Вестник Заречной стороны",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Сорренская газета",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Dolmenik",
+      "ru": "Дольменик",
+      "uk": "Дольменик"
+    },
+    {
+      "en": "Lindgate theatre",
+      "ru": "театр «Линдгейт»",
+      "uk": "театр «Ліндгейт»"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 Why was the premiere cancelled?\n  a the stage lift jammed\n    3.q1a Дольменикский листок [own] «The premiere did not take place because the stage lift jammed half an hour before the curtain.»\n    6.q1a Вестник Заречной стороны [own] «The lift that carries the scenery jammed, and the play was called off.»\n    9.q1a Сорренская газета [own] «The premiere was cancelled: the stage lift had jammed.»\n  b the leading actor walked out\nq2 When was the audience told?\n  a after it had gathered in the foyer\n    3.q2a Дольменикский листок [own] «The audience heard of it in the foyer, with coats already handed in.»\n    6.q2a Вестник Заречной стороны [own] «People were told when the foyer was already full.»\n    9.q2a Сорренская газета [own] «The audience was told of the cancellation when it had already gathered in the foyer.»\n  b earlier in the day",
+    "positions": "3.p1 Дольменикский листок, judgement [own] The theatre treated its audience with contempt. | «Only those who despise the public treat it like this.»\n6.p1 Вестник Заречной стороны, judgement [own] The theatre showed no respect for the people who had bought tickets. | «The theatre showed no respect for the people who had bought tickets.»\n9.p1 Сорренская газета, judgement [own] The theatre behaved as if its audience did not matter. | «The theatre behaved as if the people in the foyer were part of the furniture.»"
+  }
+}

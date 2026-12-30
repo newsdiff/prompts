@@ -1,0 +1,34 @@
+{
+  "title": "Dockworkers and port company settle the strike over night shifts at Sallowford",
+  "turns": [
+    "Dockworkers close the port of Sallowford over night shifts",
+    "A court orders them back to work",
+    "The union and the port company settle, and the members still have to vote"
+  ],
+  "summary": "The port of Sallowford works again under a settlement that makes night work voluntary. Dockworkers had closed it on 2 March 2031 to end the night shifts the port company had brought in. A court found that the strike endangered supplies of medicine and ordered the dockworkers back to work. Pressed to settle, the union and the company signed, and the members still have to vote.",
+  "persistent_contradictions": [],
+  "systematic_differences": [],
+  "development_pins": [],
+  "pins_withheld": [
+    {
+      "development": 3,
+      "difference": "d1"
+    }
+  ],
+  "changes": {
+    "title": "",
+    "summary": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "differences": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "doubts": []
+  }
+}

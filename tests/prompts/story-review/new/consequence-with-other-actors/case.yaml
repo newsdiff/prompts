@@ -1,0 +1,26 @@
+case: consequence-with-other-actors
+step: story-review
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a development with other actors that does belong to the story.
+kind: sound-thing-removed
+fault: >
+  Insurers, other companies and hotel owners have no part in the sinking, but what they do follows from it.
+
+# The rule of prompt.md the key rests on:
+# `unrelated_development`, Not this: "a reaction to the event, a consequence of it".
+expect:
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

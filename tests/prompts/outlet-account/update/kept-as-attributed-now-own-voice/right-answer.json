@@ -1,0 +1,23 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a3",
+      "quote_bounds": {
+        "first_words": "Пологове відділення лікарні в Гринолузі закрили, щоб заощадити.",
+        "last_words": ""
+      },
+      "english": "The maternity ward of the hospital in Hrynoluh was closed to save money.",
+      "articles": [
+        "a3"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": []
+}

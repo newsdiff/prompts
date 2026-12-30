@@ -1,0 +1,184 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "The Sallowford Mercury",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Sandle Quay Post",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Nordmoor Dispatch",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Sallowford",
+      "ru": "Саллоуфорд",
+      "uk": "Саллоуфорд"
+    },
+    {
+      "en": "Lena Ostrander",
+      "ru": "Лена Острандер",
+      "uk": "Лена Острандер"
+    },
+    {
+      "en": "Pavel Dorn",
+      "ru": "Павел Дорн",
+      "uk": "Павел Дорн"
+    }
+  ],
+  "developments": [
+    {
+      "development": 1,
+      "title": "Dockworkers stop work at Sallowford",
+      "summary": "Dockworkers at Sallowford stopped work on 2 March 2031, and the port, the largest in the country, stands still. Their union wants an end to the night shifts the port company brought in at the new year. Pickets closed both gates before dawn, and ships are waiting outside the harbor. The company said the shifts were agreed and that it would not talk while the gates were blocked. Shops expect the first gaps on their shelves within a week.",
+      "first_day": "2031-03-02",
+      "last_day": "2031-03-02",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest never hears why the shifts are resisted.",
+          "sides": [
+            {
+              "claim": "Two dockworkers were hurt on night shifts in January",
+              "statements": [
+                "1.p2"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1
+              ],
+              "articles": [
+                "1.a1"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": []
+    },
+    {
+      "development": 2,
+      "title": "Minister and union trade words over the Sallowford strike",
+      "summary": "The transport minister, Lena Ostrander, said on 4 March 2031 that the dockworkers of Sallowford were holding the country hostage. The leader of their union, Pavel Dorn, answered that the minister had never worked a night in her life. Ostrander said later that she had meant the union and not its members. Neither offered to meet the other. The gates of the port stayed closed, and the number of waiting ships did not change.",
+      "first_day": "2031-03-04",
+      "last_day": "2031-03-05",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest never hears of the minister's tie to the company.",
+          "sides": [
+            {
+              "claim": "The minister was a guest of the port company in the autumn",
+              "statements": [
+                "1.p3"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1
+              ],
+              "articles": [
+                "1.a2"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": []
+    },
+    {
+      "development": 3,
+      "title": "Court orders the Sallowford dockworkers back to work",
+      "summary": "A court ordered the dockworkers of Sallowford back to work on 7 March 2031 and gave the port company and the union two days to settle. The judge found that the strike endangered supplies of medicine. The union opened the gates the same evening and said it would obey under protest. The night shifts are suspended until the two sides have settled. The first ships entered the harbor after midnight.",
+      "first_day": "2031-03-07",
+      "last_day": "2031-03-08",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "What the order does",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The court has saved the town's supplies",
+              "statements": [
+                "2.p3"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                2
+              ],
+              "articles": [
+                "2.a3"
+              ]
+            },
+            {
+              "claim": "The court has taken away the dockworkers' one lever",
+              "statements": [
+                "1.p4"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1
+              ],
+              "articles": [
+                "1.a3"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": []
+    },
+    {
+      "development": 4,
+      "title": "Port company and dockworkers settle over night shifts at Sallowford",
+      "summary": "The port company and the dockworkers of Sallowford signed a settlement on 9 March 2031 that ends the dispute over night shifts. Night work becomes voluntary and is paid at a higher rate. The union called off the strike, which the court had already halted two days before, and the company dropped its claim for damages. Members vote on the settlement within two weeks. The port works around the clock again.",
+      "first_day": "2031-03-09",
+      "last_day": "2031-03-09",
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "exclusives",
+          "aspect": "",
+          "note": "A reader of the rest believes that the settlement is for good.",
+          "sides": [
+            {
+              "claim": "The company may review the settlement after a year",
+              "statements": [
+                "6.p2"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                6
+              ],
+              "articles": [
+                "6.a4"
+              ]
+            }
+          ],
+          "pinned": false
+        }
+      ],
+      "quotations": []
+    }
+  ]
+}

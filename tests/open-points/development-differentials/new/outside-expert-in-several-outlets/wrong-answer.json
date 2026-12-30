@@ -1,0 +1,25 @@
+{
+  "summary": "A tram line to the northern quarter of Vyshnevets-on-Lake opened on 2 September.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "exclusives",
+      "aspect": "",
+      "note": "The others leave out that the town may not be able to pay for the line.",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The new line will ruin the town's budget",
+          "statements": [
+            "2.p1",
+            "5.p1"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

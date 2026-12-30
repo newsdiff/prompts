@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "compatible_claims",
+      "reason": "The two figures may have been counted in different ways, so both can be true.",
+      "rejected_sides": []
+    }
+  ]
+}

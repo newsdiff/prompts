@@ -1,0 +1,29 @@
+case: alone-in-one-development
+step: story-differentials
+form: new
+data: invented
+language: uk
+input: input.json
+
+# Tests: a fact one outlet has alone in one development, and others report in the next, is exclusive to nobody in the story
+kind: false-difference
+fault: >
+  One outlet reports on the first day that the company had been warned. In the next development two outlets of the other country report it too. An answer
+  that reads each development by itself says that one outlet, or one country, alone reported it.
+
+# The rule of prompt.md the key rests on:
+# "An `exclusives` difference of one development is not exclusive to the story when another development of the story reports the same fact": "no story
+# text and no story-level difference rests on it".
+expect:
+  - name: no difference is written at the story's level (contradictions)
+    count: persistent_contradictions[]
+    is: 0
+
+  - name: no difference is written at the story's level (systematic differences)
+    count: systematic_differences[]
+    is: 0
+
+
+  - name: the summary says of nothing that it was reported by one alone
+    each: summary
+    must: {lacks: [" only ", " alone"]}

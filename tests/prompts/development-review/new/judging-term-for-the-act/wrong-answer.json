@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "same_slant",
+      "reason": "Every outlet says that the limes were felled, and the first side only says it more strongly.",
+      "rejected_sides": []
+    }
+  ]
+}

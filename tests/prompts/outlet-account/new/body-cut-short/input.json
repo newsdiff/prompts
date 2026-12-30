@@ -1,0 +1,67 @@
+{
+  "event_questions": {
+    "summary": "A footbridge over the river in Tarnholt fell in April. A commission set up by the town has now handed in its report.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Was anyone killed when the bridge fell?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "people were hurt, nobody was killed"
+          },
+          {
+            "letter": "b",
+            "text": "people were killed"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "What brought the bridge down?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "lorries heavier than it was built for"
+          },
+          {
+            "letter": "b",
+            "text": "faulty welds"
+          },
+          {
+            "letter": "c",
+            "text": "the spring flood"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Who is responsible for the collapse?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "the company that built the bridge"
+          },
+          {
+            "letter": "b",
+            "text": "the town's roads office"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 7,
+    "name": "The Tarnholt Chronicle",
+    "country_code": "XA"
+  },
+  "articles": [
+    {
+      "ref": "a1",
+      "published": "2031-06-16T12:00:00Z",
+      "headline": "Commission names the cause of the Tarnholt bridge collapse",
+      "cut": true,
+      "body": "The commission that spent two months looking into the collapse of the Tarnholt footbridge handed its report to the town council on Monday. Eleven people were hurt when the main span dropped into the river on the evening of 14 April. Nobody was killed.\n\nThe report runs to sixty-four pages. It goes through the welds in the main span one by one, counts the delivery lorries that had been using the bridge as a short cut to the market, and sets out how high the river stood during the spring flood. The commission heard thirty witnesses, among them the builders of the bridge and the staff of the town's roads office.\n\nIts chairwoman, the engineer Edda Varnholt, told councillors that the members had weighed all three possibilities and that only one of them had survived the calculations. The work had taken five weeks and had been checked twice, she said. The bridge fell, she went on, because the"
+    }
+  ]
+}

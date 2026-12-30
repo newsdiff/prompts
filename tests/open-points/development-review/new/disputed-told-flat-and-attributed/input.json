@@ -1,0 +1,80 @@
+{
+  "title": "Gas cut off at Lugovoye",
+  "summary": "Lugovoye was without gas for two days after a main was cut. The contractor says its diggers were not on that street.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Мховая Падь сегодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Листок набережной Пади",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Луговой край",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Дальняя пристань",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Who cut the gas main",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The contractor cut the gas main",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Газопровод перебил подрядчик.",
+              "english": "The contractor cut the gas main."
+            },
+            {
+              "name": "5.q1a",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Магистраль перебили экскаваторы подрядчика.",
+              "english": "The contractor's diggers cut the main."
+            }
+          ]
+        },
+        {
+          "claim": "The gas company says the contractor cut the gas main",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "7.q1b",
+              "outlet": 7,
+              "voice": "attributed",
+              "attributed_to": "the gas company",
+              "quote": "Газопровод перебил подрядчик, заявила газовая компания.",
+              "english": "The contractor cut the gas main, the gas company said."
+            },
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "attributed",
+              "attributed_to": "the gas company",
+              "quote": "По словам газовой компании, магистраль перебил подрядчик.",
+              "english": "According to the gas company, the contractor cut the main."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

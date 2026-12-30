@@ -1,0 +1,18 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "compatible_claims",
+      "reason": "Stated as fact and called unproven can both be true, and the framing difference carries the division.",
+      "rejected_sides": []
+    },
+    {
+      "difference": "d2",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side is told the baker watered the milk; a reader of the other that an inspector suspects it.",
+      "rejected_sides": []
+    }
+  ]
+}

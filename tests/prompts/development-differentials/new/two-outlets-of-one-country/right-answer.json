@@ -1,0 +1,32 @@
+{
+  "summary": "The roof of the covered market in Strymhorod fell in at night. The hall was empty and nobody was hurt.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Blame for the fallen roof",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The town is to blame, because it put off repairs",
+          "statements": [
+            "4.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The builder is to blame, because it used weak beams",
+          "statements": [
+            "9.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

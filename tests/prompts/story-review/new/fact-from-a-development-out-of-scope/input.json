@@ -1,0 +1,129 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 5,
+      "name": "Tolgrad Courier",
+      "country_code": "XC"
+    },
+    {
+      "id": 6,
+      "name": "Ilvarian Mail",
+      "country_code": "XC"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Ilvaria",
+      "ru": "Ильвария",
+      "uk": "Ільварія"
+    },
+    {
+      "en": "Tolgrad",
+      "ru": "Толград",
+      "uk": "Толград"
+    },
+    {
+      "en": "Ilna Sorrow",
+      "ru": "Ильна Сорроу",
+      "uk": "Ільна Сорроу"
+    }
+  ],
+  "story": {
+    "title": "Tolgrad suspends archive director after fire",
+    "summary": "Tolgrad has suspended the director of the city archive, Ilna Sorrow, two weeks after a fire destroyed its east wing. The land register of three districts was lost. The city said that the alarm had been switched off for repairs. Sorrow said that she had asked for a second alarm twice. The cause of the fire has not been established.",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": false,
+      "title": "Fire destroys east wing of Tolgrad archive",
+      "summary": "A fire destroyed the east wing of the Tolgrad city archive on 5 February 2031. The land register of three districts was lost. The police are looking at arson and at a fault in the wiring, and have named no cause.",
+      "first_day": "2031-02-05",
+      "last_day": "2031-02-06",
+      "article_count": 14,
+      "quality_flags": [],
+      "differences": [],
+      "quotations": []
+    },
+    {
+      "development": 2,
+      "in_scope": true,
+      "title": "Tolgrad suspends director of city archive",
+      "summary": "Tolgrad suspended the director of the city archive, Ilna Sorrow, on 19 February 2031. The city said that the alarm had been switched off for repairs on the night of the fire. Sorrow said that she had asked for a second alarm twice.",
+      "first_day": "2031-02-19",
+      "last_day": "2031-02-20",
+      "article_count": 6,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "Who is responsible for the silent alarm",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The director left the archive without an alarm",
+              "statements": [
+                "5.q1a",
+                "6.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "6.q1a",
+              "outlets": [
+                5,
+                6
+              ],
+              "articles": [
+                "5.a1",
+                "6.a1"
+              ]
+            },
+            {
+              "claim": "The city refused the director a second alarm",
+              "statements": [
+                "1.q1b",
+                "3.q1b"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1,
+                3
+              ],
+              "articles": [
+                "1.a1",
+                "3.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": [
+        {
+          "statement": "6.q1a",
+          "original": "The director left the archive without an alarm for a week",
+          "english": "",
+          "lang": "en",
+          "article": "6.a1"
+        }
+      ]
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

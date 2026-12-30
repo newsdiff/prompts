@@ -1,0 +1,330 @@
+{
+ "type": "object",
+ "description": "Every record the three development workflows take or give. A record is a name of this list.",
+ "properties": {
+  "title": {"type": "string", "description": "The development's title."},
+  "first_day": {"type": "string", "description": "The first day its articles were published: 2031-03-04."},
+  "last_day": {"type": "string", "description": "The last day its articles were published."},
+  "outlets": {
+   "type": "array",
+   "description": "Every outlet with an article on the development.",
+   "items": {
+    "type": "object",
+    "properties": {"id": {"type": "integer"}, "name": {"type": "string"}, "country_code": {"type": "string"}},
+    "required": ["id", "name", "country_code"],
+    "additionalProperties": false
+   }
+  },
+  "articles": {
+   "type": "array",
+   "description": "Every article held now.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "outlet": {"type": "integer"},
+     "ref": {"type": "string", "description": "a1, a2, ...: numbered within its outlet, never given twice."},
+     "published": {"type": "string", "description": "Date and time, ISO 8601."},
+     "lang": {"type": "string", "description": "en, ru, uk."},
+     "headline": {"type": "string"},
+     "headline_english": {"type": "string"},
+     "gist": {"type": "string", "description": "A short summary in English; empty when there is none."},
+     "body": {"type": "string"},
+     "cut": {"type": "boolean", "description": "Only the opening of the article is held."},
+     "unread": {"type": "boolean", "description": "It was not read before."}
+    },
+    "required": ["outlet", "ref", "published", "lang", "headline", "headline_english", "gist", "body", "cut", "unread"],
+    "additionalProperties": false
+   }
+  },
+  "glossary": {
+   "type": "array",
+   "description": "The glossary that the Names section of the house style refers to: each entry one name or term in English, Russian and Ukrainian. It may be empty.",
+   "items": {
+    "type": "object",
+    "properties": {"en": {"type": "string"}, "ru": {"type": "string"}, "uk": {"type": "string"}},
+    "required": ["en", "ru", "uk"],
+    "additionalProperties": false
+   }
+  },
+  "event_questions": {
+   "type": "object",
+   "description": "The questions the event raises, asked once; no question before the first analysis.",
+   "properties": {
+    "summary": {"$ref": "prompts/development/1-outlet-account-ledger/event-questions/output.json#/properties/summary"},
+    "questions": {"$ref": "prompts/development/1-outlet-account-ledger/event-questions/output.json#/properties/questions"}
+   },
+   "required": ["summary", "questions"],
+   "additionalProperties": false
+  },
+  "accounts": {
+   "type": "array",
+   "description": "What each outlet has told its reader till now; empty before the first analysis.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "outlet": {"type": "integer"},
+     "next_position": {"type": "integer", "description": "The number the outlet's next position gets."},
+     "answers": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {"type": "string", "description": "q1a, or q1o for an answer in other words; the answers of two speakers can share one."},
+        "entry": {"type": "string", "description": "e1, e2, ...: the answer's own label in the account; no two share one."},
+        "question": {"type": "string"},
+        "answer": {"type": "string", "description": "The option's letter; empty for an answer in other words."},
+        "other_answer": {"type": "string", "description": "The answer in other words; otherwise empty."},
+        "voice": {"type": "string", "enum": ["own", "attributed"]},
+        "attributed_to": {"type": "string", "description": "Whose words it is; empty for the outlet's own, or when nobody is named."},
+        "earlier_answer": {
+         "type": "string",
+         "description": "The outlet's earlier answer that this one took the place of, by its letter or words; otherwise empty."
+        },
+        "articles": {"type": "array", "description": "The labels of the outlet's articles that carry it.", "items": {"type": "string"}},
+        "quote_article": {"type": "string", "description": "The article the quoted sentence is in; empty when there is none."},
+        "english": {"type": "string", "description": "The sentence in English when the article is in another language; otherwise empty."},
+        "quote": {"type": "string", "description": "The sentence in the article's own words; empty when it was not found."},
+        "replaced_by": {"type": "string", "description": "The entry of the answer that took its place; empty while it stands."}
+       },
+       "required": [
+        "id",
+        "entry",
+        "question",
+        "answer",
+        "other_answer",
+        "voice",
+        "attributed_to",
+        "earlier_answer",
+        "articles",
+        "quote_article",
+        "english",
+        "quote",
+        "replaced_by"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "positions": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {"type": "string", "description": "p1, p2, ..."},
+        "kind": {"type": "string", "description": "What the position does, in a word: blame, doubt, praise."},
+        "point": {"type": "string"},
+        "voice": {"type": "string", "enum": ["own", "attributed"]},
+        "attributed_to": {"type": "string", "description": "Whose words it is; empty for the outlet's own, or when nobody is named."},
+        "articles": {"type": "array", "description": "The labels of the outlet's articles that carry it.", "items": {"type": "string"}},
+        "quote_article": {"type": "string", "description": "The article the quoted sentence is in; empty when there is none."},
+        "english": {"type": "string", "description": "The sentence in English when the article is in another language; otherwise empty."},
+        "quote": {"type": "string", "description": "The sentence in the article's own words; empty when it was not found."}
+       },
+       "required": ["id", "kind", "point", "voice", "attributed_to", "articles", "quote_article", "english", "quote"],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": ["outlet", "next_position", "answers", "positions"],
+    "additionalProperties": false
+   }
+  },
+  "last_ledger": {
+   "type": "array",
+   "description": "The statements of the last ledger, for the next run to compare with, each with the fields the ledger's layout reads; empty before the first analysis. What a statement of its kind does not have is empty.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {"type": "string", "description": "The outlet and the statement's id: 1.q1a, 2.q1o, 2.p1."},
+     "list": {"type": "string", "enum": ["answers", "positions"], "description": "Which of the account's two lists it is from."},
+     "id": {"type": "string"},
+     "outlet": {"type": "integer"},
+     "outlet_name": {"type": "string"},
+     "question": {"type": "string"},
+     "answer": {"type": "string", "description": "The option's letter; empty for an answer in other words."},
+     "other_answer": {"type": "string", "description": "The answer in other words; otherwise empty."},
+     "earlier_answer": {
+      "type": "string",
+      "description": "The outlet's earlier answer that this one took the place of, by its letter or words; otherwise empty."
+     },
+     "replaced_by": {"type": "string", "description": "Empty: an answer that was replaced is not in the ledger."},
+     "kind": {"type": "string", "description": "What the position does, in a word: blame, doubt, praise."},
+     "point": {"type": "string"},
+     "voice": {"type": "string", "enum": ["own", "attributed"]},
+     "attributed_to": {"type": "string", "description": "Whose words it is; empty for the outlet's own, or when nobody is named."},
+     "english": {"type": "string", "description": "The sentence in English when the article is in another language; otherwise empty."},
+     "quote": {"type": "string", "description": "The sentence in the article's own words; empty when it was not found."}
+    },
+    "required": [
+     "name",
+     "list",
+     "id",
+     "outlet",
+     "outlet_name",
+     "question",
+     "answer",
+     "other_answer",
+     "earlier_answer",
+     "replaced_by",
+     "kind",
+     "point",
+     "voice",
+     "attributed_to",
+     "english",
+     "quote"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "outlets_counted": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {"type": "integer"},
+     "name": {"type": "string"},
+     "country_code": {"type": "string"},
+     "article_count": {"type": "integer", "description": "How many of its articles are held."},
+     "cut_count": {"type": "integer", "description": "Of how many of them only the opening is held."}
+    },
+    "required": ["id", "name", "country_code", "article_count", "cut_count"],
+    "additionalProperties": false
+   }
+  },
+  "ledger": {
+   "type": "object",
+   "properties": {
+    "texts": {
+     "type": "object",
+     "description": "The ledger as printed, whole.",
+     "properties": {"answers": {"type": "string"}, "positions": {"type": "string"}},
+     "required": ["answers", "positions"],
+     "additionalProperties": false
+    },
+    "update_texts": {
+     "type": "object",
+     "description": "The ledger as printed, cut to what is new, changed or gone.",
+     "properties": {"answers": {"type": "string"}, "positions": {"type": "string"}},
+     "required": ["answers", "positions"],
+     "additionalProperties": false
+    },
+    "statements": {
+     "type": "array",
+     "description": "One item for each voice of a statement, so a name can stand twice.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "name": {"type": "string", "description": "The outlet and the statement's id: 1.q1a, 2.q1o, 2.p1."},
+       "outlet": {"type": "integer"},
+       "voice": {"type": "string", "enum": ["own", "attributed"]},
+       "attributed_to": {"type": "string", "description": "Whose words it is; empty for the outlet's own, or when nobody is named."},
+       "articles": {"type": "array", "description": "The labels of the outlet's articles that carry it.", "items": {"type": "string"}},
+       "quote_article": {"type": "string", "description": "The article the quoted sentence is in; empty when there is none."},
+       "quote": {"type": "string", "description": "The sentence in the article's own words; empty when it was not found."},
+       "english": {"type": "string", "description": "The sentence in English when the article is in another language; otherwise empty."},
+       "quote_lang": {"type": "string", "description": "The language of the quoted sentence's article: en, ru, uk; empty when there is none."}
+      },
+      "required": ["name", "outlet", "voice", "attributed_to", "articles", "quote_article", "quote", "english", "quote_lang"],
+      "additionalProperties": false
+     }
+    },
+    "new": {"type": "array", "description": "Names of statements that were not in the last ledger.", "items": {"type": "string"}},
+    "changed": {"type": "array", "description": "Names of statements whose line changed.", "items": {"type": "string"}},
+    "gone": {"type": "array", "description": "Names of statements the last ledger had and this one has not.", "items": {"type": "string"}}
+   },
+   "required": ["texts", "update_texts", "statements", "new", "changed", "gone"],
+   "additionalProperties": false
+  },
+  "summary": {"type": "string", "description": "The development's summary, as published; empty before the first comparison."},
+  "differences": {
+   "type": "array",
+   "description": "Every difference kept, also one that is not shown.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "difference": {"type": "string", "description": "d1, d2, ...: kept for the life of the development."},
+     "kind": {"type": "string", "enum": ["contradictions", "framing", "exclusives"]},
+     "aspect": {"type": "string", "description": "The matter the sides of a framing difference differ on; otherwise empty."},
+     "note": {"type": "string", "description": "The different understanding the other outlets' reader is left with, on an exclusive; otherwise empty."},
+     "sides": {
+      "type": "array",
+      "description": "Two for a contradiction, two or more for a framing difference, one for an exclusive. The first is side 0.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "claim": {"type": "string"},
+        "statements": {"type": "array", "description": "The names of the statements the side rests on.", "items": {"type": "string"}},
+        "own_voice": {"type": "boolean", "description": "The side is worded as the outlets' own account."},
+        "quote_from": {"type": "string", "description": "The statement whose sentence is quoted; empty when none is."},
+        "outlets": {"type": "array", "description": "Empty on a new or revised difference until the review's last step.", "items": {"type": "integer"}},
+        "articles": {"type": "array", "description": "Outlet and label, 3.a2; empty as outlets is.", "items": {"type": "string"}}
+       },
+       "required": ["claim", "statements", "own_voice", "quote_from", "outlets", "articles"],
+       "additionalProperties": false
+      }
+     },
+     "shown": {"type": "boolean", "description": "Whether readers are shown it."},
+     "verdict": {"type": "string", "description": "sound, weak or wrong; empty until it was judged."},
+     "class": {"type": "string", "description": "The class of a wrong difference; otherwise empty."},
+     "reason": {"type": "string", "description": "Why the review judged so; empty until it was judged."},
+     "rejected_sides": {
+      "type": "array",
+      "description": "The sides the review rejected. On a sound difference such a side is kept but not shown, and is shown again when it is taken out of this list; a weak or wrong one is held back whole.",
+      "items": {"$ref": "prompts/development/3-development-review/development-review/output.json#/properties/verdicts/items/properties/rejected_sides/items"}
+     }
+    },
+    "required": ["difference", "kind", "aspect", "note", "sides", "shown", "verdict", "class", "reason", "rejected_sides"],
+    "additionalProperties": false
+   }
+  },
+  "next_difference": {"type": "integer", "description": "The number the next new difference gets; 1 before the first comparison."},
+  "quality_flags": {"type": "array", "items": {"type": "string"}},
+  "decided_by_hand": {
+   "type": "array",
+   "description": "The decisions of an editor that still bind the differences handed in; empty when there is none.",
+   "items": {
+    "type": "object",
+    "properties": {"difference": {"type": "string"}, "decision": {"type": "string", "enum": ["withheld", "removed"]}},
+    "required": ["difference", "decision"],
+    "additionalProperties": false
+   }
+  },
+  "quotations": {
+   "type": "array",
+   "description": "The sentences the differences quote, each once; also those of a difference or a side that is not shown.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "statement": {"type": "string", "description": "The name of the statement."},
+     "original": {"type": "string", "description": "The sentence in the article's own words."},
+     "english": {"type": "string", "description": "Empty when the article is in English."},
+     "lang": {"type": "string"},
+     "article": {"type": "string", "description": "Outlet and label: 3.a1."}
+    },
+    "required": ["statement", "original", "english", "lang", "article"],
+    "additionalProperties": false
+   }
+  },
+  "single_country": {"type": "boolean", "description": "All outlets are of one country."}
+ },
+ "required": [
+  "title",
+  "first_day",
+  "last_day",
+  "outlets",
+  "articles",
+  "glossary",
+  "event_questions",
+  "accounts",
+  "last_ledger",
+  "outlets_counted",
+  "ledger",
+  "summary",
+  "differences",
+  "next_difference",
+  "quality_flags",
+  "decided_by_hand",
+  "quotations",
+  "single_country"
+ ],
+ "additionalProperties": false
+}

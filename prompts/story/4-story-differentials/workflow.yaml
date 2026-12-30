@@ -1,0 +1,26 @@
+decides: The story's title, turns, summary, the differences that run across developments, and the pins.
+about: |
+  A development is one piece of news inside 48 hours; a story is the developments of one
+  event, in their order. This workflow is only for a story of two or more.
+  A turn is an act or a decision that changed the story's course. The story is written from its
+  developments' summaries and shown differences, never from an article. A pin marks the few
+  differences a reader is shown first; no pin is a complete result, and so is no difference.
+  When a published story gains or changes a development, what the change does not touch stays
+  word for word. In the tests a quoted sentence is named by its development and its
+  statement: 4.p1 is the first position of outlet 4.
+  The fixed rules are tested in [test_story_differentials.py](../../../tests/rules/test_story_differentials.py).
+  Every outlet, person, place and country code (XA, XB) in the tests is invented.
+
+rules: rules/story_differentials.py
+takes: [outlets, glossary, developments, published, removed_developments]
+gives: [story, development_pins, pins_withheld, changes]
+
+steps:
+  - title: Write the story and its differences
+    prompt: story-differentials
+    input: story_differentials_input
+    writes: draft
+
+  - title: Keep unchanged published text word for word, write new dates day first, attach the quoted sentences
+    rule: finish_story_differentials
+    writes: [story, development_pins, pins_withheld, changes]

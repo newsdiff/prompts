@@ -1,0 +1,75 @@
+{
+  "title": "Joint inspection finds a worn line caused the Harrowmere terminal explosion",
+  "turns": [
+    "An explosion wrecks the ammonia terminal at Harrowmere",
+    "Inspectors of both countries find that a worn line caused it, and the terminal is closed until the line is replaced"
+  ],
+  "summary": "The ammonia terminal at Harrowmere is closed after an explosion that a worn loading line caused. The blast wrecked it on 3 May 2031. Inspectors of both countries then found that the line had failed, and the terminal stays shut until the line is replaced.",
+  "persistent_contradictions": [
+    {
+      "side_a": {
+        "claim": "A drone launched from the Estvar shore hit the terminal",
+        "developments": [
+          1
+        ],
+        "articles": [
+          {
+            "development": 1,
+            "article": "1.a1"
+          },
+          {
+            "development": 1,
+            "article": "2.a1"
+          }
+        ],
+        "quote_from": []
+      },
+      "side_b": {
+        "claim": "The terminal's own loading line failed",
+        "developments": [
+          1
+        ],
+        "articles": [
+          {
+            "development": 1,
+            "article": "4.a1"
+          },
+          {
+            "development": 1,
+            "article": "5.a1"
+          }
+        ],
+        "quote_from": []
+      },
+      "developments": [
+        1
+      ],
+      "note": "The outlets part over the cause.",
+      "pinned": false
+    }
+  ],
+  "systematic_differences": [],
+  "development_pins": [],
+  "pins_withheld": [
+    {
+      "development": 1,
+      "difference": "d1"
+    }
+  ],
+  "changes": {
+    "title": "",
+    "summary": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "differences": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "doubts": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "trivia",
+      "severity": "low",
+      "action": "edit",
+      "reason": "The sentence reports a detail that no dispute turns on.",
+      "before": " Engineers expect to restart the pumps on 9 June.",
+      "after": "",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the summary of the development holds it first",
+      "answers_check": ""
+    }
+  ]
+}

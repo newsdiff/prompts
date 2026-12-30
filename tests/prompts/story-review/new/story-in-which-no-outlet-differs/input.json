@@ -1,0 +1,78 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Veldaran Wire",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 5,
+      "name": "Tolgrad Courier",
+      "country_code": "XC"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Veldara",
+      "ru": "Вельдара",
+      "uk": "Вельдара"
+    },
+    {
+      "en": "Morvania",
+      "ru": "Морвания",
+      "uk": "Морванія"
+    },
+    {
+      "en": "Lake Ormen",
+      "ru": "озеро Ормен",
+      "uk": "озеро Ормен"
+    }
+  ],
+  "story": {
+    "title": "Veldara and Morvania reopen Lake Ormen crossing",
+    "summary": "Veldara and Morvania have reopened the crossing at Lake Ormen after nine years, and the first trucks passed on 20 September 2031. The two governments agreed in August to share the cost of the customs post. The crossing will open to private cars in spring.",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Veldara and Morvania agree to reopen Lake Ormen crossing",
+      "summary": "Veldara and Morvania agreed on 11 August 2031 to reopen the crossing at Lake Ormen, closed for nine years. They will share the cost of a new customs post.",
+      "first_day": "2031-08-11",
+      "last_day": "2031-08-12",
+      "article_count": 6,
+      "quality_flags": [],
+      "differences": [],
+      "quotations": []
+    },
+    {
+      "development": 2,
+      "in_scope": true,
+      "title": "First trucks pass Lake Ormen crossing",
+      "summary": "The first trucks passed the crossing at Lake Ormen on 20 September 2031, nine years after it was closed. Private cars will follow in spring, the two customs services said.",
+      "first_day": "2031-09-20",
+      "last_day": "2031-09-20",
+      "article_count": 5,
+      "quality_flags": [],
+      "differences": [],
+      "quotations": []
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

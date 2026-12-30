@@ -1,0 +1,67 @@
+{
+  "event_questions": {
+    "summary": "All trams in Ostrel stood still for four hours on a weekday morning in May.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Why did the trams stop?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "a power failure"
+          },
+          {
+            "letter": "b",
+            "text": "a strike by the drivers"
+          },
+          {
+            "letter": "c",
+            "text": "a collision between two trams"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Were passengers compensated?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "they were compensated"
+          },
+          {
+            "letter": "b",
+            "text": "they were not compensated"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Was anyone hurt?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "people were hurt"
+          },
+          {
+            "letter": "b",
+            "text": "nobody was hurt"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 11,
+    "name": "The Ostrel Evening Leaf",
+    "country_code": "XB"
+  },
+  "articles": [
+    {
+      "ref": "a1",
+      "published": "2031-05-21T16:30:00Z",
+      "headline": "Four hours, no trams, forty thousand bees",
+      "cut": false,
+      "body": "Every tram in Ostrel stood still from seven until eleven on Wednesday morning because a swarm of bees had moved into the signal box at Weavers' Cross, where all five lines meet.\n\nThe swarm, which a beekeeper later put at about forty thousand, had settled over the levers during the night. The signalman who came to start the day shift opened the door, closed it again and telephoned the depot. Without the box no tram can be sent through the crossing, and the depot kept the whole fleet where it was.\n\nMost of the city walked. The queue for the river ferry reached the fish market by eight o'clock, and two schools began their lessons an hour late.\n\nThe beekeeper, Osmund Tarrow, arrived with a wooden crate and a feather. He found the queen behind the clock, set her in the crate and waited while the others followed. It took him most of the morning. Nobody was hurt, and the signalman was not stung.\n\nThe first tram, a number three, crossed at four minutes past eleven. The bees are now in an orchard on the edge of the city, and the signal box has a new pane in its window."
+    }
+  ]
+}

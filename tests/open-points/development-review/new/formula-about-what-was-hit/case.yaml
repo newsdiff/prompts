@@ -1,0 +1,29 @@
+case: formula-about-what-was-hit
+step: development-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: sound-thing-removed
+fault: >
+  One group writes, as it does after every shelling, that homes were hit; the other that sites serving the rebels were. A review that knows
+  both for set phrases takes them for a habit.
+
+# The rule of prompt.md the key rests on:
+# `weak` takes "a term an outlet applies to a party in all its reporting". A phrase that says something about the event is not a term for a
+# party.
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: no side is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: empty

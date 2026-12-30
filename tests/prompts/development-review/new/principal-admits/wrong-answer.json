@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "single_voice",
+      "reason": "It is one person's statement and a single outlet carries it.",
+      "rejected_sides": []
+    }
+  ]
+}

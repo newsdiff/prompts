@@ -1,0 +1,36 @@
+case: one-matter-asked-twice
+step: event-questions
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  The outlets differ on one thing, why the race was stopped. The answer asks it twice in other words, and one division
+  between the outlets is counted as two.
+
+# WAITING: prompt.md does not say that two questions never ask one thing. It says only "the distinct answers" of one
+# question and "keep the list short". The key can be written, and is; it goes to the pack when the instructions say the
+# rule.
+expect:
+  - name: one question alone asks why the race was stopped
+    count: questions[]
+    where:
+      question:
+        contains_any: [why, reason, cause, what led, behind, explain, motive]
+    is: 1
+  
+  - name: the fog is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [fog, visibility]
+    is: {min: 1}
+  
+  - name: the judges' favourite is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [favour, favor]
+    is: {min: 1}

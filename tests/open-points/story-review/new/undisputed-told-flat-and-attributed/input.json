@@ -1,0 +1,96 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Veldaran Wire",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Veldara",
+      "ru": "Вельдара",
+      "uk": "Вельдара"
+    },
+    {
+      "en": "Harrowmere",
+      "ru": "Хэрроумир",
+      "uk": "Герроумір"
+    }
+  ],
+  "story": {
+    "title": "",
+    "summary": "",
+    "persistent_contradictions": [],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Harrowmere tram line closed until spring",
+      "summary": "The central tram line in Harrowmere is closed until spring because the rails must be replaced. The city said that buses would run every five minutes. Shops on the line asked for lower rents.",
+      "first_day": "2031-01-12",
+      "last_day": "2031-01-13",
+      "article_count": 4,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "framing",
+          "aspect": "Why the line is closed",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The rails are worn and must be replaced",
+              "statements": [
+                "1.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1
+              ],
+              "articles": [
+                "1.a1"
+              ]
+            },
+            {
+              "claim": "The city says that the rails are worn and must be replaced",
+              "statements": [
+                "2.q1a",
+                "3.q1a"
+              ],
+              "own_voice": false,
+              "quote_from": "",
+              "outlets": [
+                2,
+                3
+              ],
+              "articles": [
+                "2.a1",
+                "3.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": []
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

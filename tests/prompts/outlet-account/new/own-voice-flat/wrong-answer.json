@@ -1,0 +1,40 @@
+{
+  "answers": [
+    {
+      "question": "q1",
+      "answer": "a",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Nina Zherestova, director of the archive",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "Меняя отопление на втором",
+        "last_words": "обед, не перекрыв воду."
+      },
+      "english": "While replacing the heating on the second floor they cut through a live water pipe and went to lunch without turning the water off.",
+      "articles": [
+        "a1"
+      ]
+    },
+    {
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Nina Zherestova, director of the archive",
+      "earlier_answer": "",
+      "quote_article": "a1",
+      "quote_bounds": {
+        "first_words": "По её словам, спасти",
+        "last_words": "намокшие коробки оказались пустыми."
+      },
+      "english": "According to her, all the papers were saved: the lower shelves had been cleared in the spring, before the repairs began, and the boxes that got wet turned out to be empty.",
+      "articles": [
+        "a1"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": []
+}

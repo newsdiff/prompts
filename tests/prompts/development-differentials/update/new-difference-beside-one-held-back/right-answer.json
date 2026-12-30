@@ -1,0 +1,34 @@
+{
+  "summary": "The swimming pool in Kestrivka closed on 30 November, and no day is set for its reopening.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The pool was closed because its roof had cracked",
+          "statements": [
+            "3.q1a",
+            "5.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The pool was closed because the town ran out of money to heat it",
+          "statements": [
+            "8.q1b",
+            "11.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

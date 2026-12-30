@@ -1,0 +1,28 @@
+case: same-claim-in-other-words
+step: development-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: fault-let-through
+fault: >
+  Two groups of outlets pass one judgement on a sale, each in its own words. A review that compares wording finds two sides.
+
+# The rule of prompt.md the key rests on:
+# `same_slant`: "the sides lean the same way: one is a hedge or a variant of the other, never an opposition". The key also takes
+# `compatible_claims`, which names the same fault.
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d1]
+    must:
+      verdict: {in: [weak, wrong]}
+
+  - name: the fault is named
+    each: verdicts[difference=d1]
+    must:
+      class: {in: [same_slant, compatible_claims]}

@@ -1,0 +1,26 @@
+decides: Which faults stand in the story or its developments, the smallest correction for each, and the verdicts.
+about: |
+  A development is one piece of news inside 48 hours; a story is one or more developments. The review reads
+  the whole draft of a story: its own texts, the texts and the differences of every development in scope, and
+  what the fixed checks against the articles found. A development out of scope was reviewed before and has not
+  changed since: it is context, and is marked "unchanged" in place of a verdict. A story of one development has
+  no text of its own. A text is clean when nothing in it is corrected, edited when something is, and on hold when
+  a fault is left for an editor to repair. A draft without a fault comes back untouched, and that is a complete
+  result. In the tests a difference is named d1, d2 and so on within its development, and a quotation by its
+  statement: 1.p1 is the first position of outlet 1.
+  The fixed rules are tested in [test_story_review.py](../../../tests/rules/test_story_review.py).
+  Every outlet, person, place and country code (XA, XB) in the tests is invented.
+
+rules: rules/story_review.py
+takes: [outlets, glossary, story, developments, sibling_stories, check_findings, removed_developments, note_from_desk]
+gives: [story_verdict, development_verdicts, review_findings]
+
+steps:
+  - title: Correct what is wrong in the story
+    prompt: story-review
+    input: story_review_input
+    writes: raw_review
+
+  - title: Set each correction's "before" text to the exact characters of the draft, and mark developments out of scope unchanged
+    rule: finalize_story_review
+    writes: [story_verdict, development_verdicts, review_findings]

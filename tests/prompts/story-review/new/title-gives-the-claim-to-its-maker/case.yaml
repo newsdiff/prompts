@@ -1,0 +1,26 @@
+case: title-gives-the-claim-to-its-maker
+step: story-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+# Tests: a title about a disputed fact that says who claims it.
+kind: sound-thing-removed
+fault: >
+  The cause is disputed, but the title states only that one government blames another, which nobody disputes.
+
+# The rule of prompt.md the key rests on:
+# `title_disputed_fact`, Not this: "a claim the title already attributes to who made it".
+expect:
+  - name: nothing is corrected
+    count: "review_findings[action=edit]"
+    is: 0
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

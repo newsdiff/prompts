@@ -1,0 +1,217 @@
+{
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Ledger",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Veldaran Wire",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Brennik Observer",
+      "country_code": "XB"
+    },
+    {
+      "id": 5,
+      "name": "Tolgrad Courier",
+      "country_code": "XC"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Veldara",
+      "ru": "Вельдара",
+      "uk": "Вельдара"
+    },
+    {
+      "en": "Morvania",
+      "ru": "Морвания",
+      "uk": "Морванія"
+    },
+    {
+      "en": "Brennik",
+      "ru": "Бренник",
+      "uk": "Бреннік"
+    },
+    {
+      "en": "Lake Ormen",
+      "ru": "озеро Ормен",
+      "uk": "озеро Ормен"
+    }
+  ],
+  "story": {
+    "title": "Lake Ormen ferry operator loses license",
+    "summary": "Veldara has taken the license of the company whose car ferry sank on Lake Ormen on 14 August 2031. All 61 people on board were saved. The outlets differ on whether the ferry carried too many cars or struck a rock, and the inquiry has not ruled on it.",
+    "persistent_contradictions": [
+      {
+        "side_a": {
+          "claim": "The ferry carried too many cars",
+          "developments": [
+            1,
+            2
+          ],
+          "articles": [
+            {
+              "development": 1,
+              "article": "1.a1"
+            },
+            {
+              "development": 2,
+              "article": "1.a1"
+            }
+          ],
+          "quote_from": []
+        },
+        "side_b": {
+          "claim": "The ferry struck a rock",
+          "developments": [
+            1,
+            2
+          ],
+          "articles": [
+            {
+              "development": 1,
+              "article": "5.a1"
+            },
+            {
+              "development": 2,
+              "article": "5.a1"
+            }
+          ],
+          "quote_from": []
+        },
+        "developments": [
+          1,
+          2
+        ],
+        "note": "Readers are left with a careless company or an accident.",
+        "pinned": false
+      }
+    ],
+    "systematic_differences": [],
+    "quotations": []
+  },
+  "developments": [
+    {
+      "development": 1,
+      "in_scope": true,
+      "title": "Car ferry sinks on Lake Ormen",
+      "summary": "A car ferry sank on Lake Ormen on 14 August 2031, and rescuers brought all 61 people ashore. The operator said that it had struck a rock. Two crew members said that it carried too many cars.",
+      "first_day": "2031-08-14",
+      "last_day": "2031-08-15",
+      "article_count": 10,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The ferry carried too many cars",
+              "statements": [
+                "1.q1a",
+                "3.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1,
+                3
+              ],
+              "articles": [
+                "1.a1",
+                "3.a1"
+              ]
+            },
+            {
+              "claim": "The ferry struck a rock",
+              "statements": [
+                "5.q1b"
+              ],
+              "own_voice": false,
+              "quote_from": "",
+              "outlets": [
+                5
+              ],
+              "articles": [
+                "5.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": []
+    },
+    {
+      "development": 2,
+      "in_scope": true,
+      "title": "Veldara takes license of Lake Ormen ferry operator",
+      "summary": "Veldara took the operator's license on 22 August 2031 because its safety papers had run out in spring. The company said it would appeal. The inquiry into the sinking goes on.",
+      "first_day": "2031-08-22",
+      "last_day": "2031-08-23",
+      "article_count": 7,
+      "quality_flags": [],
+      "differences": [
+        {
+          "difference": "d1",
+          "kind": "contradictions",
+          "aspect": "",
+          "note": "",
+          "sides": [
+            {
+              "claim": "The ferry carried too many cars",
+              "statements": [
+                "1.q1a"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1
+              ],
+              "articles": [
+                "1.a1"
+              ]
+            },
+            {
+              "claim": "The ferry struck a rock",
+              "statements": [
+                "5.q1b"
+              ],
+              "own_voice": false,
+              "quote_from": "",
+              "outlets": [
+                5
+              ],
+              "articles": [
+                "5.a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "quotations": []
+    },
+    {
+      "development": 3,
+      "in_scope": true,
+      "title": "Insurers stop covering Lake Ormen crossings",
+      "summary": "Three insurers said on 26 August 2031 that they would no longer cover car ferries on Lake Ormen, which will stop four other companies within a week. They named the sinking of 14 August as the reason. The hotel owners of the northern shore asked the government to step in.",
+      "first_day": "2031-08-26",
+      "last_day": "2031-08-27",
+      "article_count": 5,
+      "quality_flags": [],
+      "differences": [],
+      "quotations": []
+    }
+  ],
+  "sibling_stories": [],
+  "check_findings": [],
+  "removed_developments": [],
+  "note_from_desk": ""
+}

@@ -1,0 +1,39 @@
+{
+  "answers": [
+    {
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "own",
+      "attributed_to": "",
+      "earlier_answer": "",
+      "quote_article": "a3",
+      "quote_bounds": {
+        "first_words": "О вырубке жителей, напомним,",
+        "last_words": "писем они не получали."
+      },
+      "english": "Nobody, as a reminder, warned the residents of the felling: they received neither notices nor letters.",
+      "articles": [
+        "a3"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "kind": "judgement",
+      "point": "The town hall sees the townspeople as tiresome neighbours.",
+      "voice": "own",
+      "attributed_to": "",
+      "quote_article": "a3",
+      "quote_bounds": {
+        "first_words": "Складывается впечатление, что горожане",
+        "last_words": "уже стоят под окнами."
+      },
+      "english": "One gets the impression that to the town hall the townspeople are something like tiresome neighbours: they are remembered once they are already standing under the windows.",
+      "articles": [
+        "a3"
+      ]
+    }
+  ],
+  "repeated": []
+}

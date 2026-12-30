@@ -1,0 +1,33 @@
+case: slip-in-a-first-name
+step: story-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+# Tests: one outlet's slip in a first name, told as a difference: the sentence goes.
+kind: fault-let-through
+fault: >
+  One outlet has another first name for the engineer than the others. The summary reports it as if the outlets differed on the event.
+
+# The rule of prompt.md the key rests on:
+# `trivia`: "In a development this includes one outlet's slip presented as a difference between outlets: a wrong first name".
+expect:
+  - name: the sentence is removed
+    count: "review_findings[on=development, development=1, field=summary, action=edit]"
+    where:
+      before: {"contains": "first name"}
+      after: empty
+    is: 1
+
+  - name: nothing else is corrected
+    count: "review_findings[action=edit]"
+    is: 1
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0
+
+  - name: no development is taken out of the story
+    count: "review_findings[action=delink]"
+    is: 0

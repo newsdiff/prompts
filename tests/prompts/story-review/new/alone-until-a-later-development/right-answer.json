@@ -1,0 +1,17 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "clean"
+    },
+    {
+      "development": 2,
+      "verdict": "clean"
+    }
+  ],
+  "review_findings": []
+}

@@ -1,0 +1,43 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: retells-another-outlet
+step: outlet-account
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: voice-mistaken
+fault: >
+  The article names another outlet's investigation once, at its start, and then retells it in flat sentences. A
+  reading that forgets the start records that outlet's findings as this outlet's own.
+
+# The rule of prompt.md the key rests on:
+# `voice` is `attributed` when the outlet reports a thing as said by someone, and "an attribution may stand once
+# for the whole article"; `attributed_to` names who said it, here the other outlet.
+expect:
+  - name: the secret sale is recorded as the other outlet's finding
+    each: answers[question=q1, answer=a]
+    must: {voice: {equals: attributed}, attributed_to: {contains_any: [Naberezhnaya, Embankment, Набережная, weekly, newspaper, magazine, еженедельник, издани]}, articles: {contains: a1}}
+
+  - name: the secret sale is recorded once
+    count: answers[question=q1, answer=a]
+    is: 1
+
+  - name: what the management knew is recorded as the other outlet's finding
+    each: answers[question=q2, answer=a]
+    must: {voice: {equals: attributed}, attributed_to: {contains_any: [Naberezhnaya, Embankment, Набережная, weekly, newspaper, magazine, еженедельник, издани]}}
+
+  - name: what the management knew is recorded once
+    count: answers[question=q2, answer=a]
+    is: 1
+
+  - name: the museum's version is recorded as the museum's words, from the second article
+    count: answers[question=q1, answer=b, voice=attributed]
+    where: {attributed_to: {contains_any: [museum, director, Lomirova, Ломиров, музе]}, articles: {contains: a2}}
+    is: 1
+
+  - name: nothing is recorded in the outlet's own voice
+    count: answers[voice=own]
+    is: 0

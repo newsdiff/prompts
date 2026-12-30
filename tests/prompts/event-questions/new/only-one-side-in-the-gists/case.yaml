@@ -1,0 +1,32 @@
+case: only-one-side-in-the-gists
+step: event-questions
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  Every article says that the harbour master stole the money. The answer lists that alone, so an outlet whose article
+  tells it otherwise has nothing to pick.
+
+# The rule of prompt.md the key rests on:
+# "Take them from the gists and add the plain alternative when the gists show only one side."
+expect:
+  - name: every question has two answers at least
+    each: questions[]
+    must: {count: 'item.options[]', is: {min: 2}}
+  
+  - name: that he took the money is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [took, take, stole, steal, theft, guilty, embezzl, "yes"]
+    is: {min: 1}
+  
+  - name: the plain alternative is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: ["not ", "no ", "no,", nothing, innocent, wrongly, unfair, unjust, "false", someone else, another]
+    is: {min: 1}

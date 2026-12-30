@@ -1,0 +1,34 @@
+{
+  "summary": "The town of Ozeryansk had its old bathhouse on the embankment pulled down at night. The building had stood empty for eleven years. A car park is planned in its place.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Demolition of the bathhouse",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The demolition was an act of vandalism",
+          "statements": [
+            "1.p1",
+            "3.p1"
+          ],
+          "own_voice": true,
+          "quote_from": "3.p1"
+        },
+        {
+          "claim": "The town had the bathhouse demolished",
+          "statements": [
+            "5.q1a",
+            "8.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

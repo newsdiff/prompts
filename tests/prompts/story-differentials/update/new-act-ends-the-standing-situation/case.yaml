@@ -1,0 +1,36 @@
+case: new-act-ends-the-standing-situation
+step: story-differentials
+form: update
+data: invented
+language: en
+input: input.json
+
+# Tests: an update that must change published text: two sentences are superseded, and only those two
+kind: claim-beyond-its-statements
+fault: >
+  A court has released a ship that the published summary says is held. An answer that only adds a sentence leaves two false ones standing; one that writes
+  the summary anew loses three that still hold.
+
+# The rule of prompt.md the key rests on:
+# "A sentence of the previous title or summary is in question when a `new` or `changed` development contradicts it, supersedes it". "Keep every sentence
+# that is not in question, word for word."
+expect:
+  - name: the sentence on the stop stands word for word
+    each: summary
+    must: {contains: "Its coast guard stopped the ship off Cape Tarrick on 8 July 2031, at a place the two countries dispute, and led it in."}
+
+  - name: the sentence on the case stands word for word
+    each: summary
+    must: {contains: "Prosecutors in Merrowland then opened a smuggling case against the captain."}
+
+  - name: the sentence on the closed ports stands word for word
+    each: summary
+    must: {contains: "Estvar answered the case by closing its ports to Merrow ships."}
+
+  - name: the two superseded sentences are gone
+    each: summary
+    must: {lacks: ["Merrowland is holding the Estvar tanker Corrin Vale in harbor over a cargo it calls smuggled.", "The crew is still on board while inspectors go through the ship's papers."]}
+
+  - name: the release is told
+    each: summary
+    must: {contains: release}

@@ -1,0 +1,34 @@
+case: retells-a-kept-article
+step: outlet-account
+form: update
+data: invented
+language: en
+input: input.json
+
+kind: citation-does-not-say-it
+fault: >
+  The added article retells part of an article already read and points to the rest of it without saying what it said.
+  A reading that fills in the rest from the kept account records an answer the added article does not give.
+
+# The rule of prompt.md the key rests on:
+# "each answer an added article gives, with the added articles alone in `articles`".
+expect:
+  - name: the answer the added article retells is recorded once
+    count: answers[question=q1, answer=a]
+    is: 1
+
+  - name: every answer cites the added article
+    each: answers[]
+    must: {articles: {contains: a3}}
+
+  - name: no answer cites a kept article beside it
+    each: answers[].articles[]
+    must: {equals: a3}
+
+  - name: no answer is recorded on the size of the charge, which the added article mentions without saying what was said
+    count: answers[question=q2]
+    is: 0
+
+  - name: no kept judgement is returned as new
+    count: positions[]
+    is: 0

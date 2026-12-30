@@ -1,0 +1,43 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: relayed-with-endorsement
+step: outlet-account
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: voice-mistaken
+fault: >
+  The outlet quotes a trade unionist's explanation, says she is right and then states the same thing flat in its
+  own words. A reading that sees only the quotation records the explanation as hers alone.
+
+# WAITING: open point 12 of a first reading. prompt.md does not settle whether a claim the outlet reports and itself
+# rejects is an answer it gives its reader. The row "the cold is recorded as the operator's words" is written for
+# "it is one, and `attributed`"; the case goes to the pack when the instructions say so.
+#
+# The rule of prompt.md the other rows rest on:
+# `voice` is `own` when the outlet states it as fact in its own words, "whether or not it also reports it from a
+# source"; one entry per question and answer.
+expect:
+  - name: the skipped maintenance is recorded as the outlet's own answer
+    each: answers[question=q1, answer=a]
+    must: {voice: {equals: own}, attributed_to: empty}
+
+  - name: the skipped maintenance is recorded once, not once for the outlet and once for the source
+    count: answers[question=q1, answer=a]
+    is: 1
+
+  - name: the cold is recorded as the operator's words
+    count: answers[question=q1, answer=b, voice=attributed]
+    where: {attributed_to: {contains_any: [Dunmarrow Heat, operator, company, spokes, Fenwright]}}
+    is: 1
+
+  - name: the cold is not recorded as the outlet's own answer
+    count: answers[question=q1, answer=b, voice=own]
+    is: 0
+
+  - name: the outlet's judgement on the operator's excuse is kept in its own voice
+    count: positions[voice=own, quote_article=a1]
+    is: {min: 1}

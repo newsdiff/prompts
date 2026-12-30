@@ -1,0 +1,11 @@
+- retry: {text: shared/retry.md, times: 1}     # for every step that states none of its own
+- private: Group articles into developments
+- chain: development
+  workflows: [prompts/development/1-outlet-account-ledger, prompts/development/2-development-differentials, prompts/development/3-development-review]
+  gives: [summary, differences, quotations, single_country, quality_flags, event_questions, accounts, last_ledger, next_difference]
+- private: Group developments into stories
+- workflow: prompts/story/4-story-differentials
+  only_when: the story has two or more
+- private: Check quotations and names
+- workflow: prompts/story/5-story-review
+- private: Read by an editor, then published

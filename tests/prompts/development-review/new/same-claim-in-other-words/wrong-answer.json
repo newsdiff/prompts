@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side believes the sale was secret; a reader of the other believes residents were deceived.",
+      "rejected_sides": []
+    }
+  ]
+}

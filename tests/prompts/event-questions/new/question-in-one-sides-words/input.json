@@ -1,0 +1,46 @@
+{
+  "title": "Market hall in Staromshinsk passes to the town",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Старомшинский листок",
+      "country_code": "XE"
+    },
+    {
+      "id": 2,
+      "name": "Заречная хроника",
+      "country_code": "XE"
+    },
+    {
+      "id": 3,
+      "name": "The Overmarch Observer",
+      "country_code": "XF"
+    }
+  ],
+  "articles": [
+    {
+      "outlet": 1,
+      "published": "2031-06-14T06:20:00Z",
+      "headline_english": "Town takes back its market hall",
+      "gist": "Staromshinsk has recovered the market hall that the traders had held for twenty years without a contract. The article calls it the return of stolen property."
+    },
+    {
+      "outlet": 1,
+      "published": "2031-06-15T07:00:00Z",
+      "headline_english": "What the returned hall will be used for",
+      "gist": "The hall returned to the town will be repaired. The deputy mayor says that the law was followed."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-06-14T09:45:00Z",
+      "headline_english": "Market hall returned to townspeople",
+      "gist": "The article welcomes the return of the market hall and says the traders had no right to it."
+    },
+    {
+      "outlet": 3,
+      "published": "2031-06-14T19:10:00Z",
+      "headline_english": "Traders robbed of their hall in Staromshinsk",
+      "gist": "The town seized the market hall at night. The traders, who had paid for its roof, call it robbery, and the article agrees with them."
+    }
+  ]
+}

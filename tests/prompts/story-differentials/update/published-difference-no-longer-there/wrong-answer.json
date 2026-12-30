@@ -1,0 +1,91 @@
+{
+  "title": "Merrowland detains an Estvar tanker off Cape Tarrick",
+  "turns": [
+    "The coast guard of Merrowland stops an Estvar tanker and leads it into harbor",
+    "Prosecutors open a smuggling case against the captain",
+    "Estvar closes its ports to Merrow ships",
+    "The ship and its crew are held while the papers are checked"
+  ],
+  "summary": "Merrowland is holding the Estvar tanker Corrin Vale in harbor over a cargo it calls smuggled. Its coast guard stopped the ship in Merrow waters off Cape Tarrick on 8 July 2031 and led it in. Prosecutors in Merrowland then opened a smuggling case against the captain. Estvar answered the case by closing its ports to Merrow ships. The crew is still on board while inspectors go through the ship's papers.",
+  "persistent_contradictions": [
+    {
+      "side_a": {
+        "claim": "The tanker was in the waters of Merrowland when it was stopped",
+        "developments": [
+          1,
+          2
+        ],
+        "articles": [
+          {
+            "development": 1,
+            "article": "1.a1"
+          },
+          {
+            "development": 1,
+            "article": "3.a1"
+          },
+          {
+            "development": 2,
+            "article": "1.a2"
+          },
+          {
+            "development": 2,
+            "article": "3.a2"
+          }
+        ],
+        "quote_from": []
+      },
+      "side_b": {
+        "claim": "The tanker was on the open sea when it was stopped",
+        "developments": [
+          1,
+          2
+        ],
+        "articles": [
+          {
+            "development": 1,
+            "article": "6.a1"
+          },
+          {
+            "development": 1,
+            "article": "7.a1"
+          },
+          {
+            "development": 2,
+            "article": "7.a2"
+          },
+          {
+            "development": 2,
+            "article": "6.a2"
+          }
+        ],
+        "quote_from": []
+      },
+      "developments": [
+        1,
+        2
+      ],
+      "note": "Whether the stop was an arrest or a seizure rests on it.",
+      "pinned": true
+    }
+  ],
+  "systematic_differences": [],
+  "development_pins": [],
+  "pins_withheld": [],
+  "changes": {
+    "title": "kept",
+    "summary": {
+      "kept": 4,
+      "changed": 1,
+      "added": 0,
+      "removed": 0
+    },
+    "differences": {
+      "kept": 1,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "doubts": []
+  }
+}

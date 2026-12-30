@@ -1,0 +1,33 @@
+{
+  "summary": "The sluice above Marrowby was opened on a morning in February, and the meadows below it flooded and sheep drowned. Two outlets say that its keeper opened it by mistake. A third says that the water board ordered it opened to spare the town.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Why was the sluice opened?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "by mistake"
+        },
+        {
+          "letter": "b",
+          "text": "to spare the town"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Who is responsible for the flooded meadows?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "the keeper of the sluice"
+        },
+        {
+          "letter": "b",
+          "text": "the water board"
+        }
+      ]
+    }
+  ]
+}

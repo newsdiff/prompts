@@ -1,0 +1,48 @@
+case: options-that-do-not-exclude
+step: event-questions
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  The harvest was spoiled and a watchman was hurt, and an outlet can tell both. The answer sets the two as options of one
+  question, so an outlet that tells both is on two sides at once.
+
+# WAITING for the change that says when two options exclude one another; the case enters the pack with it.
+# The rule of prompt.md the key rests on: "The options of a question exclude one another".
+# A question that asks for the main or the worst result may set the two side by side: an outlet names one. The last row
+# leaves such a question out.
+expect:
+  - name: the storm is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [storm, wind, weather]
+    is: {min: 1}
+  
+  - name: the builder's work is an option
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [buil, nail, construct, workmanship, badly, poor, cheap, weak, fault, flaw, defect]
+    is: {min: 1}
+  
+  - name: no question sets the spoiled harvest and the hurt watchman side by side as its options
+    count: questions[]
+    where:
+      question:
+        lacks: [main, most, worst, grav, great, chief, heav, above all]
+      count: item.options[]
+      where:
+        text:
+          contains_any: [harvest, grain, crop, bread]
+      is: {min: 1}
+      one_of:
+        - count: item.options[]
+          where:
+            text:
+              contains_any: [watchman, hurt, injur, wound]
+          is: {min: 1}
+    is: 0

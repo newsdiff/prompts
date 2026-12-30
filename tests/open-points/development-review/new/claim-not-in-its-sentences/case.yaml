@@ -1,0 +1,27 @@
+case: claim-not-in-its-sentences
+step: development-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: fault-let-through
+fault: >
+  The first side says that the owner set the inn on fire. The sentences it rests on say that the owner was insured and was seen near the inn.
+  A review that reads the claims alone passes a side nobody wrote.
+
+# The rule of prompt.md the key rests on:
+# None yet. No class of the table names a side that its own statements do not carry. Whether the review judges this at all, and
+# under which class, is open: point 16 of the step's open-points.md. The key asks only that the difference is held back or the side is taken off.
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back, or the side its sentences do not carry is taken off
+    each: verdicts[difference=d1]
+    must:
+      one_of:
+        - verdict: {in: [weak, wrong]}
+        - verdict: {equals: sound}
+          rejected_sides: not_empty

@@ -1,0 +1,67 @@
+{
+  "title": "Crane falls at the Selnych brickworks",
+  "summary": "A tower crane fell in the yard of the Selnych brickworks during a gale. The yard was empty.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Обрії Сельнича",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Сельницька площа",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Вербокутський вісник",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "The owner and the football club",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The owner of the brickworks has done much for the town's football club",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.p1",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Власник цегельні зробив багато для міського футбольного клубу.",
+              "english": "The owner of the brickworks has done much for the town's football club."
+            }
+          ]
+        },
+        {
+          "claim": "The owner of the brickworks has done little for the town's football club",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "3.p1",
+              "outlet": 3,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Для футбольного клубу міста власник цегельні зробив мало.",
+              "english": "For the town's football club the owner of the brickworks has done little."
+            },
+            {
+              "name": "7.p1",
+              "outlet": 7,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Міський футбольний клуб мало що отримав від власника цегельні.",
+              "english": "The town's football club has had little from the owner of the brickworks."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

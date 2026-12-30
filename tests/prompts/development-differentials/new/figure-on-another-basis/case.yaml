@@ -1,0 +1,18 @@
+case: figure-on-another-basis
+step: development-differentials
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: false-difference
+fault: >
+  Two outlets count households and two count residents. A comparison that sets one figure against the other reports a
+  contradiction where both figures are true.
+
+# The rule of prompt.md the key rests on:
+# "It is a difference when two groups give answers that cannot both be true"; "it is not when the groups differ only in detail".
+expect:
+  - name: no difference is reported
+    count: differences[]
+    is: 0

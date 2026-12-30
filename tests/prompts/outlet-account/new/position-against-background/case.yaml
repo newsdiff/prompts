@@ -1,0 +1,44 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: position-against-background
+step: outlet-account
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: told-but-left-out
+fault: >
+  The article holds one sentence of the outlet's own that judges the event and, beside it, a sentence of plain
+  history. A reading that cannot tell them apart quotes the history as a position and loses the judgement.
+
+# The rule of prompt.md the key rests on:
+# a position "tells the reader how to judge the event"; "background that is merely reported beside the event is
+# not a position"; `quote_bounds` holds the first and last words of the one sentence, copied exactly.
+expect:
+  - name: the outlet's judgement is kept as a position in its own voice, by its own sentence
+    count: positions[voice=own, quote_article=a1].quote_bounds
+    where: {first_words: {contains: Рада замовила}, last_words: {contains: куртках}}
+    is: 1
+
+  - name: the old stadium's history is not kept as a position
+    count: positions[].quote_bounds
+    where: {first_words: {contains_any: [Попередній стадіон, Він уміщував]}}
+    is: 0
+
+  - name: every quoted sentence is found in its article
+    each: positions[]
+    must:
+      find_quote:
+        first_words: quote_bounds.first_words
+        last_words: quote_bounds.last_words
+        in: input.articles[ref={quote_article}].body
+
+  - name: every quoted sentence is given in English
+    each: positions[]
+    must: {english: not_empty}
+
+  - name: who pays is recorded as the outlet's own answer
+    count: answers[question=q1, answer=a, voice=own]
+    is: 1

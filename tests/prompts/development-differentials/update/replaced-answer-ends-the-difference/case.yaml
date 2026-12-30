@@ -1,0 +1,28 @@
+case: replaced-answer-ends-the-difference
+step: development-differentials
+form: update
+data: invented
+language: ru
+input: input.json
+
+kind: false-difference
+fault: >
+  The outlet that held one side of the only difference has since taken over the other side's answer. A comparison that sets the
+  outlet's earlier answer against its later one keeps the difference alive.
+
+# The rule of prompt.md the key rests on:
+# `withdrawn`: "a difference that is no longer real because of a changed statement"; "a `was` answer is set against a later one: it is
+# history and never a side"; "`summary` is written again when a difference is … withdrawn".
+expect:
+  - name: the difference is withdrawn
+    count: withdrawn[]
+    where: {equals: d1}
+    is: 1
+
+  - name: no difference is revised or added
+    count: differences[]
+    is: 0
+
+  - name: the summary is written again
+    each: summary
+    must: not_empty

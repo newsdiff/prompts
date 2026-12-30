@@ -1,0 +1,37 @@
+case: own-judgement-beside-an-expert
+step: development-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: outlet-on-wrong-side
+fault: >
+  Two pairs of outlets judge the fall of a wall in their own voice, against one another; one of them also quotes an engineer who had no
+  part in it. A comparison that gives every voice a side sets the engineer beside the outlets as a third.
+
+# The rule of prompt.md the key rests on:
+# "A judgement makes a side when the outlet states it itself". That the engineer's word makes none is not said yet; the key holds once
+# it is.
+expect:
+  - name: it is not filed as a contradiction
+    count: differences[kind=contradictions]
+    is: 0
+
+  - name: every statement cited is an outlet's own judgement
+    each: differences[].sides[].statements[]
+    must: {in: [3.p1, 6.p1, 9.p1, 12.p1]}
+
+  - name: the division is shown to readers once at most
+    count: differences[shown=true]
+    is: {max: 1}
+
+  - name: one side cites an outlet that blames the way it was built
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [3.p1, 6.p1], lacks: [9.p1, 12.p1]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that holds nobody to blame
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [9.p1, 12.p1], lacks: [3.p1, 6.p1]}}
+    is: {min: 1}

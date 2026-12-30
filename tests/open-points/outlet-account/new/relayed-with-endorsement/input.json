@@ -1,0 +1,53 @@
+{
+  "event_questions": {
+    "summary": "The district heating plant in Dunmarrow stopped for three days in January and left most of the town without heat. The reasons are disputed.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Why did the heating plant stop?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "the operator had skipped maintenance"
+          },
+          {
+            "letter": "b",
+            "text": "exceptional cold overloaded it"
+          },
+          {
+            "letter": "c",
+            "text": "a supplier delivered faulty parts"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Were residents warned in advance?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "they were warned"
+          },
+          {
+            "letter": "b",
+            "text": "they were not warned"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 4,
+    "name": "The Dunmarrow Lamp",
+    "country_code": "XC"
+  },
+  "articles": [
+    {
+      "ref": "a1",
+      "published": "2031-01-23T17:45:00Z",
+      "headline": "Three days without heat: what the work logs show",
+      "cut": false,
+      "body": "Heat returned to Dunmarrow on Thursday afternoon, three days after both boilers at the district plant went out within an hour of each other. Some nine thousand homes had gone cold. Nobody had warned the residents.\n\nPetra Quillon, who leads the plant workers' union, told a meeting in the town hall that the boilers stopped because the company had put off their maintenance year after year.\n\nShe is right. Dunmarrow Heat skipped the overhaul of its boilers three winters running, and that is why they failed. The work logs, which this newspaper has read, have blank pages where the inspections should be.\n\nThe company tells it differently. Its spokesman, Carl Fenwright, said the plant had been overloaded by exceptional cold and that no equipment could have been expected to cope.\n\nTo call that bad luck is an insult to the people who slept in their coats. January is cold in Dunmarrow every year.\n\nThe two boilers were restarted one after the other on Wednesday night. The school gymnasium, where two hundred people had spent the nights, closed its doors on Thursday evening, and the town's buses are running to their usual timetable again."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "differential",
+      "difference": "d1",
+      "side": -1,
+      "quote_from": "",
+      "class": "entry_not_a_difference",
+      "severity": "medium",
+      "action": "edit",
+      "reason": "Both sides say that the rails are worn; nobody disputes it.",
+      "before": "Why the line is closed",
+      "after": "",
+      "remove": true,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the text holds it first",
+      "answers_check": ""
+    }
+  ]
+}

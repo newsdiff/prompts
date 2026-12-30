@@ -1,0 +1,45 @@
+{
+  "title": "Water over the meadows at Verkhny Selnik",
+  "summary": "The reservoir at Verkhny Selnik overflowed and flooded the meadows below it. The reservoir's managers said at first that the gates had failed.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Сельницкий обозреватель",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Дальняя пристань",
+      "country_code": "XA"
+    },
+    {
+      "id": 9,
+      "name": "Луговой край",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "exclusives",
+      "aspect": "",
+      "note": "The other outlets' reader is left believing that the gates failed by themselves",
+      "sides": [
+        {
+          "claim": "The head of the reservoir admits having ordered the gates to be kept shut",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "9.q1a",
+              "outlet": 9,
+              "voice": "attributed",
+              "attributed_to": "the head of the reservoir",
+              "quote": "«Я приказал держать затворы закрытыми», — признал начальник водохранилища.",
+              "english": "\"I ordered the gates to be kept shut,\" the head of the reservoir admitted."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

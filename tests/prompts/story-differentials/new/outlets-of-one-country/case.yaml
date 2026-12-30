@@ -1,0 +1,29 @@
+case: outlets-of-one-country
+step: story-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+# Tests: a story-level difference between outlets of one country counts like any other
+kind: real-difference-missed
+fault: >
+  Three outlets of one country report on a suspended mayor. In both developments one says she was for sale and another that she was in the council's
+  way. An answer that looks for a pattern by country finds one country and reports nothing; one that
+  takes two judgements for a denied fact files them as a contradiction.
+
+# The rule of prompt.md the key rests on:
+# "Country-level patterns may emerge naturally but never assume them. Articles that take the same view, in whatever words, belong on the same side regardless of origin."
+expect:
+  - name: the split over the case is one systematic difference
+    count: systematic_differences[]
+    is: 1
+
+  - name: both of its sides run through both developments
+    count: systematic_differences[].sides[]
+    where: {count: 'item.developments[]', is: 2}
+    is: 2
+
+  - name: two judgements of one act are not written as a contradiction
+    count: persistent_contradictions[]
+    is: 0

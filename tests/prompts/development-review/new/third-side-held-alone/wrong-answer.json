@@ -1,0 +1,16 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "The builder and the landlord are blamed by two outlets each; the third side stands in one outlet alone.",
+      "rejected_sides": [
+        {
+          "side": 2,
+          "class": "single_voice"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+case: two-outlets-of-one-country
+step: development-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: sound-thing-removed
+fault: >
+  Two outlets of one country, each alone on its side, hold different parties responsible in their own voice. A review
+  that looks for a pattern by country, or wants several outlets on a side, holds the difference back.
+
+# The rule of prompt.md the key rests on:
+# "A real difference is between the outlets: a reader of one group would come away believing something different … about … who is
+# responsible". `weak` takes a side held alone only as the outlet's "own reading of what the event means or will lead to".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: no side is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: empty

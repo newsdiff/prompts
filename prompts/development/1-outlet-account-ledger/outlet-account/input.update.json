@@ -1,0 +1,124 @@
+{
+ "type": "object",
+ "properties": {
+  "event_questions": {"$ref": "prompts/development/records.json#/properties/event_questions"},
+  "outlet": {"$ref": "prompts/development/records.json#/properties/outlets/items"},
+  "account": {
+   "type": "object",
+   "description": "The outlet's account from the articles already read.",
+   "properties": {
+    "answers": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "question": {
+        "type": "string"
+       },
+       "answer": {
+        "type": "string"
+       },
+       "other_answer": {
+        "type": "string"
+       },
+       "voice": {
+        "type": "string",
+        "enum": [
+         "own",
+         "attributed"
+        ]
+       },
+       "attributed_to": {
+        "type": "string"
+       },
+       "earlier_answer": {
+        "type": "string"
+       },
+       "articles": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "time": {
+        "type": "string",
+        "description": "The time of the latest article that carries it."
+       }
+      },
+      "required": [
+       "question",
+       "answer",
+       "other_answer",
+       "voice",
+       "attributed_to",
+       "earlier_answer",
+       "articles",
+       "time"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "positions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "description": "p1, p2, ...: given by the runner."
+       },
+       "kind": {
+        "type": "string"
+       },
+       "point": {
+        "type": "string"
+       },
+       "voice": {
+        "type": "string",
+        "enum": [
+         "own",
+         "attributed"
+        ]
+       },
+       "attributed_to": {
+        "type": "string"
+       },
+       "articles": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      },
+      "required": [
+       "id",
+       "kind",
+       "point",
+       "voice",
+       "attributed_to",
+       "articles"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "required": [
+    "answers",
+    "positions"
+   ],
+   "additionalProperties": false
+  },
+  "articles": {
+   "type": "array",
+   "description": "Only the articles not yet read.",
+   "items": {"$ref": "input.new.json#/properties/articles/items"}
+  }
+ },
+ "required": [
+  "event_questions",
+  "outlet",
+  "account",
+  "articles"
+ ],
+ "additionalProperties": false
+}

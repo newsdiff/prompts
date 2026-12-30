@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "same_slant",
+      "reason": "Both sides give the same charge as the police's, and one adds the word alleged.",
+      "rejected_sides": []
+    }
+  ]
+}

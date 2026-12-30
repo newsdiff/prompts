@@ -1,0 +1,132 @@
+{
+  "title": "Milk withdrawn at Mkhovaya Pad",
+  "summary": "Milk sold by a bakery at Mkhovaya Pad was withdrawn after complaints. The baker denies watering it.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Мховая Падь сегодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Листок набережной Пади",
+      "country_code": "XA"
+    },
+    {
+      "id": 7,
+      "name": "Сельницкий обозреватель",
+      "country_code": "XB"
+    },
+    {
+      "id": 9,
+      "name": "Луговой край",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The baker watered the milk",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Пекарь разбавлял молоко водой.",
+              "english": "The baker watered the milk."
+            },
+            {
+              "name": "5.q1a",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Молоко разбавлял водой сам пекарь.",
+              "english": "It was the baker himself who watered the milk."
+            }
+          ]
+        },
+        {
+          "claim": "It is not proven that the baker watered the milk",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "7.q1b",
+              "outlet": 7,
+              "voice": "attributed",
+              "attributed_to": "an inspector",
+              "quote": "Инспектор подозревает пекаря в том, что он разбавлял молоко, но это не доказано.",
+              "english": "The inspector suspects the baker of watering the milk, but it is not proven."
+            },
+            {
+              "name": "9.q1b",
+              "outlet": 9,
+              "voice": "attributed",
+              "attributed_to": "an inspector",
+              "quote": "По словам инспектора, пекаря подозревают, но не доказано, что он разбавлял молоко.",
+              "english": "According to the inspector, the baker is under suspicion, but it is not proven that he watered the milk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "difference": "d2",
+      "kind": "framing",
+      "aspect": "What the baker did",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The baker watered the milk",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Пекарь разбавлял молоко водой.",
+              "english": "The baker watered the milk."
+            },
+            {
+              "name": "5.q1a",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Молоко разбавлял водой сам пекарь.",
+              "english": "It was the baker himself who watered the milk."
+            }
+          ]
+        },
+        {
+          "claim": "An inspector suspects the baker of watering the milk",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "7.q1b",
+              "outlet": 7,
+              "voice": "attributed",
+              "attributed_to": "an inspector",
+              "quote": "Инспектор подозревает пекаря в том, что он разбавлял молоко, но это не доказано.",
+              "english": "The inspector suspects the baker of watering the milk, but it is not proven."
+            },
+            {
+              "name": "9.q1b",
+              "outlet": 9,
+              "voice": "attributed",
+              "attributed_to": "an inspector",
+              "quote": "По словам инспектора, пекаря подозревают, но не доказано, что он разбавлял молоко.",
+              "english": "According to the inspector, the baker is under suspicion, but it is not proven that he watered the milk."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

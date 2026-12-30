@@ -1,0 +1,184 @@
+{
+  "title": "Road closed at Osterwyn",
+  "summary": "The valley road at Osterwyn was closed from Monday to Tuesday night during a farmers' protest.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "The Osterwyn Reporter",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Low Fen Bulletin",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Tillowmere Gazetteer",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Dene Valley Star",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d2",
+      "kind": "contradictions",
+      "aspect": "",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The road was closed on Monday",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "3.q1a",
+              "outlet": 3,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The road was closed on Monday.",
+              "english": ""
+            },
+            {
+              "name": "4.q1a",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "On Monday the valley road was shut.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The road was open on Wednesday",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "6.q1b",
+              "outlet": 6,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The road was open on Wednesday.",
+              "english": ""
+            },
+            {
+              "name": "8.q1b",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "On Wednesday the road was open again.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "difference": "d3",
+      "kind": "framing",
+      "aspect": "Who closed the road",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The farmers blocked the road",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "3.q2a",
+              "outlet": 3,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The farmers blocked the road.",
+              "english": ""
+            },
+            {
+              "name": "6.q2a",
+              "outlet": 6,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The road was blocked by the farmers.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The police closed the road before the farmers came",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "4.q2b",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Police closed the road before the farmers came.",
+              "english": ""
+            },
+            {
+              "name": "8.q2b",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The road had been closed by police before the first farmer arrived.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "difference": "d7",
+      "kind": "framing",
+      "aspect": "The queue on the road",
+      "note": "",
+      "sides": [
+        {
+          "claim": "An enormous queue formed",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "3.q3a",
+              "outlet": 3,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "An enormous queue formed on the road.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "A long queue formed",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "4.q3b",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "A long queue formed on the road.",
+              "english": ""
+            },
+            {
+              "name": "6.q3b",
+              "outlet": 6,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "A long queue stood on the road.",
+              "english": ""
+            },
+            {
+              "name": "8.q3b",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "There was a long queue of cars on the road.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

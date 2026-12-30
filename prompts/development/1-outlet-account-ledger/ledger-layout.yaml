@@ -1,0 +1,87 @@
+# The ledger: every outlet's statements side by side, as the two texts the comparison reads.
+# The runner fills this file in. Every word of the ledger and every choice of its arrangement is here.
+# Its words and the reasons for it are explained in ../../docs/ledger-layout.md.
+#
+# One line is one voice of a statement: the outlet's own, or one source. It holds the statement's name, the
+# outlet, whose words they are, and the outlet's own sentence. Lines with one name are one statement.
+
+reads:                       # the lists the ledger is given, and the fields it uses
+  outlets:   [id, name]
+  questions: [id, question, options]          # an option: letter, text
+  answers:   [outlet, outlet_name, question, answer, other_answer, voice, attributed_to, earlier_answer, replaced_by, quote, english]
+  positions: [outlet, outlet_name, id, kind, point, voice, attributed_to, quote, english]
+
+sets:
+  standing: answers[replaced_by=empty]        # an answer a later article of the outlet replaced is shown only as "was"
+
+# What later steps cite, by name.
+statements:
+  - of: standing[answer=not_empty]
+    name: "{outlet}.{question}{answer}"       # 7.q2a
+    changed_by: [voice, attributed_to, earlier_answer, quote, english]
+    on_update: {send: answers, only: "questions[id={question}]"}     # its question, whole
+  - of: standing[other_answer=not_empty]
+    name: "{outlet}.{question}o"              # 7.q2o
+    changed_by: [other_answer, voice, attributed_to, earlier_answer, quote, english]
+    on_update: {send: answers, only: "questions[id={question}]"}
+  - of: positions[]
+    name: "{outlet}.{id}"                     # 7.p3
+    changed_by: [kind, point, voice, attributed_to, quote, english]
+    on_update: {send: positions}              # every outlet's positions; none when no position changed
+
+texts:
+
+  answers:                   # question by question
+    - each: questions[]
+      as: question
+      line: "{question.id} {question.question}"
+      blocks:
+
+        # the question's options, each with the outlets that gave it
+        - each: question.options[]
+          as: option
+          line: "  {option.letter} {option.text}"
+          blocks:
+            - each: standing[question={question.id}, answer={option.letter}]
+              as: entry
+              line: "    {entry.outlet}.{question.id}{option.letter} {entry.outlet_name} [{whose}] {sentence}"
+              slots: voice_and_sentence
+
+        # an answer in the outlet's own words, when no option fits
+        - each: standing[question={question.id}, other_answer=not_empty]
+          as: entry
+          line: "  other: {entry.outlet}.{question.id}o {entry.outlet_name} [{whose}] {entry.other_answer} | {sentence}"
+          slots: voice_and_sentence
+
+        # what an outlet answered before a later article of its own replaced it
+        - each: standing[question={question.id}, earlier_answer=not_empty]
+          as: entry
+          once_per: [outlet, earlier_answer]
+          line: "  was: {entry.outlet} {entry.outlet_name}: {entry.earlier_answer}"
+
+        # every outlet of the ledger with no standing answer to the question
+        - each: outlets[]
+          as: outlet
+          where: {has_none: "standing[question={question.id}, outlet={outlet.id}]"}
+          line: "  silent: {outlet.id} {outlet.name}"
+
+  positions:                 # outlet by outlet, in the order they were recorded; never gathered
+    - each: positions[]
+      as: entry
+      line: "{entry.outlet}.{entry.id} {entry.outlet_name}, {entry.kind} [{whose}] {entry.point} | {sentence}"
+      slots: voice_and_sentence
+
+parts:
+
+  # whose words a line holds, and the outlet's sentence
+  voice_and_sentence:
+    whose:
+      - when: {voice: {equals: own}}
+        text: own
+      - text: "{entry.attributed_to|unnamed}"
+    sentence:
+      - when: {quote: empty}
+        text: "(no sentence found)"
+      - when: {english: not_empty}
+        text: "«{entry.english}»"
+      - text: "«{entry.quote}»"

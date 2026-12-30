@@ -1,0 +1,40 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: same-answer-two-articles
+step: outlet-account
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: voice-mistaken
+fault: >
+  The outlet first reports the cause as an inspector's words and the next day states it flat in its own. A
+  reading that goes article by article records the one answer twice, or keeps only the first article's
+  attribution.
+
+# The rule of prompt.md the key rests on:
+# "One entry per question and answer"; `voice` is `own` when the outlet states it in its own words, "whether or
+# not it also reports it from a source"; `articles` lists each article that carries it.
+expect:
+  - name: the worn cable is recorded once for both articles
+    count: answers[question=q1, answer=a]
+    is: 1
+
+  - name: the worn cable is recorded as the outlet's own answer
+    each: answers[question=q1, answer=a]
+    must: {voice: {equals: own}, attributed_to: empty}
+
+  - name: the entry cites the first article
+    each: answers[question=q1, answer=a]
+    must: {articles: {contains: a1}}
+
+  - name: the entry cites the second article
+    each: answers[question=q1, answer=a]
+    must: {articles: {contains: a2}}
+
+  - name: the reopening is recorded as the manager's words, from the second article
+    count: answers[question=q2, answer=a, voice=attributed]
+    where: {attributed_to: {contains_any: [manager, head, director, chief, cable car, Velychar, Величар, керівни]}, articles: {contains: a2}}
+    is: 1

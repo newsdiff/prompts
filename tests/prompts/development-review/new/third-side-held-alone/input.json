@@ -1,0 +1,99 @@
+{
+  "title": "Balcony falls at Carrick Dene",
+  "summary": "A balcony fell from a block of flats at Carrick Dene. Nobody was under it.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Carrick Dene Weekly",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Dene Valley Star",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "The Brindlecote Ledger",
+      "country_code": "XB"
+    },
+    {
+      "id": 5,
+      "name": "Mere Road Post",
+      "country_code": "XB"
+    },
+    {
+      "id": 8,
+      "name": "Yard and Quarry",
+      "country_code": "XC"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Why the balcony fell",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The builder used too little steel",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The builder used too little steel.",
+              "english": ""
+            },
+            {
+              "name": "4.q1a",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "There was too little steel in the balcony, and that was the builder's doing.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The landlord ignored the cracks",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "2.q1b",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The landlord had ignored the cracks.",
+              "english": ""
+            },
+            {
+              "name": "5.q1b",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Cracks had shown in the balcony and the landlord ignored them.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The town approved the balcony without looking at it",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "8.q1c",
+              "outlet": 8,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The town approved the balcony without looking at it.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

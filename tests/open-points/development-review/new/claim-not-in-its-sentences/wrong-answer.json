@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side believes the owner burned the inn; a reader of the other blames a stove.",
+      "rejected_sides": []
+    }
+  ]
+}

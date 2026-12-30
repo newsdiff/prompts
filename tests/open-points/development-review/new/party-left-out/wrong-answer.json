@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "relayed_dispute",
+      "reason": "Each side is a party's own words, and no outlet takes them as its account.",
+      "rejected_sides": []
+    }
+  ]
+}

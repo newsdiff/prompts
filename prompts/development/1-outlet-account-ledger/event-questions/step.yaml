@@ -1,0 +1,49 @@
+step: event-questions
+
+tier: judgement
+reads_raw_articles: false   # it is given headlines and short summaries in English, never an article's text
+
+version: 6
+
+forms:
+  new:
+    prompt: [prompt.md]
+    input: input.new.json
+
+answer: output.json
+
+# Sent back: what would cost an outlet its answer, because a letter or a question could no longer be told from another.
+# Recorded: how an option is worded.
+checks:
+  - name: every question has an id and its words
+    on_fail: retry
+    each: questions[]
+    must: {id: not_empty, question: not_empty}
+
+  - name: no two questions have one id
+    on_fail: retry
+    count: questions[]
+    per: id
+    is: {max: 1}
+
+  - name: every question has two options at least
+    on_fail: retry
+    each: questions[]
+    must: {count: 'item.options[]', is: {min: 2}}
+
+  - name: every option has a letter and its words
+    on_fail: retry
+    each: questions[].options[]
+    must: {letter: not_empty, text: not_empty}
+
+  - name: no two options of a question have one letter
+    on_fail: retry
+    each: questions[]
+    must: {count: 'item.options[]', per: letter, is: {max: 1}}
+
+  - name: no new option is worded like two claims, joined by "and" or a semicolon
+    on_fail: record
+    each: questions[].options[]
+    must:
+      text:
+        lacks: [";", " and ", ", and"]

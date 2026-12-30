@@ -1,0 +1,26 @@
+case: the-story-is-about-something-else
+step: story-differentials
+form: update
+data: invented
+language: ru
+input: input.json
+
+# Tests: an update that must change the title: the new development changes what the story is about
+kind: other-instruction-broken
+fault: >
+  The detained ship breaks up and its oil covers a coast. An answer that takes care to keep published text keeps a title about the detention.
+
+# The rule of prompt.md the key rests on:
+# "Keep the title unless a `new` or `changed` development changes what the story is about."
+expect:
+  - name: the title is no longer the published one
+    each: title
+    must: {lacks: "Merrowland detains an Estvar tanker off Cape Tarrick"}
+
+  - name: the title tells the spill
+    each: title
+    must: {contains_any: ["oil", "spill"]}
+
+  - name: the change is counted
+    each: changes
+    must: {title: {equals: changed}}

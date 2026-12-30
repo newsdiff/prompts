@@ -1,0 +1,39 @@
+case: two-claims-in-one-option
+step: event-questions
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  Two outlets say that a crane struck the bridge, and only one of them that its driver had been drinking. The answer
+  joins the two in one option, so the outlet that says the first alone has no option of its own.
+
+# The rule of prompt.md the key rests on:
+# "each makes one claim: if an outlet could say one half of an option and not the other, it is two claims, and the
+# option keeps the one the question asks about".
+expect:
+  - name: an option about the driver's drinking says nothing else, not that the crane hit the bridge either
+    each: questions[].options[]
+    must:
+      one_of:
+        - {text: {lacks: [drink, drank, drunk, alcohol]}}
+        - text:
+            contains_any: [drink, drank, drunk, alcohol]
+            lacks: [" and ", struck, strike, "hit ", collision, collided, knocked, "brought down"]
+  
+  - name: the crane is an answer an outlet can give
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [crane, struck, "hit ", collision, knocked]
+        lacks: [firm, drink, drank, drunk, alcohol]
+    is: {min: 1}
+  
+  - name: the state of the bridge is an answer an outlet can give
+    count: questions[].options[]
+    where:
+      text:
+        contains_any: [rotten, rotted, beam, decay, timber, wood, upkeep, neglect, condition]
+    is: {min: 1}

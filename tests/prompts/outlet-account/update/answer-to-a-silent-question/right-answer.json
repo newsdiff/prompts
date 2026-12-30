@@ -1,0 +1,23 @@
+{
+  "answers": [
+    {
+      "question": "q2",
+      "answer": "b",
+      "other_answer": "",
+      "voice": "attributed",
+      "attributed_to": "Lukyna Pereshchebna, head of the port",
+      "earlier_answer": "",
+      "quote_article": "a2",
+      "quote_bounds": {
+        "first_words": "Начальниця порту Лукина Перещебна",
+        "last_words": "попередили про згаслий маяк."
+      },
+      "english": "The head of the port, Lukyna Pereshchebna, said that not one ship was warned that night that the lighthouse was dark.",
+      "articles": [
+        "a2"
+      ]
+    }
+  ],
+  "positions": [],
+  "repeated": []
+}

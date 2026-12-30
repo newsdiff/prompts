@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "misfiled",
+      "reason": "A reader of the first side believes the keeper left the sluice open; a reader of the other knows that nobody has shown it.",
+      "rejected_sides": []
+    }
+  ]
+}

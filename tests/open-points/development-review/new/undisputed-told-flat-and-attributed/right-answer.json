@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "same_slant",
+      "reason": "Both sides say that a pipe burst, and nobody disputes it.",
+      "rejected_sides": []
+    }
+  ]
+}

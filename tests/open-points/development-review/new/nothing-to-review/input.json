@@ -1,0 +1,17 @@
+{
+  "title": "Library reopens at Tillowmere",
+  "summary": "The library of Tillowmere reopened on 2 June after a month of painting.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Tillowmere Gazetteer",
+      "country_code": "XA"
+    },
+    {
+      "id": 8,
+      "name": "Mere Road Post",
+      "country_code": "XA"
+    }
+  ],
+  "differences": []
+}

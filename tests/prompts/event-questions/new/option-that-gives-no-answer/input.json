@@ -1,0 +1,40 @@
+{
+  "title": "Harbour painting in the Quillhaven museum called a forgery",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Quillhaven Morning Bell",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "The Tidewater Page",
+      "country_code": "XA"
+    },
+    {
+      "id": 3,
+      "name": "Norrin Gazette",
+      "country_code": "XB"
+    }
+  ],
+  "articles": [
+    {
+      "outlet": 1,
+      "published": "2031-09-01T08:00:00Z",
+      "headline_english": "Museum's prized harbour painting is a forgery",
+      "gist": "The harbour painting in the Quillhaven museum is a forgery, painted a century after the artist's death, the article says."
+    },
+    {
+      "outlet": 2,
+      "published": "2031-09-01T12:00:00Z",
+      "headline_english": "Painting is genuine, museum's own test shows",
+      "gist": "The painting is genuine: a test of its canvas gives the artist's own years. The article calls the charge of forgery a rival dealer's trick."
+    },
+    {
+      "outlet": 3,
+      "published": "2031-09-01T18:00:00Z",
+      "headline_english": "Quarrel over a painting in Quillhaven",
+      "gist": "The article reports that some call the painting a forgery and others genuine. It takes no side and gives no view of its own."
+    }
+  ]
+}

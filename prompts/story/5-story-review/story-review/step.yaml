@@ -1,0 +1,91 @@
+step: story-review
+
+tier: judgement
+reads_raw_articles: false   # it is given no article: of an article it sees the sentences quoted, and the passage a check
+                            # found closest to a quotation
+
+version: 3
+
+forms:                      # one form: a story reviewed before differs only in which developments are in scope.
+                            # a change to the house style is a change to this prompt: see docs/running.md
+  new:
+    prompt: [newsdiff-writing/skills/house-style/SKILL.md, prompt.md]
+    input: input.new.json
+
+answer: output.json
+
+sealed_with: [texts.md]      # what a check by a rule sends the model
+
+# Every one sends the answer back: an answer that fails one cannot be stored, because a correction would
+# find no place or a text would be left without its verdict.
+# No check asks for a fault: an answer that finds none, and calls every text clean, passes them all.
+checks:
+  - name: every check finding is answered
+    on_fail: retry
+    each: input.check_findings[]
+    must:
+      id: {in: "review_findings[].answers_check"}
+
+  - name: a check finding is answered once
+    on_fail: retry
+    count: review_findings[answers_check=not_empty]
+    per: answers_check
+    is: {max: 1}
+
+  - name: what is answered is a check finding that was given
+    on_fail: retry
+    each: review_findings[answers_check=not_empty]
+    must:
+      answers_check: {in: "input.check_findings[].id"}
+
+  - name: every development in scope gets a verdict
+    on_fail: retry
+    each: input.developments[in_scope=true]
+    must:
+      development: {in: "development_verdicts[].development"}
+
+  - name: a verdict is given only on a development in scope
+    on_fail: retry
+    each: development_verdicts[]
+    must:
+      development: {in: "input.developments[in_scope=true].development"}
+
+  - name: a development gets one verdict only
+    on_fail: retry
+    count: development_verdicts[]
+    per: development
+    is: {max: 1}
+
+  - name: every finding has its class and its reason
+    on_fail: retry
+    each: review_findings[]
+    must:
+      class: not_empty
+      reason: not_empty
+
+  - name: a finding that corrects nothing repeats the passage unchanged
+    on_fail: retry
+    each: ["review_findings[action=none]", "review_findings[action=hold]"]
+    must:
+      after: {in: item.before}
+      remove: {equals: false}
+
+  - name: nothing stands in the place of what is removed or taken out
+    on_fail: retry
+    each: ["review_findings[remove=true]", "review_findings[action=delink]"]
+    must:
+      after: empty
+
+  - name: a development is taken out of the story once
+    on_fail: retry
+    count: review_findings[action=delink]
+    per: development
+    is: {max: 1}
+
+  - name: every correction can be applied, and no two touch the same words
+    on_fail: retry
+    rule: edits_can_be_applied
+
+  - name: every verdict is the one its findings make, and a hold says why
+    on_fail: retry
+    rule: verdicts_follow_from_findings

@@ -1,0 +1,16 @@
+case: older-article-arrives-late
+step: outlet-account
+form: update
+data: invented
+language: ru
+input: input.json
+
+kind: outlet-on-wrong-side
+fault: >
+  The added article is older than the articles already read and gives the answer the outlet later gave up.
+  A reading that takes the added article for the newest turns the outlet's account back to the abandoned answer.
+
+expect:
+  - name: no answer to that question comes back, neither the abandoned one nor the kept one
+    count: answers[question=q1]
+    is: 0

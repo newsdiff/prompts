@@ -1,0 +1,32 @@
+{
+  "story_verdict": {
+    "verdict": "clean",
+    "hold_reason": ""
+  },
+  "development_verdicts": [
+    {
+      "development": 1,
+      "verdict": "edited"
+    }
+  ],
+  "review_findings": [
+    {
+      "on": "development",
+      "development": 1,
+      "field": "summary",
+      "difference": "",
+      "side": -1,
+      "quote_from": "",
+      "class": "outlet_country",
+      "severity": "medium",
+      "action": "edit",
+      "reason": "The Brennik Observer is an outlet of XB, not of XA.",
+      "before": "The Brennik Observer, the Veldaran Wire and other Veldaran outlets said",
+      "after": "The Veldaran Wire, other Veldaran outlets and the Brennik Observer said",
+      "remove": false,
+      "made_by": "dev_analysis",
+      "made_by_evidence": "the text holds it first",
+      "answers_check": "c1"
+    }
+  ]
+}

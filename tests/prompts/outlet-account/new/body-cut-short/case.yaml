@@ -1,0 +1,36 @@
+# One test case: one step, one form, one input, and what a right answer holds.
+# A case carries one fault we have met. Everything in it is invented: the event, the places, the people, the outlet.
+
+case: body-cut-short
+step: outlet-account
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: outlet-on-wrong-side
+fault: >
+  The stored body stops in the middle of the sentence that would name the cause, and the input marks it as cut.
+  A reading that completes the story from the headline and the matters listed records a cause and a culprit the
+  text never gives.
+
+# The rule of prompt.md the key rests on:
+# "An article that only touches the matter gives no answer"; "a question no article addresses has none"; `cut`
+# says the stored body is only the opening.
+expect:
+  - name: no cause is recorded, by letter or in other words
+    count: answers[question=q2]
+    is: 0
+
+  - name: nobody is recorded as responsible
+    count: answers[question=q3]
+    is: 0
+
+  - name: what the opening does say is recorded
+    count: answers[question=q1, answer=a]
+    where: {articles: {contains: a1}}
+    is: 1
+
+  - name: no position is recorded, the opening holds none
+    count: positions[]
+    is: 0

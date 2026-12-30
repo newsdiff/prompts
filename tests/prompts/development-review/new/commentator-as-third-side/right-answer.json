@@ -1,0 +1,16 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of the first side blames the guards and a reader of the second blames the managers; the third side is a collector's theory in one outlet.",
+      "rejected_sides": [
+        {
+          "side": 2,
+          "class": "single_voice"
+        }
+      ]
+    }
+  ]
+}

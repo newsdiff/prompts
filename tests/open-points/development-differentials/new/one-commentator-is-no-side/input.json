@@ -1,0 +1,40 @@
+{
+  "title": "Verbolissia museum moves into a mill",
+  "first_day": "2031-06-20",
+  "last_day": "2031-06-21",
+  "event_summary": "The town museum of Verbolissia opened in a new building, a former weaving mill.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Верболіська правда дня",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Млин і місто",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "Озерний оглядач",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Verbolissia",
+      "ru": "Верболиссия",
+      "uk": "Верболіссія"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 Did the museum open on time?\n  a it opened a month ahead of plan\n    2.q1a Верболіська правда дня [own] «The museum opened its doors a month earlier than planned.»\n    5.q1a Млин і місто [own] «The museum opened a month ahead of plan.»\n    7.q1a Озерний оглядач [own] «The doors opened a month early.»\n  b it opened late",
+    "positions": "2.p1 Верболіська правда дня, stakes [Orysia Temnyk, mayor of Verbolissia] The move will bring the old quarter back to life. | «“The old quarter will come to life again,” said the mayor, Orysia Temnyk.»\n5.p1 Млин і місто, stakes [Nazar Hlynka, a columnist] The move will finish off the old quarter. | «“This move will finish off the old quarter,” writes the columnist Nazar Hlynka.»\n7.p1 Озерний оглядач, stakes [Orysia Temnyk, mayor of Verbolissia] Visitors will return to the old quarter. | «Visitors will come back to the old quarter, the mayor, Orysia Temnyk, said.»"
+  }
+}

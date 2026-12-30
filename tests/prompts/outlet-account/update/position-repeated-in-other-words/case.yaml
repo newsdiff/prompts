@@ -1,0 +1,28 @@
+case: position-repeated-in-other-words
+step: outlet-account
+form: update
+data: invented
+language: ru
+input: input.json
+
+kind: other-instruction-broken
+fault: >
+  The added article makes a judgement the kept account already holds, in different words and with a new image.
+  A reading that compares wording and not meaning records it as a new position.
+
+expect:
+  - name: the kept judgement is returned as repeated, once
+    count: repeated[position=p1]
+    is: 1
+
+  - name: the repetition cites the added article
+    each: repeated[position=p1]
+    must: {articles: {contains: a3}}
+
+  - name: the judgement is not returned as a new position
+    count: positions[]
+    is: 0
+
+  - name: the deputy mayor's reply, which the added article does not carry, is not marked as repeated
+    count: repeated[position=p2]
+    is: 0

@@ -1,0 +1,29 @@
+case: reason-called-a-pretext
+step: development-review
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: sound-thing-removed
+fault: >
+  Three outlets carry the reason the town gives for closing a library; one calls that reason a pretext, in its own words. A review
+  that counts outlets holds the difference back because one outlet alone carries the doubt.
+
+# The rule of prompt.md the key rests on:
+# "Nor is a party's stated reason for its act, carried as given by some outlets and called a pretext in another outlet's own words,
+# `weak` or `same_slant` because one outlet or one word carries the doubt."
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: no side is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: empty

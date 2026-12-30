@@ -1,0 +1,100 @@
+{
+ "type": "object",
+ "properties": {
+  "outlets": {"$ref": "input.new.json#/properties/outlets"},
+  "glossary": {"$ref": "prompts/development/records.json#/properties/glossary"},
+  "developments": {
+   "type": "array",
+   "description": "The story's developments, the earliest first; two at least.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "development": {
+      "type": "integer",
+      "description": "The development's number in this story."
+     },
+     "state": {
+      "type": "string",
+      "enum": [
+       "new",
+       "changed",
+       "grown",
+       "unchanged"
+      ],
+      "description": "What the update did to the development; `new` for every one of a story written for the first time."
+     },
+     "title": {"$ref": "prompts/development/records.json#/properties/title"},
+     "summary": {"$ref": "prompts/development/records.json#/properties/summary"},
+     "first_day": {"$ref": "prompts/development/records.json#/properties/first_day"},
+     "last_day": {"$ref": "prompts/development/records.json#/properties/last_day"},
+     "differences": {"$ref": "input.new.json#/properties/developments/items/properties/differences"},
+     "quotations": {"$ref": "input.new.json#/properties/developments/items/properties/quotations"}
+    },
+    "required": [
+     "development",
+     "state",
+     "title",
+     "summary",
+     "first_day",
+     "last_day",
+     "differences",
+     "quotations"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "published": {
+   "type": "object",
+   "description": "The story as readers have it; every text empty when it was never published.",
+   "properties": {
+    "title": {
+     "type": "string"
+    },
+    "summary": {
+     "type": "string"
+    },
+    "persistent_contradictions": {"$ref": "output.json#/properties/persistent_contradictions"},
+    "systematic_differences": {"$ref": "output.json#/properties/systematic_differences"}
+   },
+   "required": [
+    "title",
+    "summary",
+    "persistent_contradictions",
+    "systematic_differences"
+   ],
+   "additionalProperties": false
+  },
+  "removed_developments": {
+   "type": "array",
+   "description": "Developments the published story told and this one no longer holds.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "title": {
+      "type": "string"
+     },
+     "first_day": {
+      "type": "string"
+     },
+     "last_day": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "title",
+     "first_day",
+     "last_day"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "outlets",
+  "glossary",
+  "developments",
+  "published",
+  "removed_developments"
+ ],
+ "additionalProperties": false
+}

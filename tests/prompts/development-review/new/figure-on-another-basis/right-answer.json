@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "compatible_claims",
+      "reason": "Forty houses and sixty-five buildings with barns and sheds are two counts of two things.",
+      "rejected_sides": []
+    }
+  ]
+}

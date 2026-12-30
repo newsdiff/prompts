@@ -1,0 +1,33 @@
+{
+  "summary": "The judges stopped the rowing race on the Greywater halfway.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Why did the judges stop the race?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "fog had come down on the river"
+        },
+        {
+          "letter": "b",
+          "text": "their favourite had fallen behind"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "What was the reason for the judges' decision?",
+      "options": [
+        {
+          "letter": "a",
+          "text": "the fog"
+        },
+        {
+          "letter": "b",
+          "text": "the wish to help a favourite"
+        }
+      ]
+    }
+  ]
+}

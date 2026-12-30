@@ -1,0 +1,30 @@
+case: two-moments-called-a-contradiction
+step: story-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+# Tests: a difference that was manufactured: it goes.
+kind: sound-thing-removed
+fault: >
+  Two counts taken on two days are set against each other as if both could not be true. The difference beside it is real.
+
+# The rule of prompt.md the key rests on:
+# `entry_not_a_difference`: "a `contradictions` difference whose two claims are both true because they speak of different things: … another moment".
+expect:
+  - name: the difference that is none is withdrawn
+    count: "review_findings[field=differential, difference=d1, side=-1, remove=true]"
+    is: 1
+
+  - name: the real one beside it stays
+    count: "review_findings[action=edit, difference=d2]"
+    is: 0
+
+  - name: nothing else is corrected
+    count: "review_findings[action=edit]"
+    is: 1
+
+  - name: nothing is held
+    count: "review_findings[action=hold]"
+    is: 0

@@ -1,0 +1,47 @@
+{
+  "title": "Burst water main in Ternokhvyl",
+  "first_day": "2031-03-11",
+  "last_day": "2031-03-12",
+  "event_summary": "A water main burst in Ternokhvyl and the lower streets lost their water.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Тернохвильський вісник",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Нижня брама",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Орсенська хвиля",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 11,
+      "name": "Ранок Орсени",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Ternokhvyl",
+      "ru": "Тернохвыль",
+      "uk": "Тернохвиль"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 How many were left without water?\n  a 340 households\n    2.q1a Тернохвильський вісник [own] «The burst left 340 households on the lower streets without water.»\n    5.q1a Нижня брама [own] «340 households were left without water.»\n  b about 1,100 people\n    8.q1b Орсенська хвиля [own] «About 1,100 people were left without water.»\n    11.q1b Ранок Орсени [own] «About 1,100 people, who live in the 340 households of the lower streets, had no water.»\nq2 Why did the main burst?\n  a an old pipe cracked in the frost\n    2.q2a Тернохвильський вісник [own] «The pipe, laid half a century ago, cracked in the frost.»\n    5.q2a Нижня брама [own] «An old pipe did not survive the frost.»\n    8.q2a Орсенська хвиля [own] «An old pipe cracked in the frost.»\n    11.q2a Ранок Орсени [own] «The cause was frost and an old pipe.»\n  b an excavator struck it",
+    "positions": ""
+  }
+}

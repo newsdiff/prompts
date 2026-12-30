@@ -1,0 +1,83 @@
+{
+  "event_questions": {
+    "summary": "A sluice gate on the Marrowby canal opened during the night and flooded the fields at Hessock Reach. How it came to open, and whether the farmers were warned, is in question.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Why did the gate open?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "its motor failed"
+          },
+          {
+            "letter": "b",
+            "text": "a member of staff opened it by mistake"
+          },
+          {
+            "letter": "c",
+            "text": "someone opened it on purpose"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Were the farmers warned before the water reached the fields?",
+        "options": [
+          {
+            "letter": "a",
+            "text": "they were warned"
+          },
+          {
+            "letter": "b",
+            "text": "they were not warned"
+          }
+        ]
+      }
+    ]
+  },
+  "outlet": {
+    "id": 2,
+    "name": "The Marrowby Lantern",
+    "country_code": "XA"
+  },
+  "account": {
+    "answers": [
+      {
+        "question": "q1",
+        "answer": "a",
+        "other_answer": "",
+        "voice": "own",
+        "attributed_to": "",
+        "earlier_answer": "",
+        "articles": [
+          "a1",
+          "a2"
+        ],
+        "time": "2031-04-09T16:30:00Z"
+      },
+      {
+        "question": "q2",
+        "answer": "b",
+        "other_answer": "",
+        "voice": "attributed",
+        "attributed_to": "Edda Corvill, chair of the Hessock growers' association",
+        "earlier_answer": "",
+        "articles": [
+          "a2"
+        ],
+        "time": "2031-04-09T16:30:00Z"
+      }
+    ],
+    "positions": []
+  },
+  "articles": [
+    {
+      "ref": "a3",
+      "published": "2031-04-14T07:00:00Z",
+      "headline": "Wrong gate number typed in on night of Hessock Reach flood",
+      "cut": false,
+      "body": "The sluice gate that flooded the fields at Hessock Reach last week was opened by mistake. The duty operator in the Marrowby canal control room meant to raise gate 14, which feeds an empty holding basin, and typed in the number of gate 41 instead.\n\nThe motor did not fail, as this newspaper first reported. It was tested on Friday and Saturday and worked normally each time. The gate rose because it had been told to, and it stayed open for three hours and ten minutes until the morning shift noticed the level in the canal falling.\n\nThe control system asks for a gate number and a height, and carries out the order as soon as both have been entered. The two gates are nine kilometres apart.\n\nPumping at Hessock Reach is expected to continue until the end of the month. Two of the six flooded fields had been drained by Sunday evening, and the lane to the upper farms has reopened to tractors. The canal itself is back at its usual level, and barge traffic resumed on Saturday at noon."
+    }
+  ]
+}

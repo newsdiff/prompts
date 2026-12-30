@@ -1,0 +1,59 @@
+{
+  "title": "Ferry strikes the pier at Verbokut",
+  "summary": "The evening ferry struck the pier at Verbokut. Eleven passengers were bruised and the crossing is closed.",
+  "outlets": [
+    {
+      "id": 3,
+      "name": "Вербокутський вісник",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Правий берег щодня",
+      "country_code": "XA"
+    },
+    {
+      "id": 9,
+      "name": "Обрії Сельнича",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Blame for the collision",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The ferry company is to blame: it sent the boat out knowing the rudder was damaged",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "3.q1a",
+              "outlet": 3,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Винна поромна компанія: вона випустила судно, знаючи, що стерно пошкоджене.",
+              "english": "The ferry company is to blame: it sent the boat out knowing the rudder was damaged."
+            }
+          ]
+        },
+        {
+          "claim": "The captain is to blame: the wheel was left unattended",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "6.q1b",
+              "outlet": 6,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Винен капітан, який залишив штурвал без нагляду.",
+              "english": "The captain is to blame, who left the wheel unattended."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

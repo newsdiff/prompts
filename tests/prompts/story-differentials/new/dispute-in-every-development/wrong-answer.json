@@ -1,0 +1,128 @@
+{
+  "title": "Merrowland closes the strait to Estvar ships after a terminal explosion",
+  "turns": [
+    "An explosion wrecks the ammonia terminal at Harrowmere",
+    "Merrowland empties the streets around the harbor",
+    "Merrowland closes the strait to Estvar ships, and no talks have been announced"
+  ],
+  "summary": "The strait between Merrowland and Estvar is closed to Estvar ships in a dispute over who or what blew up a terminal. The explosion wrecked the ammonia terminal at Harrowmere on 3 May 2031. As gas went on escaping from the ruins, Merrowland moved people out of the streets around the harbor. It then closed the strait over a drone attack that Estvar denies, and no talks have been announced.",
+  "persistent_contradictions": [],
+  "systematic_differences": [
+    {
+      "aspect": "The cause of the explosion",
+      "sides": [
+        {
+          "claim": "A drone launched from the Estvar shore hit the terminal",
+          "developments": [
+            1,
+            2,
+            3
+          ],
+          "articles": [
+            {
+              "development": 1,
+              "article": "1.a1"
+            },
+            {
+              "development": 1,
+              "article": "2.a1"
+            },
+            {
+              "development": 1,
+              "article": "2.a2"
+            },
+            {
+              "development": 2,
+              "article": "1.a2"
+            },
+            {
+              "development": 2,
+              "article": "2.a3"
+            },
+            {
+              "development": 3,
+              "article": "1.a3"
+            },
+            {
+              "development": 3,
+              "article": "1.a4"
+            },
+            {
+              "development": 3,
+              "article": "2.a4"
+            }
+          ],
+          "quote_from": []
+        },
+        {
+          "claim": "The terminal's own loading line failed",
+          "developments": [
+            1,
+            2,
+            3
+          ],
+          "articles": [
+            {
+              "development": 1,
+              "article": "4.a1"
+            },
+            {
+              "development": 1,
+              "article": "5.a1"
+            },
+            {
+              "development": 2,
+              "article": "4.a2"
+            },
+            {
+              "development": 2,
+              "article": "4.a3"
+            },
+            {
+              "development": 2,
+              "article": "5.a2"
+            },
+            {
+              "development": 3,
+              "article": "4.a4"
+            },
+            {
+              "development": 3,
+              "article": "5.a3"
+            }
+          ],
+          "quote_from": [
+            {
+              "development": 1,
+              "statement": "4.q1b"
+            }
+          ]
+        }
+      ],
+      "pinned": false
+    }
+  ],
+  "development_pins": [
+    {
+      "development": 1,
+      "difference": "d1"
+    }
+  ],
+  "pins_withheld": [],
+  "changes": {
+    "title": "",
+    "summary": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "differences": {
+      "kept": 0,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    "doubts": []
+  }
+}

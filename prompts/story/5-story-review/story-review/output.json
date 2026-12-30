@@ -1,0 +1,166 @@
+{
+ "type": "object",
+ "properties": {
+  "story_verdict": {
+   "type": "object",
+   "properties": {
+    "verdict": {
+     "type": "string",
+     "enum": [
+      "clean",
+      "edited",
+      "hold"
+     ]
+    },
+    "hold_reason": {
+     "type": "string",
+     "description": "What is wrong and what it would take to repair; empty when the story is not held."
+    }
+   },
+   "required": [
+    "verdict",
+    "hold_reason"
+   ],
+   "additionalProperties": false
+  },
+  "development_verdicts": {
+   "type": "array",
+   "description": "One for each development in scope.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "development": {
+      "type": "integer"
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "clean",
+       "edited",
+       "hold"
+      ]
+     }
+    },
+    "required": [
+     "development",
+     "verdict"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "review_findings": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "on": {
+      "type": "string",
+      "enum": [
+       "story",
+       "development"
+      ]
+     },
+     "development": {
+      "type": "integer",
+      "description": "The development's number; 0 on the story, but for a quotation: the development it comes from."
+     },
+     "field": {
+      "type": "string",
+      "enum": [
+       "title",
+       "summary",
+       "differential",
+       "membership"
+      ]
+     },
+     "difference": {
+      "type": "string",
+      "description": "The difference corrected; else empty."
+     },
+     "side": {
+      "type": "integer",
+      "description": "The side's place in the difference, counted from 0; -1 when no side is meant."
+     },
+     "quote_from": {
+      "type": "string",
+      "description": "The statement of the quotation corrected; else empty."
+     },
+     "class": {
+      "type": "string",
+      "description": "One of the classes the prompt describes."
+     },
+     "severity": {
+      "type": "string",
+      "enum": [
+       "high",
+       "medium",
+       "low"
+      ]
+     },
+     "action": {
+      "type": "string",
+      "enum": [
+       "edit",
+       "delink",
+       "none",
+       "hold"
+      ]
+     },
+     "reason": {
+      "type": "string",
+      "description": "One sentence: what is wrong, and what in the input shows it."
+     },
+     "before": {
+      "type": "string",
+      "description": "The passage as it stands."
+     },
+     "after": {
+      "type": "string",
+      "description": "The passage as corrected; empty when something is removed."
+     },
+     "remove": {
+      "type": "boolean",
+      "description": "True when a quotation, a side or a whole difference is removed."
+     },
+     "made_by": {
+      "type": "string",
+      "description": "The stage that made the fault."
+     },
+     "made_by_evidence": {
+      "type": "string",
+      "description": "One clause: what shows it."
+     },
+     "answers_check": {
+      "type": "string",
+      "description": "The check finding this one answers; else empty."
+     }
+    },
+    "required": [
+     "on",
+     "development",
+     "field",
+     "difference",
+     "side",
+     "quote_from",
+     "class",
+     "severity",
+     "action",
+     "reason",
+     "before",
+     "after",
+     "remove",
+     "made_by",
+     "made_by_evidence",
+     "answers_check"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "story_verdict",
+  "development_verdicts",
+  "review_findings"
+ ],
+ "additionalProperties": false
+}
