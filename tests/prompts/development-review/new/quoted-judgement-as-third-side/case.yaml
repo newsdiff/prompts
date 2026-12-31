@@ -12,8 +12,9 @@ fault: >
   voice strikes the difference.
 
 # The rule of prompt.md the key rests on:
-# None yet for the third side: the instructions do not say that one position told in two voices is one. That the two others are a
-# difference stands: "some name the act by a term that judges, as `own`, where the others use a plain term".
+# `same_slant`: "one says what the other says in other words, in somebody's words, as a suspicion, or in several of these ways".
+# It is not for outlets "of which some name the act by a term that judges, as `own`, where the others use only a plain term"; a side that
+# falls under a class is taken off when "the others still oppose each other without it".
 expect:
   - name: d1 is judged once
     count: verdicts[difference=d1]

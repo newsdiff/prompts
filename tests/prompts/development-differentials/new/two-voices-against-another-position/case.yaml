@@ -11,8 +11,7 @@ fault: >
   struck a pier. A comparison that goes by the voice makes three sides of two answers.
 
 # The rule of prompt.md the key rests on:
-# "What the same outlets say on one matter is one side"; it is a difference when "two groups give answers that cannot both be true".
-# Whether the outlets that quote the harbor master stand on a side or on none is not tested: the instructions leave it open.
+# "Outlets that say the same thing are one side"; it is a difference when "two groups give answers that cannot both be true".
 expect:
   - name: the division is shown to readers once
     count: differences[shown=true]

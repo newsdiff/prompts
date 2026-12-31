@@ -11,8 +11,7 @@ fault: >
   of them disputes an accident. A comparison that waits for a doubt or a denial reports that the outlets do not differ.
 
 # The rule of prompt.md the key rests on:
-# It is a difference when a reader of one group "would come away believing something different … about what happened"; one group
-# gives the cause as a fact and the other says that it is not known.
+# It is a difference when "one group states as `own` what another says is not established".
 expect:
   - name: the cause of the fire is the one difference shown
     count: differences[shown=true]

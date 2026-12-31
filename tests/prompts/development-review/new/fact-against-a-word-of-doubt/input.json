@@ -1,0 +1,80 @@
+{
+  "title": "Two paintings gone from Aldmoor Hall",
+  "summary": "Two paintings disappeared from Aldmoor Hall, and a porter was detained.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Aldmoor Advertiser",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "The Hall Street Paper",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Quarrin Daily Sheet",
+      "country_code": "XB"
+    },
+    {
+      "id": 9,
+      "name": "The Quarrin Watch",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Disappearance of the paintings",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The porter took the paintings",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The porter carried the two paintings out through the kitchen.",
+              "english": ""
+            },
+            {
+              "name": "4.q1a",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The hall's own porter took the paintings.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The porter is suspected of taking the paintings",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "6.q1a",
+              "outlet": 6,
+              "voice": "attributed",
+              "attributed_to": "the police",
+              "quote": "The porter allegedly took both paintings, police said.",
+              "english": ""
+            },
+            {
+              "name": "9.q1o",
+              "outlet": 9,
+              "voice": "attributed",
+              "attributed_to": "the police",
+              "quote": "The porter is suspected of taking the paintings, according to the police.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

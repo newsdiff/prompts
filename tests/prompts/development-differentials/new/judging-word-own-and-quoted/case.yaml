@@ -11,8 +11,8 @@ fault: >
   residents' committee. No outlet leaves its reader with plain words alone. A comparison that goes by the voice reports a difference.
 
 # The rule of prompt.md the key rests on:
-# None yet. The instructions say the opposite of what is wanted: "one group states as `own` what another attributes or doubts" is
-# a difference. The key holds once they say that one position told in two voices is none.
+# It is no difference when "the groups say the same thing: in other words, one as `own` and the other in somebody's words, or one with
+# a word of doubt added".
 expect:
   - name: no difference is reported
     count: differences[]

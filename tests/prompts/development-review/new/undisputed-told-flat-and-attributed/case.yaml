@@ -11,8 +11,7 @@ fault: >
   A review that goes by the voice alone finds a difference.
 
 # The rule of prompt.md the key rests on:
-# The one the waiting change brings: a claim no party disputes, in neutral words, is one claim, told flat or as someone's words. Until
-# then the instructions say that such a pair "is never `weak` for that reason when it bears on what happened or who is responsible".
+# `same_slant`: "one says what the other says in other words, in somebody's words, as a suspicion, or in several of these ways".
 expect:
   - name: d1 is judged once
     count: verdicts[difference=d1]

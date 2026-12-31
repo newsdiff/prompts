@@ -11,8 +11,8 @@ fault: >
   opposed answer leaves the reader without the difference.
 
 # The rule of prompt.md the key rests on:
-# It is a difference when a reader of one group "would come away believing something different … about … who is responsible"; "a new
-# difference, of the kinds above, that cites a changed statement".
+# It is a difference when "one group states as `own` what another says is not established"; "a new difference, of the kinds above, that
+# cites a changed statement".
 expect:
   - name: one difference is added and shown
     count: differences[shown=true, revises=empty]

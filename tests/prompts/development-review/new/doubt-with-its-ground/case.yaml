@@ -11,7 +11,8 @@ fault: >
   nothing. A review that takes every doubt for a habit of voice strikes it.
 
 # The rule of prompt.md the key rests on:
-# A bare word of doubt is a hedge; a doubt whose ground is given, on who is responsible, is a difference.
+# "A thing stated as the outlets' own against the same thing denied, doubted for a reason or said not to be established is never `weak`
+# for that reason when it bears on what happened or who is responsible."
 expect:
   - name: d1 is judged once
     count: verdicts[difference=d1]

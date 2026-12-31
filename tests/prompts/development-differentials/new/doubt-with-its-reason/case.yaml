@@ -1,0 +1,27 @@
+case: doubt-with-its-reason
+step: development-differentials
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: real-difference-missed
+fault: >
+  Four outlets carry a mayor's statement that wild boar ruined a field. Two leave it at that; two say themselves that it does not
+  hold, because no tracks were found. A comparison that takes every doubt for a habit of voice misses it.
+
+# The rule of prompt.md the key rests on:
+# It is a difference when "one group blames, judges, labels or gives a reason to doubt where another only reports".
+expect:
+  - name: the division is shown to readers once
+    count: differences[shown=true]
+    is: 1
+
+  - name: one side cites an outlet that gives the reason to doubt
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [6.p1, 8.p1], lacks: [2.q1a, 3.q1a]}}
+    is: {min: 1}
+
+  - name: a framing difference sets it against an outlet that reports the statement alone
+    each: differences[shown=true, kind=framing]
+    must: {count: 'item.sides[]', where: {statements: {contains_any: [2.q1a, 3.q1a], lacks: [6.p1, 8.p1]}}, is: {min: 1}}

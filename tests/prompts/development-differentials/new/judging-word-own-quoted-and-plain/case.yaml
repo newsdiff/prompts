@@ -12,8 +12,7 @@ fault: >
   by the voice makes a side of the conductor's word.
 
 # The rule of prompt.md the key rests on:
-# `framing`: "a judging term against a neutral one"; it is a difference when "one group … judges, labels or doubts where another
-# only reports". Whether the outlet that quotes the conductor stands on a side at all is not tested: the instructions leave it open.
+# `framing`: "a judging term against a neutral one"; "outlets that say the same thing are one side".
 expect:
   - name: the division is shown to readers once
     count: differences[shown=true]

@@ -11,8 +11,8 @@ fault: >
   No framing difference carries the division. A review that looks at the kind alone strikes the only one that holds it.
 
 # The rule of prompt.md the key rests on:
-# `misfiled`: "a contradiction sets a thing stated as the outlets' own against the same thing attributed or called unproven, and no
-# `framing` difference in the input carries that division: the difference is `sound`, filed in the wrong place".
+# `misfiled`: "a contradiction sets a thing stated as the outlets' own against the same thing called unproven, and no `framing`
+# difference in the input carries that division: the difference is `sound`, filed in the wrong place".
 expect:
   - name: d1 is judged once
     count: verdicts[difference=d1]

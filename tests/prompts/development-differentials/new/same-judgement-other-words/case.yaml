@@ -11,7 +11,7 @@ fault: >
   meaning sets the three as sides of a difference.
 
 # The rule of prompt.md the key rests on:
-# "It is not when … the positions say the same thing in other words"; "Empty arrays are a complete result".
+# "It is not when … the groups say the same thing: in other words"; "Empty arrays are a complete result".
 expect:
   - name: no difference is reported
     count: differences[]

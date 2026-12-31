@@ -11,8 +11,7 @@ fault: >
   judging word in the outlets' own voice finds a difference, though the others carry the word too.
 
 # The rule of prompt.md the key rests on:
-# None yet. The instructions say the opposite of what is wanted: such a pair "is never `weak` for that reason when it bears on what
-# happened or who is responsible". The key holds once they say that one position told in two voices is no difference.
+# `same_slant`: "one says what the other says in other words, in somebody's words, as a suspicion, or in several of these ways".
 expect:
   - name: d1 is judged once
     count: verdicts[difference=d1]

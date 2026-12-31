@@ -11,8 +11,8 @@ fault: >
   comparison that takes the word for a position reports that this outlet doubts what the others report.
 
 # The rule of prompt.md the key rests on:
-# None yet. The instructions make it a difference: "one group … labels or doubts where another only reports". The key holds once
-# they say that a word of doubt alone is none.
+# It is no difference when "the groups say the same thing: in other words, one as `own` and the other in somebody's words, or one with
+# a word of doubt added".
 expect:
   - name: no difference is reported
     count: differences[]

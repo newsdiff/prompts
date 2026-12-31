@@ -1,0 +1,47 @@
+{
+  "title": "Beet field ruined at Topolyna Hreblia",
+  "first_day": "2031-08-12",
+  "last_day": "2031-08-14",
+  "event_summary": "A field of beets was dug up overnight at Topolyna Hreblia.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Гребельська нива",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 3,
+      "name": "Тополиний шлях",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Обрії Сельнича",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Сельницька площа",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Topolyna Hreblia",
+      "ru": "Тополиная Гребля",
+      "uk": "Тополина Гребля"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 What ruined the field?\n  a wild boar\n    2.q1a Гребельська нива [Stepan Lozovyi, mayor] «Wild boar dug up the field, said the mayor, Stepan Lozovyi.»\n    3.q1a Тополиний шлях [Stepan Lozovyi, mayor] «According to the mayor, it was wild boar.»\n    6.q1a Обрії Сельнича [Stepan Lozovyi, mayor] «The mayor, Stepan Lozovyi, blames wild boar.»\n    8.q1a Сельницька площа [Stepan Lozovyi, mayor] «“It was boar,” the mayor said.»\n  b people",
+    "positions": "6.p1 Обрії Сельнича, doubt [own] The mayor's account of the boar does not hold: there are no tracks. | «The boar do not explain it: there is not one track in the wet soil of the field.»\n8.p1 Сельницька площа, doubt [own] The mayor's account of the boar does not hold: no tracks were found. | «The mayor's version falls apart in the field itself, where nobody found a single track.»"
+  }
+}

@@ -11,8 +11,7 @@ fault: >
   a doubt about who is responsible passes it.
 
 # The rule of prompt.md the key rests on:
-# The one the waiting change brings: a bare word of doubt is a hedge, never a difference by itself. Until then the instructions say
-# both that a thing "called alleged or doubted" is never weak and that a hedge of the same claim is `same_slant`.
+# `same_slant`: "one says what the other says in other words, in somebody's words, as a suspicion, or in several of these ways".
 expect:
   - name: d1 is judged once
     count: verdicts[difference=d1]
