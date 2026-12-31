@@ -30,7 +30,6 @@
         "difference": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/difference"},
         "kind": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/kind"},
         "aspect": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/aspect"},
-        "note": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/note"},
         "sides": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/sides"},
         "pinned": {
          "type": "boolean",
@@ -41,7 +40,6 @@
         "difference",
         "kind",
         "aspect",
-        "note",
         "sides",
         "pinned"
        ],

@@ -56,7 +56,6 @@
           "difference": "d1",
           "kind": "contradictions",
           "aspect": "",
-          "note": "",
           "sides": [
             {
               "claim": "The tanker was in the waters of Merrowland when it was stopped",
@@ -118,7 +117,6 @@
           "difference": "d1",
           "kind": "contradictions",
           "aspect": "",
-          "note": "",
           "sides": [
             {
               "claim": "The tanker was in the waters of Merrowland when it was stopped",
@@ -167,31 +165,7 @@
       "summary": "The Estvar tanker Corrin Vale tore loose in a storm on 14 July 2031, broke in two on the rocks of Cape Tarrick and spilled most of its fuel oil. The ship had been held in harbor by Merrowland since 8 July. Boats took the whole crew off in time. Oil covers the beaches for thirty kilometers, and the town of Tarrick has closed its water intake. Merrowland has called in cleaning ships from its other ports, and Estvar has offered two of its own.",
       "first_day": "2031-07-14",
       "last_day": "2031-07-15",
-      "differences": [
-        {
-          "difference": "d1",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest never hears that the harbor was unprepared.",
-          "sides": [
-            {
-              "claim": "The harbor had only one line to hold the ship",
-              "statements": [
-                "3.p2"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                3
-              ],
-              "articles": [
-                "3.a4"
-              ]
-            }
-          ],
-          "pinned": false
-        }
-      ],
+      "differences": [],
       "quotations": []
     }
   ],
