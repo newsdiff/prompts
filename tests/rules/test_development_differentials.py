@@ -1,7 +1,7 @@
 """The fixed rules of workflow 2, the development differentials. Every outlet, person and place is invented.
 
 One development runs through the tests: a fire destroyed two silos at Port Callis. Three differences are kept of it, on
-the cause, on how the port is judged, and on a warning that only one outlet reports."""
+the cause, on how the port is judged, and on whether it had been warned."""
 import pytest
 from load import Rules
 from records import BULLETIN, COURIER, difference, side
@@ -12,8 +12,8 @@ CAUSE = difference("d1", "contradictions", side("An electrical fault started it"
                    side("The silos were set alight", "3.q1b", quote="3.q1b"))
 PORT = difference("d2", "framing", side("The alarm came late", "1.q3a", "3.q3a"),
                   side("The port ignored warnings", "2.p1", quote="2.p1"), aspect="How the port is judged")
-WARNING = difference("d3", "exclusives", side("The port had been warned", "2.p1", quote="2.p1"),
-                     note="Only one outlet reports warnings.")
+WARNING = difference("d3", "framing", side("The port had been warned", "2.p1", quote="2.p1"),
+                     side("Nobody saw the fire coming", "3.p1"), aspect="The warnings")
 SUMMARY = "On 4 March a fire destroyed two silos."
 
 
@@ -22,9 +22,9 @@ def written(side):
     return {field: side[field] for field in ("claim", "statements", "own_voice", "quote_from")}
 
 
-def found(kind, *sides, revises="", aspect="", note="", shown=True):
+def found(kind, *sides, revises="", aspect="", shown=True):
     """A difference in the model's answer; `revises` names the kept one that it rewords."""
-    return {"revises": revises, "kind": kind, "aspect": aspect, "note": note, "shown": shown,
+    return {"revises": revises, "kind": kind, "aspect": aspect, "shown": shown,
             "sides": [written(side) for side in sides]}
 
 
@@ -76,7 +76,7 @@ def test_a_later_comparison_is_given_what_changed_and_the_differences_so_far():
     assert comparison_of(CAUSE, new=["3.q1o"], gone=["3.q1b"]) == {"form": "update", "input": {
         **ALWAYS_GIVEN, "ledger": {"answers": "(the answers that changed)", "positions": ""},
         "changed": {"new": ["3.q1o"], "changed": [], "gone": ["3.q1b"]}, "summary": SUMMARY,
-        "differences": [{"difference": "d1", "kind": "contradictions", "aspect": "", "note": "", "shown": True,
+        "differences": [{"difference": "d1", "kind": "contradictions", "aspect": "", "shown": True,
                          "sides": [written(side) for side in CAUSE["sides"]]}]}}
 
 
@@ -134,13 +134,13 @@ def no_statement(side, difference, name):
 def test_a_side_can_rest_on_every_kind_of_line():
     """An answer the outlet picked, an answer in other words and a position: the ledger prints all three."""
     assert faults_of_sides(found("contradictions", side("Faulty wiring", "1.q1a"), side("Dust exploded", "2.q1o")),
-                           found("exclusives", side("The port had been warned", "2.p1"))) == []
+                           found("framing", side("The port had been warned", "2.p1"), side("Faulty wiring", "1.q1a"))) == []
 
 
 def test_a_side_cannot_rest_on_a_statement_the_ledger_does_not_name():
     """1.q1b is an answer the Courier has replaced: the ledger mentions it and does not name it. 2.p2 nobody gave."""
     assert faults_of_sides(found("contradictions", side("Faulty wiring", "1.q1a"), side("It was arson", "1.q1b")),
-                           found("exclusives", side("The port had been warned", "2.p2"))) == [
+                           found("framing", side("The port had been warned", "2.p2"), side("Faulty wiring", "1.q1a"))) == [
         no_statement(side=1, difference=0, name="1.q1b"), no_statement(side=0, difference=1, name="2.p2")]
 
 
@@ -203,7 +203,7 @@ def waiting(difference):
 def as_found(id, found):
     """A difference of the model's answer as it is stored: it waits for the review, which also fills its sides."""
     return difference(id, found["kind"], *({**side, "outlets": [], "articles": []} for side in found["sides"]),
-                      aspect=found["aspect"], note=found["note"], shown=found["shown"], verdict="", reason="")
+                      aspect=found["aspect"], shown=found["shown"], verdict="", reason="")
 
 
 def test_a_comparison_rewords_withdraws_and_adds():
@@ -221,12 +221,12 @@ def test_a_first_comparison_writes_the_summary_and_number_one():
     """Every date in the new text is turned day first, but not inside a quotation."""
     assert after_comparison(
         [], found("framing", side("Warned on March 2: “the March 2 letter”", "2.p1"), side("No warning", "1.p1"),
-                  aspect="The warning of March 2", note="Known since March 3."),
+                  aspect="The warning of March 2"),
         summary="On March 4, 2031 a fire destroyed two silos.", flags=["sparse_content"], next_difference=1,
         kept_summary="",
     ) == {"differences": [as_found("d1", found(
               "framing", side("Warned on 2 March: “the March 2 letter”", "2.p1"), side("No warning", "1.p1"),
-              aspect="The warning of 2 March", note="Known since 3 March."))],
+              aspect="The warning of 2 March"))],
           "next_difference": 2, "summary": "On 4 March 2031 a fire destroyed two silos.",
           "quality_flags": ["sparse_content"]}
 
@@ -257,7 +257,7 @@ def test_a_difference_held_back_by_hand_stays_held_back_when_it_is_reworded():
 def test_rewording_a_difference_that_is_not_there_stops_the_run():
     """Such an answer cannot be trusted, and nothing of it is stored."""
     with pytest.raises(KeyError, match="'d9'"):
-        after_comparison([WARNING], found("exclusives", side("It was warned", "2.p1"), revises="d9"))
+        after_comparison([WARNING], found("framing", *WARNING["sides"], revises="d9"))
 
 
 # --- the outlets no longer say what a difference rests on ------------------------------------------------------------
@@ -274,18 +274,6 @@ def test_a_difference_that_loses_a_statement_but_no_side_keeps_its_verdict():
 def test_a_difference_between_outlets_goes_when_one_side_is_left(kind):
     """There is nothing left to set against it."""
     assert after_comparison([{**CAUSE, "kind": kind}], speakers=["1.q1a"], gone=["3.q1b"])["differences"] == []
-
-
-def test_what_one_outlet_alone_reports_stands_on_one_statement():
-    """Its one side rested on two statements and one is gone: a reader is shown what was judged, and the verdict
-    stays."""
-    warned = side("The port had been warned", "2.p1", "2.p2", quote="2.p1")
-    assert after_comparison([{**WARNING, "sides": [warned]}], own=["2.p1"], gone=["2.p2"])["differences"] == [WARNING]
-
-
-def test_what_one_outlet_alone_reported_goes_with_its_last_statement():
-    """The outlet no longer says it."""
-    assert after_comparison([WARNING], gone=["2.p1"])["differences"] == []
 
 
 def test_a_side_is_no_longer_the_outlets_own_account_when_only_speakers_say_it():

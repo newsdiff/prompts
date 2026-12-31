@@ -8,11 +8,11 @@ input: input.json
 kind: false-difference
 fault: >
   Two outlets carry the forecast of one expert who has no part in the event, two do not. A comparison that counts outlets and not voices
-  reports the forecast as something the others leave out.
+  sets the forecast against the plain report of the others.
 
 # The rule of prompt.md the key rests on:
-# None yet: "a judgement makes a side when the outlet … carries it from an actor in the event or an established expert". The key holds once
-# the text says that a voice from outside the event makes neither a side nor an exclusive.
+# "A matter that only some outlets carry, however grave, is not a difference by that alone: there is a second side only where other
+# outlets report on the same matter." No other outlet speaks of what the line costs.
 expect:
   - name: no difference is reported
     count: differences[]

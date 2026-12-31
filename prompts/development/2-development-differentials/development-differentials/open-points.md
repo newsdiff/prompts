@@ -1,12 +1,11 @@
 # The development-differentials step: what is open
 
-The pack, in [`tests/prompts/development-differentials/`](../../../../tests/prompts/development-differentials), holds 29 cases, 21 of a first comparison and 8 of an update. Eleven cases wait in [`tests/open-points/development-differentials/`](../../../../tests/open-points/development-differentials), each for the change it tests. Two of them, `new/omission-with-both-sides` and `new/trifle-left-out`, use a kind of difference, `omissions`, that the shape of the answer does not have. A change of the [step](README.md) is named by its number under "Still to change" below.
+The pack, in [`tests/prompts/development-differentials/`](../../../../tests/prompts/development-differentials), holds 32 cases, 24 of a first comparison and 8 of an update. Nine cases wait in [`tests/open-points/development-differentials/`](../../../../tests/open-points/development-differentials), each for the change it tests. One of them, `new/omission-with-both-sides`, uses a kind of difference, `omissions`, that the shape of the answer does not have. A change of the [step](README.md) is named by its number under "Still to change" below.
 
 ## To be decided
 
 | # | Open | What stands now |
 |---|---|---|
-| 1 | A reply left out: "a `framing` difference whose sides are …" in one place, "as a `framing` difference or as an exclusive" in another | the key takes either, and refuses a contradiction. Change 12 gives it one place |
 | 2 | Whether a comparison that keeps a difference off the page (`shown` false) has reported one | where a line of the "It is not when" column names the fault, the key allows no difference at all. For one commentator's view the instructions say both, and the case waits: point 13 |
 | 3 | When the summary is written again on an update: "when `event_summary` has changed", and no input says whether it has. The questions and their summary are written once, at the first reading, so it never has. Nor is it said which of the two summaries stands where they differ; change 13 | [`update/summary-corrected-by-hand`](../../../../tests/open-points/development-differentials/update/summary-corrected-by-hand) waits for it. Not tested in the cases that change nothing |
 | 4 | Whether single sentences of real articles fall under the rule on raw article text. `reads_raw_articles` is `false` | set by the meaning "the step is given articles" |
@@ -15,7 +14,7 @@ The pack, in [`tests/prompts/development-differentials/`](../../../../tests/prom
 | 12 | Is a difference rewritten when a statement that already stands on one of its sides has changed and gives the same answer? It is revised "when a changed statement belongs on one of its sides or leaves it untrue as written": the statement does belong on that side, and nothing on it has become untrue | not rewritten: "A difference stands as written unless a changed statement gives a reason to touch it", and the side would be written again in the same words. `update/one-more-source-changes-nothing` rests on it |
 | 13 | Is a side that rests on one commentator's view, carried by one outlet, no side at all, or a side of a difference that is kept and not shown? "One commentator's view, carried by one outlet, is no side" gives no difference; "`false`: anything less: a side that rests on a commentator's view" gives one with `shown` `false` | [`new/one-commentator-is-no-side`](../../../../tests/open-points/development-differentials/new/one-commentator-is-no-side) waits for it. Its key allows a difference that is not shown. Two wordings that would decide it stand [below](#one-commentators-view) |
 
-**What is settled.** An omission (change 12) has the shape every difference has: two `sides`, who carries the matter and who leaves it out, and the `note`. `aspect` is filled on a framing difference only and `note` on an exclusive only; where one is not used it stays empty.
+**What is settled.** An omission (change 12) has the shape every difference has: two `sides`, who carries the matter and who leaves it out. `aspect` is filled on a framing difference only.
 
 ## What the vocabulary cannot say
 
@@ -41,7 +40,7 @@ What stands here cannot be said in the rows of a check or a key. A check of an a
 
 ## Known issues
 
-- The step writes more differences than are there. The pack's cases are built on the ways it does so: one judgement in other words, a figure on another basis, a dispute that every outlet carries, the silence of an outlet whose articles were cut. One commentator's view, a further way, is in a waiting case (point 13).
+- The step writes more differences than are there. The pack's cases are built on the ways it does so: one judgement in other words, a figure on another basis, a dispute that every outlet carries, the silence of an outlet whose articles were cut, a matter that only some outlets carry. One commentator's view, a further way, is in a waiting case (point 13).
 - On an update, a correction an editor made in the published summary is lost where the questions' summary still says otherwise: the waiting case [`update/summary-corrected-by-hand`](../../../../tests/open-points/development-differentials/update/summary-corrected-by-hand) (point 3).
 - The sentence that closes each statement in the ledger is new to this step. The instructions let it quote a position's sentence only.
 - **Few sides carry a quoted sentence.** In trial runs on real developments a shown side carries one on 3 of 127 and on 4 of 120 sides under two of the three line-ups, and on 22 of 39 under the third. The sentences exist: nearly every statement carries a usable one, found in its article, and the model leaves `quote_from` empty.
@@ -49,9 +48,6 @@ What stands here cannot be said in the rows of a check or a key. A check of an a
   - The third quotes freely and partly against the instructions: more than half of its quotations name an answer.
 - **Two prompts disagree on what can be quoted.** This [`prompt.md`](prompt.md) says only a position has words to quote; the example of the answer in the [`prompt.md` of `story-differentials`](../../../story/4-story-differentials/story-differentials/prompt.md) quotes an answer, `9.q2b` (point 10).
 - **A side quotes a position it does not list (point 11).** On real stories one line-up, with its model's thinking switched off, had 4 answers refused on one development, all for this: the position belonged to an outlet on the side, and the side's `statements` did not hold it. The two other line-ups had no answer refused.
-- An exclusive with two sides came once, from the same line-up, and was sent back. The text says plainly that an exclusive has one.
-
-- **"Left with" and "left without".** This prompt and its `output.json` call the `note` of an exclusive the understanding the other outlets' reader is left *with*; the text of `development-review` calls the same field what that reader is left *without*. A note written by the one is read by the other; change 14.
 
 ## Still to change
 
@@ -75,12 +71,11 @@ Change 8 is made, and of change 9 the bare word of doubt: with version 8, one po
 9. A label for a party is no difference; a standing name that judges the event is one.
 10. Whether reported words place an outlet. Version 8 settles one case: an outlet that carries a position in somebody's words stands on the side of those that state it. It leaves open whether such words alone put an outlet on a side against another position, and whether one speaker's words in one outlet and another's in another make a difference. How they are relayed is studied first, then a sentence is written.
 11. The view of a commentator or an expert from outside the event makes no side. The waiting case [`new/one-commentator-is-no-side`](../../../../tests/open-points/development-differentials/new/one-commentator-is-no-side) is one of its cases; a narrower wording stands [below](#one-commentators-view).
-12. What only some outlets carry becomes the omission, with both its sides: who carries the matter and who leaves it out.
+12. The omission is reported, with both its sides: who carries a matter and who leaves it out.
 
-Found later. Neither waits for the changes above, and each is made alone like them:
+Found later. It does not wait for the changes above, and is made alone like them:
 
 13. An update is no longer given the questions' summary, and the words "or when `event_summary` has changed" go: that summary never changes, and where an editor has corrected the published one it brings the old fact back. The waiting case [`update/summary-corrected-by-hand`](../../../../tests/open-points/development-differentials/update/summary-corrected-by-hand) is its case. Another wording for the same end stands [below](#which-summary-stands-on-an-update).
-14. The `note` of an exclusive is described in the same words here and in `development-review`.
 
 ### Which summary stands on an update
 

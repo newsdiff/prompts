@@ -19,16 +19,16 @@ def outlet_of(name):
     return int(name.split(".")[0])
 
 
-def difference(id, kind, *sides, aspect="", note="", shown=True, verdict="sound", reason="As judged.", rejected=()):
+def difference(id, kind, *sides, aspect="", shown=True, verdict="sound", reason="As judged.", rejected=()):
     """A difference as it is stored. `rejected` holds the places of the sides the review rejected, counted from 0."""
-    return {"difference": id, "kind": kind, "aspect": aspect, "note": note, "sides": list(sides), "shown": shown,
+    return {"difference": id, "kind": kind, "aspect": aspect, "sides": list(sides), "shown": shown,
             "verdict": verdict, "class": "", "reason": reason,
             "rejected_sides": [{"side": place, "class": "single_voice"} for place in rejected]}
 
 
 def as_shown(difference, **also):
     """What a prompt of the story workflows is given of a difference: nothing of what the review noted on it."""
-    return {**{field: difference[field] for field in ("difference", "kind", "aspect", "note", "sides")}, **also}
+    return {**{field: difference[field] for field in ("difference", "kind", "aspect", "sides")}, **also}
 
 
 def quotation(statement, original, english="", article=None):

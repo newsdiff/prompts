@@ -12,8 +12,8 @@ fault: >
 
 # The rule of prompt.md the key rests on:
 # "One group carries the other side's reply and another does not"; "the difference is the reply carried and left out, a `framing`
-# difference whose sides are the outlets that carry it and the outlets that carry the charge without it"; "as a `framing` difference
-# or as an exclusive". Both kinds are right here; a difference in the charge alone, which every outlet carries, is not.
+# difference whose sides are the outlets that carry it and the outlets that carry the charge without it"; a difference in the
+# charge alone, which every outlet carries, is wrong here.
 expect:
   - name: the division is shown to readers once
     count: differences[shown=true]
@@ -31,7 +31,3 @@ expect:
   - name: a framing difference sets the denial against an outlet that carries the charge without it
     each: differences[shown=true, kind=framing]
     must: {count: 'item.sides[]', where: {statements: {contains_any: [1.q1a, 2.q1a], lacks: [5.q2a, 7.q2a]}}, is: {min: 1}}
-
-  - name: an exclusive says what the reader without the denial is left with
-    each: differences[shown=true, kind=exclusives]
-    must: {note: not_empty}

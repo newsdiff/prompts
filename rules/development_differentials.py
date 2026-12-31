@@ -35,7 +35,7 @@ def comparison_input(title, first_day, last_day, event_questions, outlets_counte
     return {"form": "update", "input": {
         **given, "ledger": ledger["update_texts"], "changed": only(ledger, "new", "changed", "gone"),
         "summary": summary,
-        "differences": [{**only(d, "difference", "kind", "aspect", "note", "shown"),
+        "differences": [{**only(d, "difference", "kind", "aspect", "shown"),
                          "sides": [only(s, "claim", "statements", "own_voice", "quote_from") for s in d["sides"]]}
                         for d in differences]}}
 
@@ -87,7 +87,7 @@ def lay_comparison_over_kept_differences(comparison, ledger, differences, decide
             entry = {"difference": f"d{next_difference}"}
             differences.append(entry)
             next_difference += 1
-        entry.update({"kind": new["kind"], "aspect": day_first(new["aspect"]), "note": day_first(new["note"]),
+        entry.update({"kind": new["kind"], "aspect": day_first(new["aspect"]),
                       "sides": [{**side, "claim": day_first(side["claim"]), "outlets": [], "articles": []}
                                 for side in new["sides"]],
                       "shown": new["shown"] and entry["difference"] not in held_back,
@@ -97,7 +97,7 @@ def lay_comparison_over_kept_differences(comparison, ledger, differences, decide
         if d["difference"] in kept and d["difference"] not in revised:
             withdraw_lost_voices(d, ledger)
         drop_what_is_gone(d, ledger["gone"])
-    return {"differences": [d for d in differences if has_its_sides(d)], "next_difference": next_difference,
+    return {"differences": [d for d in differences if len(d["sides"]) >= 2], "next_difference": next_difference,
             "summary": day_first(comparison["summary"].strip()) or summary,
             "quality_flags": comparison["quality_flags"] or quality_flags}
 
@@ -133,8 +133,3 @@ def judge_again(difference):
     """A shown difference loses its verdict; one that is held back keeps it, with its reason."""
     if difference["shown"]:
         difference.update({"verdict": "", "class": "", "reason": "", "rejected_sides": []})
-
-
-def has_its_sides(difference):
-    """A contradiction and a framing difference need two sides, an exclusive one."""
-    return len(difference["sides"]) >= (2 if difference["kind"] in ("contradictions", "framing") else 1)

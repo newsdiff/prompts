@@ -19,17 +19,12 @@
       "type": "string",
       "enum": [
        "contradictions",
-       "framing",
-       "exclusives"
+       "framing"
       ]
      },
      "aspect": {
       "type": "string",
       "description": "The matter the sides differ on, on a framing difference; otherwise empty."
-     },
-     "note": {
-      "type": "string",
-      "description": "What the other outlets' reader is left with, on an exclusive; otherwise empty."
      },
      "shown": {
       "type": "boolean",
@@ -37,7 +32,7 @@
      },
      "sides": {
       "type": "array",
-      "description": "Two for a contradiction, two or more for a framing difference, one for an exclusive.",
+      "description": "Two for a contradiction, two or more for a framing difference.",
       "items": {
        "type": "object",
        "properties": {
@@ -75,7 +70,6 @@
      "revises",
      "kind",
      "aspect",
-     "note",
      "shown",
      "sides"
     ],

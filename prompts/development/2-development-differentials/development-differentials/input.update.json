@@ -77,7 +77,6 @@
      "difference": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/difference"},
      "kind": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/kind"},
      "aspect": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/aspect"},
-     "note": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/note"},
      "shown": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/shown"},
      "sides": {
       "type": "array",
@@ -88,7 +87,6 @@
      "difference",
      "kind",
      "aspect",
-     "note",
      "shown",
      "sides"
     ],

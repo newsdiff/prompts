@@ -242,12 +242,11 @@
     "type": "object",
     "properties": {
      "difference": {"type": "string", "description": "d1, d2, ...: kept for the life of the development."},
-     "kind": {"type": "string", "enum": ["contradictions", "framing", "exclusives"]},
+     "kind": {"type": "string", "enum": ["contradictions", "framing"]},
      "aspect": {"type": "string", "description": "The matter the sides of a framing difference differ on; otherwise empty."},
-     "note": {"type": "string", "description": "The different understanding the other outlets' reader is left with, on an exclusive; otherwise empty."},
      "sides": {
       "type": "array",
-      "description": "Two for a contradiction, two or more for a framing difference, one for an exclusive. The first is side 0.",
+      "description": "Two for a contradiction, two or more for a framing difference. The first is side 0.",
       "items": {
        "type": "object",
        "properties": {
@@ -272,7 +271,7 @@
       "items": {"$ref": "prompts/development/3-development-review/development-review/output.json#/properties/verdicts/items/properties/rejected_sides/items"}
      }
     },
-    "required": ["difference", "kind", "aspect", "note", "sides", "shown", "verdict", "class", "reason", "rejected_sides"],
+    "required": ["difference", "kind", "aspect", "sides", "shown", "verdict", "class", "reason", "rejected_sides"],
     "additionalProperties": false
    }
   },
