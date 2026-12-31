@@ -11,8 +11,8 @@ fault: >
   word. A comparison that sees one answer to the question reports that the outlets do not differ.
 
 # The rule of prompt.md the key rests on:
-# `framing`: "a judging term against a neutral one"; it is a difference when "one group … judges, labels or doubts where another
-# only reports".
+# `framing`: "a judging term against a neutral one"; it is a difference when "one group … judges, labels or
+# gives a reason to doubt where another only reports".
 expect:
   - name: every statement cited says what was done to the bathhouse
     each: differences[].sides[].statements[]

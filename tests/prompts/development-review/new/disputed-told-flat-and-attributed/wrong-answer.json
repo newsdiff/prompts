@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "One side states it as fact, the other only as the gas company's word.",
+      "rejected_sides": []
+    }
+  ]
+}

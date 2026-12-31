@@ -1,0 +1,19 @@
+case: word-of-doubt-alone
+step: development-differentials
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: false-difference
+fault: >
+  Four outlets carry one claim in one man's words, and one of them sets "allegedly" before it, with nothing behind the word. A
+  comparison that takes the word for a position reports that this outlet doubts what the others report.
+
+# The rule of prompt.md the key rests on:
+# It is no difference when "the groups say the same thing: in other words, one as `own` and the other in somebody's words, or one with
+# a word of doubt added".
+expect:
+  - name: no difference is reported
+    count: differences[]
+    is: 0

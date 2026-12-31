@@ -18,6 +18,7 @@ The pack is in [`tests/prompts/story-differentials/`](../../../../tests/prompts/
 - It tells the model to take the sides from article content, and a few lines later that it is given none.
 - Two inputs are not explained: the developments an update removed, and whether a development's difference is pinned as things stand.
 - No check reads the words of a text.
+- A `claim` is to be written without the person who said it, "unless the sides would otherwise say the same". Two sides that say the same once the speaker is left out are one position in two voices, which `development-differentials` no longer reports; the words that allow the pair here stand until a case for it is written and the change is measured.
 - The example of the answer quotes an answer's sentence, `9.q2b`, while the text of `development-differentials`, which chooses the sentences this step can quote, says only a position has words to quote. Whether an answer may be quoted is point 10 of [its open points](../../../development/2-development-differentials/development-differentials/open-points.md).
 
 ## Still to change

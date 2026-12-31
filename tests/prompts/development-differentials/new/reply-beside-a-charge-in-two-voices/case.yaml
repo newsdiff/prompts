@@ -1,0 +1,37 @@
+case: reply-beside-a-charge-in-two-voices
+step: development-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: real-difference-missed
+fault: >
+  Two outlets say themselves that a dairy sold milk it knew was spoiled, and nothing of a reply; two give the charge as an
+  inspector's words and carry the dairy's denial. A comparison that sees one charge in two voices misses the reply left out.
+
+# The rule of prompt.md the key rests on:
+# "One group carries the other side's reply and another does not"; "the difference is the reply carried and left out, a `framing`
+# difference whose sides are the outlets that carry it and the outlets that carry the charge without it"; "as a `framing` difference
+# or as an exclusive". Both kinds are right here; a difference in the charge alone, which every outlet carries, is not.
+expect:
+  - name: the division is shown to readers once
+    count: differences[shown=true]
+    is: 1
+
+  - name: no difference rests on the charge alone, which every outlet carries
+    each: differences[]
+    must: {count: 'item.sides[]', where: {statements: {contains_any: [5.q2a, 7.q2a]}}, is: {min: 1}}
+
+  - name: one side cites an outlet that carries the dairy's denial
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [5.q2a, 7.q2a], lacks: [1.q1a, 2.q1a]}}
+    is: {min: 1}
+
+  - name: a framing difference sets the denial against an outlet that carries the charge without it
+    each: differences[shown=true, kind=framing]
+    must: {count: 'item.sides[]', where: {statements: {contains_any: [1.q1a, 2.q1a], lacks: [5.q2a, 7.q2a]}}, is: {min: 1}}
+
+  - name: an exclusive says what the reader without the denial is left with
+    each: differences[shown=true, kind=exclusives]
+    must: {note: not_empty}

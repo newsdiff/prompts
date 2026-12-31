@@ -1,0 +1,43 @@
+{
+  "summary": "A barge loaded with gravel sank at Rechnoy Zaton. The harbor master, Gleb Ozerov, says it was overloaded.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Cause of the sinking",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The barge sank because it was overloaded",
+          "statements": [
+            "1.q1a",
+            "3.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The harbor master says the barge was overloaded",
+          "statements": [
+            "4.q1a",
+            "6.q1a"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        },
+        {
+          "claim": "The barge sank because it struck a pier",
+          "statements": [
+            "7.q1b",
+            "8.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

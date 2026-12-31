@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of one side learns of a purge, a reader of another only that the conductor calls it one.",
+      "rejected_sides": []
+    }
+  ]
+}

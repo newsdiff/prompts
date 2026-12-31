@@ -1,0 +1,61 @@
+{
+  "title": "Nine musicians dismissed in Ozeryansk",
+  "first_day": "2031-10-07",
+  "last_day": "2031-10-09",
+  "event_summary": "The theater in Ozeryansk dismissed nine musicians of its orchestra.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Озерянская хроника",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 2,
+      "name": "Театральный проезд",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "Набережная",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Северный листок Тавры",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "Таврский день",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Утро Тавры",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Ozeryansk",
+      "ru": "Озерянск",
+      "uk": "Озерянськ"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 What did the theater do?\n  a it dismissed nine musicians\n    1.q1a Озерянская хроника [own] «Nine musicians were dismissed in one day.»\n    2.q1a Театральный проезд [own] «The theater dismissed nine members of its orchestra.»\n    4.q1a Набережная [own] «The theater dismissed nine musicians on Tuesday.»\n    5.q1a Северный листок Тавры [own] «Nine musicians have been dismissed from the theater's orchestra.»\n    7.q1a Таврский день [own] «The theater in Ozeryansk ended the contracts of nine musicians.»\n    9.q1a Утро Тавры [own] «Nine members of the orchestra were let go.»\n  b it closed the orchestra",
+    "positions": "1.p1 Озерянская хроника, label [own] The dismissals are a purge. | «The purge of the orchestra took one day.»\n2.p1 Театральный проезд, label [own] The dismissals are a purge. | «What the theater has carried out is a purge.»\n4.p1 Набережная, label [Lev Astrov, conductor of the orchestra] The dismissals are a purge. | «The conductor, Lev Astrov, spoke of a purge.»"
+  }
+}

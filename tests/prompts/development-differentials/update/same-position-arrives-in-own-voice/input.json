@@ -1,0 +1,57 @@
+{
+  "title": "School roof at Kryvyi Yar left unrepaired",
+  "first_day": "2031-02-11",
+  "last_day": "2031-02-14",
+  "event_summary": "The roof of the school at Kryvyi Yar leaked although money for its repair had been paid out.",
+  "outlets": [
+    {
+      "id": 2,
+      "name": "Яружний листок",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 3,
+      "name": "Шкільна гора",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Обрії Сельнича",
+      "country_code": "XB",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Сельницька площа",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Kryvyi Yar",
+      "ru": "Кривой Яр",
+      "uk": "Кривий Яр"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 What became of the money for the repair?\n  a the builder kept it and did no work\n    2.q1a Яружний листок [own] «The builder kept the money and never touched the roof.»\n    3.q1a Шкільна гора [own] «The money stayed with the builder, and no work was done.»\n    6.q1a Обрії Сельнича [Olena Hrud, auditor] «The builder kept the money and did no work, said the auditor, Olena Hrud.»\n    8.q1a Сельницька площа [Olena Hrud, auditor] «According to the auditor, the builder took the money and left the roof as it was.»\n  b it was spent on another repair",
+    "positions": ""
+  },
+  "changed": {
+    "new": [
+      "2.q1a",
+      "3.q1a"
+    ],
+    "changed": [],
+    "gone": []
+  },
+  "differences": [],
+  "summary": "The roof of the school at Kryvyi Yar leaked on 11 February although money for its repair had been paid out. An auditor said the builder had kept the money and done no work."
+}

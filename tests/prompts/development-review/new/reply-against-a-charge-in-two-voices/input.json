@@ -1,0 +1,80 @@
+{
+  "title": "Spoiled milk sold at Harrowmere",
+  "summary": "Spoiled milk was sold in the shops of Harrowmere. A food inspector says the dairy knew.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Gazette",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "The Creamery Lane News",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Westmoor Dispatch",
+      "country_code": "XB"
+    },
+    {
+      "id": 7,
+      "name": "The Westmoor Kitchen",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Claim that the dairy knew of the spoiled milk",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The dairy denies that it knew the milk was spoiled",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "5.q2a",
+              "outlet": 5,
+              "voice": "attributed",
+              "attributed_to": "Petra Lund, owner of the dairy",
+              "quote": "“We learned of it from the shops,” said Petra Lund, who owns the dairy.",
+              "english": ""
+            },
+            {
+              "name": "7.q2a",
+              "outlet": 7,
+              "voice": "attributed",
+              "attributed_to": "Petra Lund, owner of the dairy",
+              "quote": "The owner, Petra Lund, denied that the dairy had known.",
+              "english": ""
+            }
+          ]
+        },
+        {
+          "claim": "The dairy knew the milk was spoiled and sold it",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "1.q1a",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "The dairy knew the milk was spoiled and sold it.",
+              "english": ""
+            },
+            {
+              "name": "2.q1a",
+              "outlet": 2,
+              "voice": "attributed",
+              "attributed_to": "Hollis Dray, food inspector",
+              "quote": "The dairy knew that the milk was spoiled, said Hollis Dray, the food inspector.",
+              "english": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

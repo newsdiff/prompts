@@ -3,7 +3,7 @@ step: development-review
 tier: judgement
 reads_raw_articles: false   # it is given no article, no headline: of an article it sees the one sentence each cited statement rests on
 
-version: 4
+version: 5
 
 forms:                      # one form: an update changes which differences are sent, never what is asked of them
   new:

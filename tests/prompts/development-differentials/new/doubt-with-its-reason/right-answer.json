@@ -1,0 +1,34 @@
+{
+  "summary": "A field of beets was dug up overnight at Topolyna Hreblia. The mayor, Stepan Lozovyi, said wild boar had done it.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "The mayor's account of the damage",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The boar do not explain the damage: no tracks were found in the field",
+          "statements": [
+            "6.p1",
+            "8.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "Wild boar dug up the field",
+          "statements": [
+            "2.q1a",
+            "3.q1a"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

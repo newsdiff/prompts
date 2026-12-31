@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "same_slant",
+      "reason": "Both sides point to the porter; the second adds only a word of doubt, and nobody says that it is not established.",
+      "rejected_sides": []
+    }
+  ]
+}

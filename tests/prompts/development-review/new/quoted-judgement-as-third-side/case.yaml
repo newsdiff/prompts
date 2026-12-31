@@ -1,0 +1,35 @@
+case: quoted-judgement-as-third-side
+step: development-review
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: fault-let-through
+fault: >
+  Two outlets call a dismissal a purge themselves, two report it in plain words, and a third side holds two that carry the same word
+  from the conductor. A review that goes by the voice leaves the third side standing; one that takes the word for the same in every
+  voice strikes the difference.
+
+# The rule of prompt.md the key rests on:
+# `same_slant`: "one says what the other says in other words, in somebody's words, as a suspicion, or in several of these ways".
+# It is not for outlets "of which some name the act by a term that judges, as `own`, where the others use only a plain term"; a side that
+# falls under a class is taken off when "the others still oppose each other without it".
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: one side is taken off
+    count: verdicts[difference=d1].rejected_sides[]
+    is: 1
+
+  - name: it is the one that quotes the conductor
+    each: verdicts[difference=d1].rejected_sides[]
+    must:
+      side: {equals: 1}

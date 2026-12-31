@@ -1,0 +1,34 @@
+{
+  "summary": "Forty cattle got out through an open gate at Thorn Hollow on 2 September and blocked the road for three hours.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "The open gate",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "A hiker opened the gate",
+          "statements": [
+            "1.q1a",
+            "3.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "It is not known who opened the gate",
+          "statements": [
+            "6.q1o",
+            "9.q1o"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

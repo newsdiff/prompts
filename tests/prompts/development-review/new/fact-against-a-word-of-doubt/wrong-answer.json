@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "One side states it as fact, the other calls it a suspicion.",
+      "rejected_sides": []
+    }
+  ]
+}

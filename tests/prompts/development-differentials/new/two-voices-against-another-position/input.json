@@ -1,0 +1,61 @@
+{
+  "title": "Barge sinks at Rechnoy Zaton",
+  "first_day": "2031-04-21",
+  "last_day": "2031-04-23",
+  "event_summary": "A barge loaded with gravel sank at Rechnoy Zaton.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Затонский вестник",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 3,
+      "name": "Причальная улица",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "Листок Верхнего Лада",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Вечерний Лад",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "Голос Залива",
+      "country_code": "XC",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "Залив сегодня",
+      "country_code": "XC",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Rechnoy Zaton",
+      "ru": "Речной Затон",
+      "uk": "Річковий Затон"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 What sank the barge?\n  a it was overloaded\n    1.q1a Затонский вестник [own] «The barge was overloaded and went down under its own load.»\n    3.q1a Причальная улица [own] «Too much gravel sank the barge.»\n    4.q1a Листок Верхнего Лада [Gleb Ozerov, harbor master] «The barge was overloaded, said the harbor master, Gleb Ozerov.»\n    6.q1a Вечерний Лад [Gleb Ozerov, harbor master] «According to the harbor master, the barge sank because it was overloaded.»\n  b it struck a pier\n    7.q1b Голос Залива [own] «The barge struck a pier and took on water.»\n    8.q1b Залив сегодня [own] «A blow against the pier tore the barge open.»",
+    "positions": ""
+  }
+}

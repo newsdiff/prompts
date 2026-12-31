@@ -1,0 +1,34 @@
+{
+  "summary": "The roof of the school at Kryvyi Yar leaked on 11 February although money for its repair had been paid out. An auditor said the builder had kept the money and done no work.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Money for the repair",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The builder kept the money and did no work",
+          "statements": [
+            "2.q1a",
+            "3.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "An auditor says the builder kept the money and did no work",
+          "statements": [
+            "6.q1a",
+            "8.q1a"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

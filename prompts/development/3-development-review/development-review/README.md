@@ -20,7 +20,7 @@ What a real difference is stands in this prompt and in [`development-differentia
 
 - A real difference is never struck because it is subtle, because one outlet alone holds a side, or because the outlets that disagree are of one country.
 - A dispute between the people in the news is not a difference between the outlets that report it to every reader alike.
-- One claim in two wordings, two counts of two things and two topics are not differences.
+- One claim in two wordings or two voices, two counts of two things and two topics are not differences.
 - Each difference is judged by itself, and each gets a verdict. No number of sound or wrong verdicts is wanted.
 - The reason names what in the sides shows the verdict.
 
@@ -34,3 +34,4 @@ Known issues, and what is still to change: [open-points.md](open-points.md).
 | 2 | The mark `unsure` is gone; a doubt still goes to the milder verdict | 25 of 25 (25–25 over the draws) |
 | 3 | Each side comes with its statements and their sentences, in place of the outlets that hold it | Default line-up: 24 of 24 (24–24 over the draws). Over ten draws `one-outlets-reading-of-the-event`, now a [waiting case](../../../../tests/open-points/development-review/new/one-outlets-reading-of-the-event), passed 8 (10 before) and `fact-against-suspicion-as-contradiction` 10 (10 before). Of the 89 first answers, 4 were sent back, all on the latter case (none before). Second line-up of `lineup.yaml`: 24 of 24 (24–24). Local line-up: 18 of 24 (16–19) |
 | 4 | The words of the text are those of the fields and pages | Default line-up: 24 of 24 (24–24 over the draws). The two other line-ups are not measured on this version |
+| 5 | Two sides that hold one position, parted by voice or by a word of doubt, are the same slant. A denial, a reason to doubt, or the statement that a thing is not established still opposes it | Default line-up: 32 of 32 (32–32 over the draws). The two other line-ups are not measured on this version |

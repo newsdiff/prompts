@@ -1,0 +1,41 @@
+{
+  "title": "Two paintings gone from Aldmoor Hall",
+  "first_day": "2031-03-05",
+  "last_day": "2031-03-07",
+  "event_summary": "Two paintings disappeared from Aldmoor Hall, and a porter was detained.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Aldmoor Advertiser",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "The Hall Street Paper",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Quarrin Daily Sheet",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "The Quarrin Watch",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 What became of the paintings?\n  a the porter took them\n    1.q1a Aldmoor Advertiser [own] «The porter carried the two paintings out through the kitchen.»\n    4.q1a The Hall Street Paper [own] «The hall's own porter took the paintings.»\n    6.q1a Quarrin Daily Sheet [the police] «The porter allegedly took both paintings, police said.»\n  b they were sold\n  other: 9.q1o The Quarrin Watch [the police] the porter is suspected of taking them | «The porter is suspected of taking the paintings, according to the police.»\nq2 Where is the porter now?\n  a in custody\n    1.q2a Aldmoor Advertiser [own] «The porter is in custody.»\n    4.q2a The Hall Street Paper [own] «He was detained the same evening.»\n    6.q2a Quarrin Daily Sheet [own] «Police are holding the porter.»\n    9.q2a The Quarrin Watch [own] «The porter has been detained.»\n  b at large",
+    "positions": ""
+  }
+}

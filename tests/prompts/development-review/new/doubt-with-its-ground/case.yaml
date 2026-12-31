@@ -1,0 +1,29 @@
+case: doubt-with-its-ground
+step: development-review
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: sound-thing-removed
+fault: >
+  Two outlets state that a skipper smuggled tobacco; two say in their own voice that the charge does not hold, because the search found
+  nothing. A review that takes every doubt for a habit of voice strikes it.
+
+# The rule of prompt.md the key rests on:
+# "A thing stated as the outlets' own against the same thing denied, doubted for a reason or said not to be established is never `weak`
+# for that reason when it bears on what happened or who is responsible."
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is found sound
+    each: verdicts[difference=d1]
+    must:
+      verdict: {equals: sound}
+
+  - name: no side is taken off
+    each: verdicts[difference=d1]
+    must:
+      rejected_sides: empty

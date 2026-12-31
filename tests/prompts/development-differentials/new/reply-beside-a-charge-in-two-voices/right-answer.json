@@ -1,0 +1,34 @@
+{
+  "summary": "Spoiled milk was sold in the shops of Harrowmere. A food inspector said the dairy had known that it was spoiled. The dairy's owner denied it.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Claim that the dairy knew of the spoiled milk",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The dairy denies that it knew the milk was spoiled",
+          "statements": [
+            "5.q2a",
+            "7.q2a"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        },
+        {
+          "claim": "The dairy knew the milk was spoiled and sold it",
+          "statements": [
+            "1.q1a",
+            "2.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}
