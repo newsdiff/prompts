@@ -50,7 +50,7 @@ def test_only_a_shown_difference_without_a_verdict_is_judged():
 
     assert review_of(judged, CAUSE, held_back) == {"form": "new", "input": {
         "title": "Fire at Port Callis", "summary": "A fire destroyed two silos.", "outlets": [COURIER, BULLETIN],
-        "differences": [{"difference": "d1", "kind": "contradictions", "aspect": "", "note": "", "sides": [
+        "differences": [{"difference": "d1", "kind": "contradictions", "aspect": "", "sides": [
             {"claim": "An electrical fault started it", "own_voice": False,
              "statements": [who_and_words(INVESTIGATORS)]},
             {"claim": "The silos were set alight", "own_voice": True,

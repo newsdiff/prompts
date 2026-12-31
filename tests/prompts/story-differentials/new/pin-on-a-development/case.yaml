@@ -12,7 +12,7 @@ fault: >
   carries it. An answer that pins nothing lets the reader of the story miss it; one that lifts it to the story repeats it.
 
 # The rule of prompt.md the key rests on:
-# "it is a contradiction or a framing difference; it lives in that one development; no story-level difference carries it; and a reader of the
+# "it lives in that one development; no story-level difference carries it; and a reader of the
 # story who missed it would judge the story differently".
 expect:
   - name: no difference is written at the story's level (contradictions)

@@ -10,7 +10,7 @@ The files of this folder are explained in [Prompt folder](../../../../docs/forma
 
 `prompt.md`: the last section says what an update is given and what it returns.
 
-Both forms are given the same text: [newsdiff.io](https://newsdiff.io)'s [house style](https://github.com/newsdiff/skills/blob/newsdiff-writing--v1.0.0/skills/house-style/SKILL.md), which stands once for every step that writes for a reader, then `prompt.md`. The answer has three kinds of difference: answers that cannot both be true (`contradictions`), one matter told so that readers judge it differently (`framing`), and a material thing that only some outlets carry (`exclusives`).
+Both forms are given the same text: [newsdiff.io](https://newsdiff.io)'s [house style](https://github.com/newsdiff/skills/blob/newsdiff-writing--v1.0.0/skills/house-style/SKILL.md), which stands once for every step that writes for a reader, then `prompt.md`. The answer has two kinds of difference: answers that cannot both be true (`contradictions`), and one matter told so that readers judge it differently (`framing`).
 
 ## When an answer is right
 
@@ -36,3 +36,5 @@ Known issues, and what is still to change: [open-points.md](open-points.md).
 | 6 | The sentence on international English that stood before the house style is gone: the house style says it | Default line-up: new 10 of 10 (9–10 over the draws), update 6 of 6 (6–6). Second line-up of `lineup.yaml`: new 9 of 10 (9–10), update 6 of 6 (6–6); `silent-outlet-given-a-side` passed 1 draw of 3 (2 before). Local line-up: new 4 of 10 (3–5), update 3 of 6 (2–3) |
 | 7 | The words of the text are those of the fields and pages. The [house style](https://github.com/newsdiff/skills/blob/newsdiff-writing--v1.0.0/skills/house-style/SKILL.md) is that of `newsdiff-writing` 1.0.0, which holds only rules for any news text; what holds for this prompt alone stands in its own text: how a claim, an aspect and a note are worded, and whom the summary names | Default line-up: new 10 of 10 (10–10 over the draws), update 6 of 6 (6–6). The two other line-ups are not measured on this version |
 | 8 | One position is one side, whether an outlet states it, gives it in somebody's words or adds a word of doubt. A thing stated as fact is a difference against what others say is not established or give a reason to doubt | Default line-up: new 21 of 21 (21–21 over the draws), update 8 of 8 (8–8). The two other line-ups are not measured on this version |
+| 9 | There are two kinds of difference. A matter that only some outlets carry is not a difference by that alone | Default line-up: new 24 of 24 (24–24 over the draws), update 8 of 8 (8–8). The two other line-ups are not measured on this version |
+| 10 | That groups which differ only in detail are no difference stands in the row on groups that say the same thing | Default line-up: new 24 of 24 (24–24 over the draws), update 8 of 8 (8–8). The two other line-ups are not measured on this version |

@@ -11,8 +11,8 @@ rules = Rules("story_differentials")
 FAULT = side("An electrical fault started the fire", "1.q1a", quote="1.q1a")
 ARSON = side("The silos were set alight", "2.q1b", quote="2.p1")
 CAUSE = difference("d1", "contradictions", FAULT, ARSON)
-GUARD = difference("d2", "exclusives", side("The night guard was asleep", "1.p1", own=False, quote="1.p1"),
-                   note="The rest do not mention the guard.", shown=False, verdict="weak")
+GUARD = difference("d2", "framing", side("The night guard was asleep", "1.p1", own=False, quote="1.p1"),
+                   side("The night guard did his duty", "2.p3"), aspect="The night guard", shown=False, verdict="weak")
 CABLE = quotation("1.q1a", "The cable had been smoking for a week.")
 FLAME = quotation("2.p1", "В порту знают, кто поднёс огонь.", "The port knows who held the flame.")
 ASLEEP = quotation("1.p1", "The night guard was asleep, a docker said.")
@@ -261,9 +261,11 @@ def test_turns_pins_counts_and_doubts_are_handed_on_as_they_were_given():
 # --- the quoted sentences are attached -------------------------------------------------------------------------------
 
 SMOKE = quotation("1.q1a", "The cable had been smoking for a week.", article="1.a2")
-FIRST = development(1, difference("d1", "exclusives", side("It is known who did it", "2.p1", quote="2.p1")),
+FIRST = development(1, difference("d1", "contradictions", side("It is known who did it", "2.p1", quote="2.p1"),
+                                  side("Nobody knows who did it", "1.p3")),
                     quotations=[FLAME])
-SECOND = development(2, difference("d1", "exclusives", side("The cable smoked", "1.q1a", quote="1.q1a")),
+SECOND = development(2, difference("d1", "contradictions", side("The cable smoked", "1.q1a", quote="1.q1a"),
+                                   side("The cable was sound", "2.q1b")),
                      quotations=[SMOKE])
 SET_ALIGHT = told_by("The silos were set alight", "1:2.a1", quote="1:2.p1")
 FAILED = told_by("A cable failed", "2:1.a2")

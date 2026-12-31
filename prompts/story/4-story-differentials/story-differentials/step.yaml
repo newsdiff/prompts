@@ -4,7 +4,7 @@ tier: judgement
 reads_raw_articles: false   # it is given no article and no headline: only the developments' texts, their differences and
                             # the single sentences those quote
 
-version: 3
+version: 4
 
 forms:                      # both forms are given the same text: prompt.md has the part on an update as a section of its own.
                             # a change to the house style is a change to this prompt: see docs/running.md
@@ -45,14 +45,12 @@ checks:
         in: persistent_contradictions[].pinned
     is: 0
 
-  - name: a development pin names a contradiction or a framing difference the development holds
+  - name: a development pin names a difference the development holds
     on_fail: retry
     each: development_pins[]
     must:
       difference:
-        in:
-          - input.developments[development={development}].differences[kind=contradictions].difference
-          - input.developments[development={development}].differences[kind=framing].difference
+        in: input.developments[development={development}].differences[].difference
 
   - name: a development's difference is pinned once
     on_fail: retry

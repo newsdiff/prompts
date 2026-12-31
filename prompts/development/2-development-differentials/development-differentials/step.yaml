@@ -4,7 +4,7 @@ tier: judgement
 reads_raw_articles: false   # it is given no article and no headline: of an article it sees the one sentence each
                             # statement of the ledger rests on, in English where the article is in another language
 
-version: 8
+version: 10
 
 forms:                      # both forms are given the same text: prompt.md has the part on an update, as its last section.
                             # a change to the house style is a change to this prompt: see docs/running.md
@@ -34,11 +34,6 @@ checks:
     on_fail: retry
     each: differences[kind=framing]
     must: {count: 'item.sides[]', is: {min: 2}}
-
-  - name: an exclusive has one side
-    on_fail: retry
-    each: differences[kind=exclusives]
-    must: {count: 'item.sides[]', is: 1}
 
   - name: every side rests on at least one statement
     on_fail: retry

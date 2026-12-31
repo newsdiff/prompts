@@ -16,8 +16,8 @@ TEXTS = texts_of("prompts/story/5-story-review/story-review")
 # What the prompt allows to be done about a fault of each class, and the stages it names as the maker of one.
 CORRECTED = ("title_not_event", "title_disputed_fact", "title_multi_claim", "title_same_as_sibling",
              "contradicts_sibling", "exclusive_claim", "misattributed", "trivia", "scope_drift", "quote_not_verbatim",
-             "outlet_country", "name_variant", "formatting", "entry_not_a_difference", "entry_not_exclusive",
-             "entry_misstated", "entry_off_subject")
+             "outlet_country", "name_variant", "formatting", "entry_not_a_difference", "entry_misstated",
+             "entry_off_subject")
 RECORDED = ("lead_not_news", "thin", "not_an_event", "unrelated_article")
 ACTIONS = {**dict.fromkeys(CORRECTED, ("edit", "none", "hold")), **dict.fromkeys(RECORDED, ("none",)),
            "unrelated_development": ("delink", "none", "hold"), "other": ("none", "hold")}
@@ -225,8 +225,7 @@ def in_a_quotation(finding, draft, check_findings, whole):
 
 def in_a_difference(finding, draft, whole):
     """The texts a correction of a difference can stand in, and how many sides the difference has when one is named:
-    the claim of that side, the aspect of a framing or the note of an exclusive; every text of a difference removed
-    whole."""
+    the claim of that side, or the aspect of a framing; every text of a difference removed whole."""
     if whole == ("story",):
         raise CannotBeApplied("a difference of the story")
     difference = next((d for d in draft["differences"] if d["difference"] == finding["difference"]), None)
@@ -240,11 +239,12 @@ def in_a_difference(finding, draft, whole):
             raise CannotBeApplied("a side that cannot go")
         return [(address + ("side", side), sides[side]["claim"])], len(sides)
     if finding["remove"]:
-        return [(address, text) for text in (difference["aspect"], difference["note"], *(s["claim"] for s in sides))], 0
-    field = {"framing": "aspect", "exclusives": "note"}.get(difference["kind"])
-    if field is None and finding["action"] == "edit":
+        return [(address, text) for text in (difference["aspect"], *(s["claim"] for s in sides))], 0
+    if difference["kind"] == "framing":
+        return [(address + ("aspect",), difference["aspect"])], 0
+    if finding["action"] == "edit":
         raise CannotBeApplied("a contradiction without a side")
-    return [(address + (field,), difference[field])] if field else [], 0
+    return [], 0
 
 
 def one_place(finding, texts, sides):

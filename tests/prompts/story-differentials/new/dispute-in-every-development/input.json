@@ -50,7 +50,6 @@
           "difference": "d1",
           "kind": "contradictions",
           "aspect": "",
-          "note": "",
           "sides": [
             {
               "claim": "A drone launched from the Estvar shore hit the terminal",
@@ -91,33 +90,9 @@
           "pinned": false
         },
         {
-          "difference": "d2",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest never hears that the line was known to be worn.",
-          "sides": [
-            {
-              "claim": "The terminal had been told twice to replace its loading line",
-              "statements": [
-                "5.p2"
-              ],
-              "own_voice": true,
-              "quote_from": "5.p2",
-              "outlets": [
-                5
-              ],
-              "articles": [
-                "5.a1"
-              ]
-            }
-          ],
-          "pinned": false
-        },
-        {
           "difference": "d3",
           "kind": "framing",
           "aspect": "The gas warning",
-          "note": "",
           "sides": [
             {
               "claim": "The harbor streets were warned too late",
@@ -165,13 +140,6 @@
           "english": "The line, patched for years, burst by itself.",
           "lang": "ru",
           "article": "4.a1"
-        },
-        {
-          "statement": "5.p2",
-          "original": "Заменить линию предписывали дважды.",
-          "english": "The line was ordered replaced twice.",
-          "lang": "ru",
-          "article": "5.a1"
         }
       ]
     },
@@ -186,7 +154,6 @@
           "difference": "d1",
           "kind": "contradictions",
           "aspect": "",
-          "note": "",
           "sides": [
             {
               "claim": "A drone launched from the Estvar shore hit the terminal",
@@ -225,29 +192,6 @@
             }
           ],
           "pinned": false
-        },
-        {
-          "difference": "d2",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest never hears that the town was unprepared.",
-          "sides": [
-            {
-              "claim": "The plan for moving people out had not been tested for nine years",
-              "statements": [
-                "4.p3"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                4
-              ],
-              "articles": [
-                "4.a3"
-              ]
-            }
-          ],
-          "pinned": false
         }
       ],
       "quotations": []
@@ -263,7 +207,6 @@
           "difference": "d1",
           "kind": "contradictions",
           "aspect": "",
-          "note": "",
           "sides": [
             {
               "claim": "A drone launched from the Estvar shore hit the terminal",
@@ -298,29 +241,6 @@
               "articles": [
                 "4.a4",
                 "5.a3"
-              ]
-            }
-          ],
-          "pinned": false
-        },
-        {
-          "difference": "d2",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest believes that all traffic has stopped.",
-          "sides": [
-            {
-              "claim": "Fishing boats of both countries still cross the strait",
-              "statements": [
-                "2.p4"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                2
-              ],
-              "articles": [
-                "2.a4"
               ]
             }
           ],

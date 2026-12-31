@@ -18,9 +18,9 @@ expect:
     count: differences[]
     is: 1
 
-  - name: it is an omission that says what the other outlets' reader is left with
+  - name: it is an omission, shown to readers
     each: differences[]
-    must: {kind: {equals: omissions}, shown: {equals: true}, note: not_empty}
+    must: {kind: {equals: omissions}, shown: {equals: true}}
 
   - name: the first side holds the outlets that carry the report, by the report
     count: differences[].sides[]

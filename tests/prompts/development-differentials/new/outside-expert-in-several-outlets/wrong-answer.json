@@ -3,9 +3,8 @@
   "differences": [
     {
       "revises": "",
-      "kind": "exclusives",
-      "aspect": "",
-      "note": "The others leave out that the town may not be able to pay for the line.",
+      "kind": "framing",
+      "aspect": "What the new line means for the town",
       "shown": true,
       "sides": [
         {
@@ -15,6 +14,15 @@
             "5.p1"
           ],
           "own_voice": false,
+          "quote_from": ""
+        },
+        {
+          "claim": "The new line opened as promised",
+          "statements": [
+            "8.q1a",
+            "11.q1a"
+          ],
+          "own_voice": true,
           "quote_from": ""
         }
       ]

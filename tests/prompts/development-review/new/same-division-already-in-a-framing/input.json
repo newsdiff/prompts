@@ -28,7 +28,6 @@
       "difference": "d1",
       "kind": "contradictions",
       "aspect": "",
-      "note": "",
       "sides": [
         {
           "claim": "The baker watered the milk",
@@ -80,7 +79,6 @@
       "difference": "d2",
       "kind": "framing",
       "aspect": "What the baker did",
-      "note": "",
       "sides": [
         {
           "claim": "The baker watered the milk",

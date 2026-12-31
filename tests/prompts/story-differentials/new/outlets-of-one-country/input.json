@@ -40,7 +40,6 @@
           "difference": "d1",
           "kind": "framing",
           "aspect": "What the suspension is",
-          "note": "",
           "sides": [
             {
               "claim": "The suspension stops a mayor who sold a public contract",
@@ -69,29 +68,6 @@
               ],
               "articles": [
                 "7.a1"
-              ]
-            }
-          ],
-          "pinned": false
-        },
-        {
-          "difference": "d2",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest never hears that the council has a stake.",
-          "sides": [
-            {
-              "claim": "Two council members own land beside the harbor wall",
-              "statements": [
-                "9.p2"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                9
-              ],
-              "articles": [
-                "9.a1"
               ]
             }
           ],
@@ -126,7 +102,6 @@
           "difference": "d1",
           "kind": "framing",
           "aspect": "What the search is",
-          "note": "",
           "sides": [
             {
               "claim": "The search closes in on a mayor who sold a public contract",

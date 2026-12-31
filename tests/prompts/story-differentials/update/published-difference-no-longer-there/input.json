@@ -51,31 +51,7 @@
       "summary": "The coast guard of Merrowland stopped the Estvar tanker Corrin Vale off Cape Tarrick on 8 July 2031 and led it into harbor. The ship was in Merrow waters: its log says so, and the owner has withdrawn its first account of a stop on the open sea. Officers sealed the cargo, fuel oil that Merrowland calls smuggled. The crew stayed on board. The owner said the papers were in order and asked Estvar for help.",
       "first_day": "2031-07-08",
       "last_day": "2031-07-09",
-      "differences": [
-        {
-          "difference": "d1",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest never hears that the ship's side has given way.",
-          "sides": [
-            {
-              "claim": "The ship's own log puts it in the waters of Merrowland",
-              "statements": [
-                "6.q1a"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                6
-              ],
-              "articles": [
-                "6.a3"
-              ]
-            }
-          ],
-          "pinned": false
-        }
-      ],
+      "differences": [],
       "quotations": []
     },
     {

@@ -21,9 +21,8 @@
   "differences": [
     {
       "difference": "d1",
-      "kind": "exclusives",
+      "kind": "contradictions",
       "aspect": "",
-      "note": "The other outlets' reader is left believing that the gates failed by themselves",
       "sides": [
         {
           "claim": "The head of the reservoir admits having ordered the gates to be kept shut",
@@ -36,6 +35,28 @@
               "attributed_to": "the head of the reservoir",
               "quote": "«Я приказал держать затворы закрытыми», — признал начальник водохранилища.",
               "english": "\"I ordered the gates to be kept shut,\" the head of the reservoir admitted."
+            }
+          ]
+        },
+        {
+          "claim": "The gates failed by themselves",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.q1b",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Затворы отказали.",
+              "english": "The gates failed."
+            },
+            {
+              "name": "4.q1b",
+              "outlet": 4,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Затворы не открылись из-за поломки.",
+              "english": "The gates did not open because of a fault."
             }
           ]
         }

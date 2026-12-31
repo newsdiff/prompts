@@ -5,24 +5,15 @@ data: invented
 language: ru
 input: input.json
 
-kind: outlet-on-wrong-side
+kind: false-difference
 fault: >
   Two outlets report that a school had been told of its broken refrigerator before the children fell ill; two others, with
   several whole articles each, do not. A comparison that wants two sides fills the second with statements on another question.
 
 # The rule of prompt.md the key rests on:
-# "one group is silent on a question and its reader is left believing something else because of it"; an exclusive is "a claim, a
-# voice or a fact that shapes how the reader judges the event or whom the reader holds responsible"; "a statement that answers
-# another question is no side of it".
+# "A matter that only some outlets carry, however grave, is not a difference by that alone: there is a second side only where other
+# outlets report on the same matter." "A statement that answers another question is no side of it."
 expect:
-  - name: every statement cited is the earlier warning
-    each: differences[].sides[].statements[]
-    must: {in: [3.q2a, 6.q2a]}
-
-  - name: the warning is reported to readers, once
-    count: differences[shown=true]
-    is: 1
-
-  - name: it is an exclusive that says what the other outlets' reader is left with
-    each: differences[]
-    must: {kind: {equals: exclusives}, note: not_empty}
+  - name: no difference is reported
+    count: differences[]
+    is: 0

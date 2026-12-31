@@ -19,10 +19,9 @@
      "difference": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/difference"},
      "kind": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/kind"},
      "aspect": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/aspect"},
-     "note": {"$ref": "prompts/development/records.json#/properties/differences/items/properties/note"},
      "sides": {
       "type": "array",
-      "description": "Two for a contradiction, two or more for a framing difference, one for an exclusive. The first is side 0.",
+      "description": "Two for a contradiction, two or more for a framing difference. The first is side 0.",
       "items": {
        "type": "object",
        "properties": {
@@ -66,7 +65,6 @@
      "difference",
      "kind",
      "aspect",
-     "note",
      "sides"
     ],
     "additionalProperties": false

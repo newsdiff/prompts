@@ -22,7 +22,7 @@ For *development* and *story*, see the [pipeline overview](../README.md#pipeline
 | *statement* | One thing that an outlet tells its readers, in its own voice or in the words of someone it quotes. A statement is either an *answer* to one of the questions that the news raises, or a *position*, which tells the reader how to judge the news or whom to hold responsible |
 | *account* | What one outlet has told its readers so far, statement by statement |
 | *ledger* | The statements of all outlets, set side by side |
-| *difference* or *differential* | A real difference between what the outlets tell their readers. Its *sides* are what each group of outlets says, with the statements that support it. A matter that only some outlets report has one side. A difference is *shown* if it is meant for readers; otherwise it is only kept on record |
+| *difference* or *differential* | A real difference between what the outlets tell their readers. Its *sides* are what each group of outlets says, with the statements that support it. A difference is *shown* if it is meant for readers; otherwise it is only kept on record |
 | *turn* | An act or a decision that changed the course of a story |
 | *pin* | The mark on one of the few differences that a reader of a story sees first |
 

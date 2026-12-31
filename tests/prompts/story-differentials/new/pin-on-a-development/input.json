@@ -40,7 +40,6 @@
           "difference": "d1",
           "kind": "contradictions",
           "aspect": "",
-          "note": "",
           "sides": [
             {
               "claim": "The crew left the forward lifeboats locked",
@@ -76,29 +75,6 @@
             }
           ],
           "pinned": false
-        },
-        {
-          "difference": "d2",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest never hears of the inspection.",
-          "sides": [
-            {
-              "claim": "The ship had failed an inspection in the spring",
-              "statements": [
-                "6.p1"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                6
-              ],
-              "articles": [
-                "6.a1"
-              ]
-            }
-          ],
-          "pinned": false
         }
       ],
       "quotations": [
@@ -117,31 +93,7 @@
       "summary": "The transport ministry took away the license of Holm Line on 21 September 2031, three days after its ferry Ansa sank off Skerrel. The ministry said the company had sailed for months with a pump that did not work. Holm Line said it would appeal and that its other ships were sound. Two navy boats now carry passengers and supplies to the islands. A new operator will be sought before the winter.",
       "first_day": "2031-09-21",
       "last_day": "2031-09-22",
-      "differences": [
-        {
-          "difference": "d1",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest believes that the service is whole again.",
-          "sides": [
-            {
-              "claim": "The navy boats cannot carry cars",
-              "statements": [
-                "3.p4"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                3
-              ],
-              "articles": [
-                "3.a3"
-              ]
-            }
-          ],
-          "pinned": false
-        }
-      ],
+      "differences": [],
       "quotations": []
     }
   ]

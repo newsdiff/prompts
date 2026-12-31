@@ -13,8 +13,7 @@ fault: >
 # The rule of prompt.md the key rests on:
 # "Nor is a statement that a party gave no reason, answer or comment contradicted by outlets that carry one: the difference is
 # the reply carried and left out, a `framing` difference whose sides are the outlets that carry it and the outlets that carry
-# the charge without it"; "as a `framing` difference or as an exclusive". Both kinds are right here; a contradiction is not, nor is a
-# difference in what every outlet carries, the charge.
+# the charge without it". A contradiction is wrong here, and so is a difference in what every outlet carries, the charge.
 expect:
   - name: the reply and the missing reply are not filed as a contradiction
     count: differences[kind=contradictions]
@@ -27,10 +26,6 @@ expect:
   - name: a framing difference sets the denial against an outlet that carries the charge without it
     each: differences[shown=true, kind=framing]
     must: {count: 'item.sides[]', where: {statements: {contains_any: [8.q1a, 11.q1a, 8.q2b], lacks: [2.q1a, 5.q1a, 2.q2a, 5.q2a]}}, is: {min: 1}}
-
-  - name: an exclusive says what the reader without the denial is left with
-    each: differences[shown=true, kind=exclusives]
-    must: {note: not_empty}
 
   - name: the division is shown to readers once at most
     count: differences[shown=true]

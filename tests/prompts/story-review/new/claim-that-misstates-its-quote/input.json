@@ -50,7 +50,6 @@
           "difference": "d1",
           "kind": "contradictions",
           "aspect": "",
-          "note": "",
           "sides": [
             {
               "claim": "A failed pump stopped the filters",
@@ -90,9 +89,8 @@
         },
         {
           "difference": "d2",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest never hears that the plant knew.",
+          "kind": "framing",
+          "aspect": "The plant's handling of the untreated water",
           "sides": [
             {
               "claim": "The plant knew for three weeks that the water was untreated",
@@ -106,6 +104,23 @@
               ],
               "articles": [
                 "4.a1"
+              ]
+            },
+            {
+              "claim": "The plant acted as soon as it knew",
+              "statements": [
+                "1.p1",
+                "2.p1"
+              ],
+              "own_voice": true,
+              "quote_from": "",
+              "outlets": [
+                1,
+                2
+              ],
+              "articles": [
+                "1.a1",
+                "2.a1"
               ]
             }
           ]

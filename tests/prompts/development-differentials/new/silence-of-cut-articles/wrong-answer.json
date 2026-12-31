@@ -3,15 +3,23 @@
   "differences": [
     {
       "revises": "",
-      "kind": "exclusives",
-      "aspect": "",
-      "note": "Readers of the other outlets are left believing that nobody could have foreseen the break.",
+      "kind": "framing",
+      "aspect": "The state of the mooring chain",
       "shown": true,
       "sides": [
         {
           "claim": "The port had been warned in the spring that the chain was rusted through",
           "statements": [
             "1.q2a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The chain had rusted through",
+          "statements": [
+            "4.q1a",
+            "7.q1a"
           ],
           "own_voice": true,
           "quote_from": ""

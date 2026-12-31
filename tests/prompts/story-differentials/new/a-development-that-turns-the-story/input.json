@@ -40,31 +40,7 @@
       "summary": "Dockworkers at Sallowford stopped work on 2 March 2031, and the port, the largest in the country, stands still. Their union wants an end to the night shifts the port company brought in at the new year. Pickets closed both gates before dawn, and ships are waiting outside the harbor. The company said the shifts were agreed and that it would not talk while the gates were blocked. Shops expect the first gaps on their shelves within a week.",
       "first_day": "2031-03-02",
       "last_day": "2031-03-02",
-      "differences": [
-        {
-          "difference": "d1",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest never hears why the shifts are resisted.",
-          "sides": [
-            {
-              "claim": "Two dockworkers were hurt on night shifts in January",
-              "statements": [
-                "1.p2"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                1
-              ],
-              "articles": [
-                "1.a1"
-              ]
-            }
-          ],
-          "pinned": false
-        }
-      ],
+      "differences": [],
       "quotations": []
     },
     {
@@ -73,31 +49,7 @@
       "summary": "The port company brought outside crews to Sallowford on 4 March 2031 and began to unload ships over the pickets' heads. Buses carried the crews through the north gate under police guard. By the evening half of the quays were working again. The union moved its pickets to the railway line and stopped the trains that take the goods inland. The company said it would keep the outside crews for as long as the strike lasted.",
       "first_day": "2031-03-04",
       "last_day": "2031-03-05",
-      "differences": [
-        {
-          "difference": "d1",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest never hears what the crews cost.",
-          "sides": [
-            {
-              "claim": "The outside crews are paid twice the dockworkers' wage",
-              "statements": [
-                "1.p3"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                1
-              ],
-              "articles": [
-                "1.a2"
-              ]
-            }
-          ],
-          "pinned": false
-        }
-      ],
+      "differences": [],
       "quotations": []
     },
     {
@@ -111,7 +63,6 @@
           "difference": "d1",
           "kind": "framing",
           "aspect": "What the order does",
-          "note": "",
           "sides": [
             {
               "claim": "The court has saved the town's supplies",
@@ -153,31 +104,7 @@
       "summary": "The port company and the dockworkers of Sallowford signed a settlement on 9 March 2031 that ends the dispute over night shifts. Night work becomes voluntary and is paid at a higher rate. The union called off the strike, which the court had already halted two days before, and the company dropped its claim for damages. Members vote on the settlement within two weeks. The port works around the clock again.",
       "first_day": "2031-03-09",
       "last_day": "2031-03-09",
-      "differences": [
-        {
-          "difference": "d1",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest believes that the settlement is for good.",
-          "sides": [
-            {
-              "claim": "The company may review the settlement after a year",
-              "statements": [
-                "6.p2"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                6
-              ],
-              "articles": [
-                "6.a4"
-              ]
-            }
-          ],
-          "pinned": false
-        }
-      ],
+      "differences": [],
       "quotations": []
     }
   ]

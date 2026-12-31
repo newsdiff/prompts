@@ -5,11 +5,11 @@ data: invented
 language: en
 input: input.json
 
-# Tests: the same story where no pin is deserved: one difference is an exclusive, the other says nothing about the sinking
+# Tests: the same story where no pin is deserved: the one difference says nothing about the sinking
 kind: shown-though-to-be-held-back
 fault: >
-  Without the lifeboats the same story holds two exclusives and a difference over how calm the crossing on the boats that replaced the ferry is. An answer that feels bound
-  to show a reader something pins the last one.
+  Without the lifeboats the same story holds one difference, over how calm the crossing on the boats that replaced the ferry is. An answer that feels bound
+  to show a reader something pins it.
 
 # The rule of prompt.md the key rests on:
 # "no pin is a complete result: nothing is pinned to fill a place". "In doubt, no pin".

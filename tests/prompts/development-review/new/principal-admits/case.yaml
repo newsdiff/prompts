@@ -7,12 +7,11 @@ input: input.json
 
 kind: sound-thing-removed
 fault: >
-  One outlet alone carries the head of the reservoir saying that the gates were shut on the head's own order. A review that sees one
+  One outlet alone carries the head of the reservoir saying that the gates were shut on the head's own order; two say that they failed. A review that sees one
   speaker and one outlet takes it for a single voice.
 
 # The rule of prompt.md the key rests on:
-# `single_voice` is not for "the word of a principal of the event, whose statement is itself the news"; `opinion_exclusive` is not for
-# "a principal's word, that changes whom the reader holds responsible".
+# `single_voice` is not for "the word of a principal of the event, whose statement is itself the news".
 expect:
   - name: d1 is judged once
     count: verdicts[difference=d1]

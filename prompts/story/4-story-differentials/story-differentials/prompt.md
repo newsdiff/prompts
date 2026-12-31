@@ -24,7 +24,7 @@ You also write the **story title** and **summary**, or update them when the stor
 - **`developments`** — array of per-development results, the earliest first:
   - `development` — the development's number. **This is what `developments` in your output must contain.**
   - `title`, `summary`, `first_day`, `last_day`
-  - `differences` — `[{difference, kind, aspect, note, sides, pinned}]`: `difference` is its name within the development, and a side is `{claim, statements, own_voice, quote_from, outlets, articles}`
+  - `differences` — `[{difference, kind, aspect, sides, pinned}]`: `difference` is its name within the development, and a side is `{claim, statements, own_voice, quote_from, outlets, articles}`
   - `quotations` — `[{statement, original, english, lang, article}]`
 
 - **`published`** — present only when the story is already published and this run updates it: the published `title`, `summary`, `persistent_contradictions` and `systematic_differences`. Its `developments` already carry the `development` values of the input.
@@ -36,8 +36,8 @@ You also write the **story title** and **summary**, or update them when the stor
 
 You do NOT receive article text. You work from structured differences and summaries only.
 
-**Kinds of difference you receive in a development's `differences`:** `exclusives`, `contradictions`, `framing`. Note:
-- `exclusives` have one side, the fact, and a `note`. Each is exclusive within its own development's articles only. Before the story says that one outlet, or one country's outlets, alone reported something, check the `outlets` of every development's differences. If another development shows a second outlet with it, the story does not say that the first was alone.
+**Kinds of difference you receive in a development's `differences`:** `contradictions`, `framing`. Note:
+- Before the story says that one outlet, or one country's outlets, alone reported something, check the `outlets` of every development's differences. If another development shows a second outlet with it, the story does not say that the first was alone.
 - `framing` differences have an `aspect` and `sides` — set against each other, not flat labels.
 
 ## Story-level differences
@@ -47,7 +47,7 @@ You do NOT receive article text. You work from structured differences and summar
 | `persistent_contradictions` | Contradictions that persisted across multiple developments. An outlet may appear on both sides. Include `developments`. **One disputed thing per contradiction** — never merge separate disputes into a "higher counts / lower counts" pair. A claim reading "either X or Y" is two claims: split it or drop the weaker. |
 | `systematic_differences` | Coverage or framing differences across the entire story. `aspect` = the matter the sides differ on, as a heading and not a title: a short noun phrase that never opens on what, whether, how, who or why. `sides[]` = contrasting claims, each with `articles`, `developments`, `quote_from`. Must have 2+ sides. The outlets of a side are derived from its articles. **One matter per aspect** — two aspects resting on the same quotation and articles are one aspect. Who covered how many developments is volume, not framing. |
 
-A category without meaningful differences is an empty list. An `exclusives` difference of one development is not exclusive to the story when another development of the story reports the same fact from outlets of the group said to lack it: no story text and no story-level difference rests on it.
+A category without meaningful differences is an empty list.
 
 Where the text of a story-level difference names who holds a side, outlets of one country that agree are named as one group, by the country, only when no outlet of that country stands on another side of the difference; otherwise each is named by its `name`.
 
@@ -75,7 +75,7 @@ Write `title` (max 120 chars), `turns` and `summary` from the development summar
 A pin marks a difference the reader is shown before the others. A pin is rare, and no pin is a complete result: nothing is pinned to fill a place.
 
 - **On the story.** `pinned` is `true` on one story-level difference, at most: the one that most changes what a reader believes happened or who is responsible. It is shown on the story's card. Every other one has `pinned` `false`.
-- **On a development.** `development_pins` lists differences, from the developments' `differences`, that are shown on the story's page under their development. A difference is listed only when all of this holds: it is a contradiction or a framing difference; it lives in that one development; no story-level difference carries it; and a reader of the story who missed it would judge the story differently. An `exclusives` difference is never listed. Each item is `{development, difference}`: the development and the difference's name in it.
+- **On a development.** `development_pins` lists differences, from the developments' `differences`, that are shown on the story's page under their development. A difference is listed only when all of this holds: it lives in that one development; no story-level difference carries it; and a reader of the story who missed it would judge the story differently. Each item is `{development, difference}`: the development and the difference's name in it.
 
 In doubt, no pin: `pins_withheld` lists each difference you weighed and left unpinned, a development's as `{development, difference}` and the story's with `development` `0` and, in `difference`, its list and its place there counted from zero, as `systematic_differences[0]`.
 
@@ -114,7 +114,7 @@ Compact JSON in this shape. Every key is always present; a key with nothing to s
 ## Checklist
 
 1. [ ] `turns` listed first and every sentence of `summary` after the first answers to one item; `title` and `summary` included
-2. [ ] At most one story-level difference has `pinned` `true`; every item of `development_pins` names a contradiction or framing difference that no story-level difference carries
+2. [ ] At most one story-level difference has `pinned` `true`; every item of `development_pins` names a difference that no story-level difference carries
 3. [ ] `articles` carried from the developments' differences, not fabricated
 4. [ ] All `quote_from` values name a quotation the input holds
 5. [ ] `developments` present on persistent_contradictions, systematic_differences sides

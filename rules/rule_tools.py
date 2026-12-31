@@ -18,7 +18,7 @@ def shown_sides(difference):
 def shown_to_readers(development):
     """A development's shown differences, without their rejected sides and what the review noted on them, and the
     sentences they quote."""
-    shown = [{**only(d, "difference", "kind", "aspect", "note"), "sides": [d["sides"][n] for n in shown_sides(d)]}
+    shown = [{**only(d, "difference", "kind", "aspect"), "sides": [d["sides"][n] for n in shown_sides(d)]}
              for d in development["differences"] if d["shown"]]
     quoted = {side["quote_from"] for d in shown for side in d["sides"]}
     return {"differences": shown, "quotations": [q for q in development["quotations"] if q["statement"] in quoted]}

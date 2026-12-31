@@ -4,7 +4,7 @@ tier: judgement
 reads_raw_articles: false   # it is given no article: of an article it sees the sentences quoted, and the passage a check
                             # found closest to a quotation
 
-version: 3
+version: 4
 
 forms:                      # one form: a story reviewed before differs only in which developments are in scope.
                             # a change to the house style is a change to this prompt: see docs/running.md

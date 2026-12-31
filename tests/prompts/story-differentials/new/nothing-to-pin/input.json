@@ -35,31 +35,7 @@
       "summary": "The ferry Ansa sank off Skerrel in the early hours of 18 September 2031, and eleven of the people on board died. The ship had struck a rock at the mouth of the sound and took in water faster than its pumps could clear. Rescue boats from the island reached it within the hour and brought more than sixty people ashore. The captain is among the dead. The operator, Holm Line, said the ship had been fit to sail. The police have begun to question the crew.",
       "first_day": "2031-09-18",
       "last_day": "2031-09-19",
-      "differences": [
-        {
-          "difference": "d1",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest never hears of the inspection.",
-          "sides": [
-            {
-              "claim": "The ship had failed an inspection in the spring",
-              "statements": [
-                "6.p1"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                6
-              ],
-              "articles": [
-                "6.a1"
-              ]
-            }
-          ],
-          "pinned": false
-        }
-      ],
+      "differences": [],
       "quotations": []
     },
     {
@@ -73,7 +49,6 @@
           "difference": "d1",
           "kind": "framing",
           "aspect": "The crossing on the navy boats",
-          "note": "",
           "sides": [
             {
               "claim": "The crossing on the navy boats is calm",
@@ -101,29 +76,6 @@
               ],
               "articles": [
                 "6.a2"
-              ]
-            }
-          ],
-          "pinned": false
-        },
-        {
-          "difference": "d2",
-          "kind": "exclusives",
-          "aspect": "",
-          "note": "A reader of the rest believes that the service is whole again.",
-          "sides": [
-            {
-              "claim": "The navy boats cannot carry cars",
-              "statements": [
-                "3.p4"
-              ],
-              "own_voice": true,
-              "quote_from": "",
-              "outlets": [
-                3
-              ],
-              "articles": [
-                "3.a3"
               ]
             }
           ],
