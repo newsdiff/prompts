@@ -44,7 +44,6 @@
           "compatible_claims",
           "relayed_dispute",
           "single_voice",
-          "opinion_exclusive",
           "same_slant"
          ],
          "description": "The class the side falls under."

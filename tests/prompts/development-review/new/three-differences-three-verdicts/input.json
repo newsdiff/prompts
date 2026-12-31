@@ -28,7 +28,6 @@
       "difference": "d2",
       "kind": "contradictions",
       "aspect": "",
-      "note": "",
       "sides": [
         {
           "claim": "The road was closed on Monday",
@@ -80,7 +79,6 @@
       "difference": "d3",
       "kind": "framing",
       "aspect": "Who closed the road",
-      "note": "",
       "sides": [
         {
           "claim": "The farmers blocked the road",
@@ -132,7 +130,6 @@
       "difference": "d7",
       "kind": "framing",
       "aspect": "The queue on the road",
-      "note": "",
       "sides": [
         {
           "claim": "An enormous queue formed",

@@ -14,7 +14,7 @@ def review_input(title, summary, outlets, ledger, differences):
         return NO_CALL
     lines = ledger["statements"]
     return {"form": "new", "input": {"title": title, "summary": summary, "outlets": outlets, "differences": [
-        {**only(d, "difference", "kind", "aspect", "note"),
+        {**only(d, "difference", "kind", "aspect"),
          "sides": [{**only(side, "claim", "own_voice"),
                     "statements": [only(line, "name", "outlet", "voice", "attributed_to", "quote", "english")
                                    for line in lines if line["name"] in side["statements"]]} for side in d["sides"]]}

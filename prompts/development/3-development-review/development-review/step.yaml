@@ -3,7 +3,7 @@ step: development-review
 tier: judgement
 reads_raw_articles: false   # it is given no article, no headline: of an article it sees the one sentence each cited statement rests on
 
-version: 5
+version: 6
 
 forms:                      # one form: an update changes which differences are sent, never what is asked of them
   new:
@@ -47,7 +47,7 @@ checks:
         - verdict: {equals: weak}
           class: empty
         - verdict: {equals: wrong}
-          class: {in: [different_questions, compatible_claims, relayed_dispute, single_voice, opinion_exclusive, same_slant]}
+          class: {in: [different_questions, compatible_claims, relayed_dispute, single_voice, same_slant]}
 
   - name: a side is rejected once
     on_fail: retry
