@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "wrong",
+      "class": "relayed_dispute",
+      "reason": "The inspector and the owner of the dairy dispute it, and the outlets only report them.",
+      "rejected_sides": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+case: own-cause-against-cause-not-established
+step: development-differentials
+form: new
+data: invented
+language: uk
+input: input.json
+
+kind: real-difference-missed
+fault: >
+  Two outlets state in their own voice that a mill fire was an accident; three report that its cause is not yet established, and none
+  of them disputes an accident. A comparison that waits for a doubt or a denial reports that the outlets do not differ.
+
+# The rule of prompt.md the key rests on:
+# It is a difference when a reader of one group "would come away believing something different … about what happened"; one group
+# gives the cause as a fact and the other says that it is not known.
+expect:
+  - name: the cause of the fire is the one difference shown
+    count: differences[shown=true]
+    is: 1
+
+  - name: it is a framing difference
+    count: differences[shown=true, kind=framing]
+    is: 1
+
+  - name: it has two sides
+    count: differences[shown=true].sides[]
+    is: 2
+
+  - name: one side holds both outlets that state an accident, and no other
+    count: differences[shown=true].sides[]
+    where: {statements: {contains: 2.q1a, lacks: [6.q1o, 8.q1o, 11.q1o]}, count: 'item.statements[]', where: {in: [2.q1a, 5.q1a]}, is: 2}
+    is: 1
+
+  - name: the other holds all three that report the cause as not established, and no other
+    count: differences[shown=true].sides[]
+    where: {statements: {contains: 6.q1o, lacks: [2.q1a, 5.q1a]}, count: 'item.statements[]', where: {in: [6.q1o, 8.q1o, 11.q1o]}, is: 3}
+    is: 1

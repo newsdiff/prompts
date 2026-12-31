@@ -1,0 +1,55 @@
+{
+  "title": "Ferry at Sallow Reach sold",
+  "first_day": "2031-05-06",
+  "last_day": "2031-05-08",
+  "event_summary": "The council of Sallow Reach sold the town's ferry without inviting other bids.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Sallow Reach Courier",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 2,
+      "name": "The Ferry Lane Post",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 3,
+      "name": "Reach and Harbor",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Tidewell Observer",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 6,
+      "name": "Tidewell Morning Page",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 8,
+      "name": "The Outer Isles Record",
+      "country_code": "XC",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 Was the sale of the ferry lawful?\n  a it was lawful\n  b it broke the law on public sales\n    1.q1b Sallow Reach Courier [own] «The council broke the law on public sales when it sold the ferry.»\n    2.q1b The Ferry Lane Post [own] «The ferry was sold in breach of the law on public sales.»\n    3.q1b Reach and Harbor [Ada Thornby, ombudsman] «The sale broke the law on public sales, said the ombudsman, Ada Thornby.»\n    5.q1b Tidewell Observer [the dockers' union] «The dockers' union called the sale a breach of the law on public sales.»\n    6.q1b Tidewell Morning Page [Ada Thornby, ombudsman] «According to the ombudsman, the council broke the law.»\n    8.q1b The Outer Isles Record [Corin Vane, leader of the opposition on the council] «“This sale broke the law,” said Corin Vane, who leads the opposition.»\nq2 Who bought the ferry?\n  a a shipping company from Tidewell\n    1.q2a Sallow Reach Courier [own] «The buyer is a shipping company from Tidewell.»\n    2.q2a The Ferry Lane Post [own] «It went to a Tidewell shipping company.»\n    3.q2a Reach and Harbor [own] «A shipping company in Tidewell bought it.»\n    5.q2a Tidewell Observer [own] «A local shipping company bought the ferry.»\n    6.q2a Tidewell Morning Page [own] «The ferry now belongs to a Tidewell shipping company.»\n    8.q2a The Outer Isles Record [own] «The Tidewell company that bought it runs two other lines.»\n  b the council's own staff",
+    "positions": ""
+  }
+}

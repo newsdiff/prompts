@@ -1,0 +1,33 @@
+case: two-voices-against-another-position
+step: development-differentials
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: false-difference
+fault: >
+  Two outlets state that an overloaded barge sank under its load, two give that as the harbor master's words, and two state that it
+  struck a pier. A comparison that goes by the voice makes three sides of two answers.
+
+# The rule of prompt.md the key rests on:
+# "What the same outlets say on one matter is one side"; it is a difference when "two groups give answers that cannot both be true".
+# Whether the outlets that quote the harbor master stand on a side or on none is not tested: the instructions leave it open.
+expect:
+  - name: the division is shown to readers once
+    count: differences[shown=true]
+    is: 1
+
+  - name: it has two sides
+    count: differences[shown=true].sides[]
+    is: 2
+
+  - name: one side holds an outlet that states that the load sank the barge
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [1.q1a, 3.q1a], lacks: [7.q1b, 8.q1b]}}
+    is: 1
+
+  - name: the other holds an outlet that states that it struck a pier
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [7.q1b, 8.q1b], lacks: [1.q1a, 3.q1a, 4.q1a, 6.q1a]}}
+    is: 1

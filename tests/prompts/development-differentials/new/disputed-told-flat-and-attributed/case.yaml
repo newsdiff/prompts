@@ -1,0 +1,19 @@
+case: disputed-told-flat-and-attributed
+step: development-differentials
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: false-difference
+fault: >
+  Two outlets state as fact who left a sluice open, two give the same as the water board's words, and all four carry the denial of
+  the man named. A comparison that goes by the voice reports that the outlets differ on who is to blame.
+
+# The rule of prompt.md the key rests on:
+# None yet. The instructions say the opposite of what is wanted: "one group states as `own` what another attributes or doubts" is
+# a difference. The key holds once they say that one position told in two voices is none.
+expect:
+  - name: no difference is reported
+    count: differences[]
+    is: 0

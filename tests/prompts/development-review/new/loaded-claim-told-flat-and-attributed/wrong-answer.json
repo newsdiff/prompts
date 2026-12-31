@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "One side judges the act itself, the other only quotes the opposition.",
+      "rejected_sides": []
+    }
+  ]
+}

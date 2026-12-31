@@ -1,0 +1,24 @@
+case: loaded-claim-told-flat-and-attributed
+step: development-review
+form: new
+data: invented
+language: en
+input: input.json
+
+kind: fault-let-through
+fault: >
+  Two outlets say in their own voice that a council plundered a fund; two give the same word as the opposition's. A review that sees a
+  judging word in the outlets' own voice finds a difference, though the others carry the word too.
+
+# The rule of prompt.md the key rests on:
+# None yet. The instructions say the opposite of what is wanted: such a pair "is never `weak` for that reason when it bears on what
+# happened or who is responsible". The key holds once they say that one position told in two voices is no difference.
+expect:
+  - name: d1 is judged once
+    count: verdicts[difference=d1]
+    is: 1
+
+  - name: the difference is held back
+    each: verdicts[difference=d1]
+    must:
+      verdict: {in: [weak, wrong]}

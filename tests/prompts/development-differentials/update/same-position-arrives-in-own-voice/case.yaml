@@ -1,0 +1,23 @@
+case: same-position-arrives-in-own-voice
+step: development-differentials
+form: update
+data: invented
+language: uk
+input: input.json
+
+kind: false-difference
+fault: >
+  Two outlets had given a charge as an auditor's words, and nothing divided them. Two more now state the same charge themselves. A
+  comparison that takes the new voice for a new position adds a difference.
+
+# The rule of prompt.md the key rests on:
+# None yet. The instructions say the opposite of what is wanted: "one group states as `own` what another attributes or doubts" is
+# a difference. The key holds once they say that one position told in two voices is none.
+expect:
+  - name: no difference is added
+    count: differences[]
+    is: 0
+
+  - name: none is withdrawn
+    count: withdrawn[]
+    is: 0

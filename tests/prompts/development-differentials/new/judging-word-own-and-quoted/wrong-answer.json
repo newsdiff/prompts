@@ -1,0 +1,35 @@
+{
+  "summary": "A holiday company fenced off the lakeshore at Verbove Pleso.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Fencing of the shore",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The fencing of the shore is a land grab",
+          "statements": [
+            "1.p1",
+            "4.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The mayor and residents call the fencing a land grab",
+          "statements": [
+            "5.p1",
+            "7.p1",
+            "9.p1"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

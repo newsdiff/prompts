@@ -1,0 +1,36 @@
+{
+  "summary": "The council of Sallow Reach sold the town's ferry to a shipping company from Tidewell without inviting other bids.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Lawfulness of the sale",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The council broke the law on public sales",
+          "statements": [
+            "1.q1b",
+            "2.q1b"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "Officials and a union say the sale broke the law on public sales",
+          "statements": [
+            "3.q1b",
+            "5.q1b",
+            "6.q1b",
+            "8.q1b"
+          ],
+          "own_voice": false,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

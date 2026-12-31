@@ -1,0 +1,16 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of one side learns of a purge, a reader of another of nine dismissals and no judgement on them.",
+      "rejected_sides": [
+        {
+          "side": 1,
+          "class": "same_slant"
+        }
+      ]
+    }
+  ]
+}

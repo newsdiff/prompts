@@ -1,0 +1,54 @@
+{
+  "title": "Lakeshore fenced off at Verbove Pleso",
+  "first_day": "2031-07-02",
+  "last_day": "2031-07-04",
+  "event_summary": "A holiday company fenced off the lakeshore at Verbove Pleso.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Плеська хвиля",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 4,
+      "name": "Вербівський причал",
+      "country_code": "XA",
+      "article_count": 2,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Озерний край",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "Голос Заріння",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 9,
+      "name": "Зарінський оглядач",
+      "country_code": "XB",
+      "article_count": 2,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Verbove Pleso",
+      "ru": "Вербовое Плёсо",
+      "uk": "Вербове Плесо"
+    }
+  ],
+  "ledger": {
+    "answers": "q1 What did the holiday company do?\n  a it fenced off the lakeshore\n    1.q1a Плеська хвиля [own] «The company put a fence along the whole shore.»\n    4.q1a Вербівський причал [own] «The lakeshore was fenced off by the holiday company.»\n    5.q1a Озерний край [own] «A fence of the holiday company now closes the shore.»\n    7.q1a Голос Заріння [own] «The holiday company fenced off the lakeshore.»\n    9.q1a Зарінський оглядач [own] «The shore has been behind the company's fence since Wednesday.»\n  b it opened a beach",
+    "positions": "1.p1 Плеська хвиля, label [own] The fencing of the shore is a land grab. | «This land grab has taken the lake from the whole town.»\n4.p1 Вербівський причал, label [own] The fencing of the shore is a land grab. | «The fence is a land grab and nothing else.»\n5.p1 Озерний край, label [the mayor of Verbove Pleso] The fencing of the shore is a land grab. | «The mayor called the fence a land grab.»\n7.p1 Голос Заріння, label [the residents' committee] The fencing of the shore is a land grab. | «“This is a land grab,” the residents' committee wrote.»\n9.p1 Зарінський оглядач, label [the mayor of Verbove Pleso] The fencing of the shore is a land grab. | «It is a land grab, according to the mayor.»"
+  }
+}

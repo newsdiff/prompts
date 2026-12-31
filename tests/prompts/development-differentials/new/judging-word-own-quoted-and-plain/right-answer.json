@@ -1,0 +1,35 @@
+{
+  "summary": "The theater in Ozeryansk dismissed nine musicians of its orchestra. The conductor, Lev Astrov, called the dismissals a purge.",
+  "differences": [
+    {
+      "revises": "",
+      "kind": "framing",
+      "aspect": "Dismissal of the musicians",
+      "note": "",
+      "shown": true,
+      "sides": [
+        {
+          "claim": "The dismissals are a purge",
+          "statements": [
+            "1.p1",
+            "2.p1"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        },
+        {
+          "claim": "The theater dismissed nine musicians",
+          "statements": [
+            "5.q1a",
+            "7.q1a",
+            "9.q1a"
+          ],
+          "own_voice": true,
+          "quote_from": ""
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "quality_flags": []
+}

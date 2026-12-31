@@ -1,0 +1,11 @@
+{
+  "verdicts": [
+    {
+      "difference": "d1",
+      "verdict": "sound",
+      "class": "",
+      "reason": "A reader of one side learns that the dairy denies the charge, a reader of the other hears the charge alone.",
+      "rejected_sides": []
+    }
+  ]
+}

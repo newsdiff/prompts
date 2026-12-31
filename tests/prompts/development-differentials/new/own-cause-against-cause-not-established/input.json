@@ -1,0 +1,54 @@
+{
+ "title": "Paper mill burns at Mayivka Dolna",
+ "first_day": "2031-09-14",
+ "last_day": "2031-09-16",
+ "event_summary": "A fire broke out at night in the paper mill at Mayivka Dolna.",
+ "outlets": [
+  {
+   "id": 2,
+   "name": "Долинський тиждень",
+   "country_code": "XA",
+   "article_count": 3,
+   "cut_count": 0
+  },
+  {
+   "id": 5,
+   "name": "Маєвський ліхтар",
+   "country_code": "XA",
+   "article_count": 2,
+   "cut_count": 0
+  },
+  {
+   "id": 6,
+   "name": "Голос Тарновця",
+   "country_code": "XB",
+   "article_count": 3,
+   "cut_count": 0
+  },
+  {
+   "id": 8,
+   "name": "Тарновецький огляд",
+   "country_code": "XB",
+   "article_count": 4,
+   "cut_count": 0
+  },
+  {
+   "id": 11,
+   "name": "Нова хвиля Тарновця",
+   "country_code": "XB",
+   "article_count": 2,
+   "cut_count": 0
+  }
+ ],
+ "glossary": [
+  {
+   "en": "Mayivka Dolna",
+   "ru": "Маевка Дольна",
+   "uk": "Маївка Дольна"
+  }
+ ],
+ "ledger": {
+  "answers": "q1 What caused the mill fire?\n  a an accident: a lamp tipped over\n    2.q1a Долинський тиждень [own] «The fire was an accident: a lamp had tipped over on the sorting floor.»\n    5.q1a Маєвський ліхтар [own] «A lamp tipped over by accident and set the mill alight.»\n  b somebody set it on purpose\n  other: 6.q1o Голос Тарновця [own] the cause has not been established | «The cause of the fire has not yet been established.»\n  other: 8.q1o Тарновецький огляд [own] the cause is not known yet | «What caused the fire is not known yet.»\n  other: 11.q1o Нова хвиля Тарновця [own] the cause has not been established | «No cause has been established so far.»\nq2 Was anyone hurt?\n  a nobody was hurt\n    2.q2a Долинський тиждень [own] «Nobody was hurt.»\n    5.q2a Маєвський ліхтар [own] «There are no injured.»\n    6.q2a Голос Тарновця [own] «The mill was empty and nobody was hurt.»\n    8.q2a Тарновецький огляд [own] «No one was hurt in the fire.»\n    11.q2a Нова хвиля Тарновця [own] «Nobody was injured.»\n  b people were hurt\nq3 What did the fire destroy?\n  a the upper floor of the mill\n    2.q3a Долинський тиждень [own] «The upper floor burned out.»\n    5.q3a Маєвський ліхтар [own] «The mill lost its upper floor.»\n    6.q3a Голос Тарновця [own] «The fire destroyed the upper floor.»\n    8.q3a Тарновецький огляд [own] «The upper floor of the mill is gone.»\n    11.q3a Нова хвиля Тарновця [own] «Fire gutted the upper floor.»\n  b the whole mill",
+  "positions": ""
+ }
+}

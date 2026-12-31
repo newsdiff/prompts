@@ -1,0 +1,41 @@
+{
+  "title": "Spoiled milk sold at Harrowmere",
+  "first_day": "2031-06-18",
+  "last_day": "2031-06-20",
+  "event_summary": "Spoiled milk was sold in the shops of Harrowmere.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Harrowmere Gazette",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 2,
+      "name": "The Creamery Lane News",
+      "country_code": "XA",
+      "article_count": 3,
+      "cut_count": 0
+    },
+    {
+      "id": 5,
+      "name": "Westmoor Dispatch",
+      "country_code": "XB",
+      "article_count": 4,
+      "cut_count": 0
+    },
+    {
+      "id": 7,
+      "name": "The Westmoor Kitchen",
+      "country_code": "XB",
+      "article_count": 3,
+      "cut_count": 0
+    }
+  ],
+  "glossary": [],
+  "ledger": {
+    "answers": "q1 Did the dairy know that the milk was spoiled?\n  a it knew and sold it\n    1.q1a Harrowmere Gazette [own] «The dairy knew the milk was spoiled and sold it.»\n    2.q1a The Creamery Lane News [own] «Milk that the dairy knew to be spoiled went to the shops.»\n    5.q1a Westmoor Dispatch [Hollis Dray, food inspector] «The dairy knew and sold it all the same, said Hollis Dray, the food inspector.»\n    7.q1a The Westmoor Kitchen [Hollis Dray, food inspector] «According to the inspector, the dairy knew that the milk was spoiled.»\n  b it did not know\nq2 What did the dairy answer?\n  a it denied that it knew\n    5.q2a Westmoor Dispatch [Petra Lund, owner of the dairy] «“We learned of it from the shops,” said Petra Lund, who owns the dairy.»\n    7.q2a The Westmoor Kitchen [Petra Lund, owner of the dairy] «The owner, Petra Lund, denied that the dairy had known.»\n  b it admitted that it knew\n  silent: 1 Harrowmere Gazette, 2 The Creamery Lane News",
+    "positions": ""
+  }
+}

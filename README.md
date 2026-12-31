@@ -76,7 +76,7 @@ The three prompts that write or correct text for readers also receive the newsdi
 cheapshot test
 ```
 
-To test the prompts on real models, choose a line-up and [prepare it](docs/running.md#prepare-a-line-up). A *line-up* specifies which model serves each prompt. Each of the following commands runs every test case on one line-up, which takes about 100 calls, and prints whether each case passed:
+To test the prompts on real models, choose a line-up and [prepare it](docs/running.md#prepare-a-line-up). A *line-up* specifies which model serves each prompt. Each of the following commands runs every test case on one line-up, which takes about 120 calls, and prints whether each case passed:
 
 ```bash
 cheapshot rank --use claude --store ~/answers    # uses the claude command

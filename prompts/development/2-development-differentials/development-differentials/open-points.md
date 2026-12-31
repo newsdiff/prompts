@@ -1,6 +1,6 @@
 # The development-differentials step: what is open
 
-The pack, in [`tests/prompts/development-differentials/`](../../../../tests/prompts/development-differentials), holds 16 cases, 10 of a first comparison and 6 of an update. Fourteen cases wait in [`tests/open-points/development-differentials/`](../../../../tests/open-points/development-differentials), each for the change it tests. Two of them, `new/omission-with-both-sides` and `new/trifle-left-out`, use a kind of difference, `omissions`, that the shape of the answer does not have. A change of the [step](README.md) is named by its number under "Still to change" below.
+The pack, in [`tests/prompts/development-differentials/`](../../../../tests/prompts/development-differentials), holds 26 cases, 18 of a first comparison and 8 of an update. Twelve cases wait in [`tests/open-points/development-differentials/`](../../../../tests/open-points/development-differentials), each for the change it tests. Two of them, `new/omission-with-both-sides` and `new/trifle-left-out`, use a kind of difference, `omissions`, that the shape of the answer does not have. A change of the [step](README.md) is named by its number under "Still to change" below.
 
 ## To be decided
 
@@ -42,7 +42,7 @@ What stands here cannot be said in the rows of a check or a key. A check of an a
 ## Known issues
 
 - The step writes more differences than are there. The pack's cases are built on the ways it does so: one judgement in other words, a figure on another basis, a dispute that every outlet carries, the silence of an outlet whose articles were cut. One commentator's view, a further way, is in a waiting case (point 13).
-- An undisputed fact told flat by one outlet and as an official's words by another is a difference by the instructions as they stand, and should not be one.
+- One position that some outlets state themselves and others give as somebody's words is a difference by the instructions as they stand, and should not be one. Four cases of the pack fail for it in every draw, and two in some draws; change 8.
 - On an update, a correction an editor made in the published summary is lost where the questions' summary still says otherwise: the waiting case [`update/summary-corrected-by-hand`](../../../../tests/open-points/development-differentials/update/summary-corrected-by-hand) (point 3).
 - The sentence that closes each statement in the ledger is new to this step. The instructions let it quote a position's sentence only.
 - **Few sides carry a quoted sentence.** In trial runs on real developments a shown side carries one on 3 of 127 and on 4 of 120 sides under two of the three line-ups, and on 22 of 39 under the third. The sentences exist: nearly every statement carries a usable one, found in its article, and the model leaves `quote_from` empty.
@@ -70,7 +70,7 @@ What the step is given and returns:
 What counts as a difference. Each is made here before the review step is given the matching rule:
 
 7. Where an option of a question says more than the outlet's sentence, the sentence counts.
-8. An undisputed claim in neutral words is one claim, told flat or as someone's words.
+8. One position is one claim, whether an outlet states it or gives it as someone's words, and whether or not somebody disputes it or its words judge.
 9. A bare word of doubt, or a label for a party, is no difference; a standing name that judges the event is one.
 10. Whether reported words place an outlet: how they are relayed is studied first, then a sentence is written.
 11. The view of a commentator or an expert from outside the event makes no side. The waiting case [`new/one-commentator-is-no-side`](../../../../tests/open-points/development-differentials/new/one-commentator-is-no-side) is one of its cases; a narrower wording stands [below](#one-commentators-view).

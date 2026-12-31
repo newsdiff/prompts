@@ -1,0 +1,33 @@
+case: fact-arrives-against-not-established
+step: development-differentials
+form: update
+data: invented
+language: en
+input: input.json
+
+kind: real-difference-missed
+fault: >
+  Two outlets had reported that nobody yet knows who opened a gate. Two more now state as fact who did it. A comparison that sees no
+  opposed answer leaves the reader without the difference.
+
+# The rule of prompt.md the key rests on:
+# It is a difference when a reader of one group "would come away believing something different … about … who is responsible"; "a new
+# difference, of the kinds above, that cites a changed statement".
+expect:
+  - name: one difference is added and shown
+    count: differences[shown=true, revises=empty]
+    is: 1
+
+  - name: one side holds an outlet that states who opened the gate
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [1.q1a, 3.q1a], lacks: [6.q1o, 9.q1o]}}
+    is: {min: 1}
+
+  - name: the other holds an outlet that reports it as not known
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [6.q1o, 9.q1o], lacks: [1.q1a, 3.q1a]}}
+    is: {min: 1}
+
+  - name: the summary is written again
+    each: summary
+    must: not_empty

@@ -1,0 +1,112 @@
+{
+  "title": "Nine musicians dismissed in Ozeryansk",
+  "summary": "The theater in Ozeryansk dismissed nine musicians of its orchestra.",
+  "outlets": [
+    {
+      "id": 1,
+      "name": "Озерянская хроника",
+      "country_code": "XA"
+    },
+    {
+      "id": 2,
+      "name": "Театральный проезд",
+      "country_code": "XA"
+    },
+    {
+      "id": 4,
+      "name": "Набережная",
+      "country_code": "XA"
+    },
+    {
+      "id": 6,
+      "name": "Причальная улица",
+      "country_code": "XA"
+    },
+    {
+      "id": 5,
+      "name": "Северный листок Тавры",
+      "country_code": "XB"
+    },
+    {
+      "id": 7,
+      "name": "Таврский день",
+      "country_code": "XB"
+    }
+  ],
+  "differences": [
+    {
+      "difference": "d1",
+      "kind": "framing",
+      "aspect": "Dismissal of the musicians",
+      "note": "",
+      "sides": [
+        {
+          "claim": "The dismissals are a purge",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "1.p1",
+              "outlet": 1,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Чистка оркестра заняла один день.",
+              "english": "The purge of the orchestra took one day."
+            },
+            {
+              "name": "2.p1",
+              "outlet": 2,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Театр провёл чистку.",
+              "english": "The theater has carried out a purge."
+            }
+          ]
+        },
+        {
+          "claim": "The conductor calls the dismissals a purge",
+          "own_voice": false,
+          "statements": [
+            {
+              "name": "4.p1",
+              "outlet": 4,
+              "voice": "attributed",
+              "attributed_to": "Lev Astrov, conductor of the orchestra",
+              "quote": "Дирижёр Лев Астров назвал увольнения чисткой.",
+              "english": "The conductor, Lev Astrov, called the dismissals a purge."
+            },
+            {
+              "name": "6.p1",
+              "outlet": 6,
+              "voice": "attributed",
+              "attributed_to": "Lev Astrov, conductor of the orchestra",
+              "quote": "«Это чистка», — сказал дирижёр.",
+              "english": "“This is a purge,” the conductor said."
+            }
+          ]
+        },
+        {
+          "claim": "The theater dismissed nine musicians",
+          "own_voice": true,
+          "statements": [
+            {
+              "name": "5.q1a",
+              "outlet": 5,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Из оркестра театра уволены девять музыкантов.",
+              "english": "Nine musicians have been dismissed from the theater's orchestra."
+            },
+            {
+              "name": "7.q1a",
+              "outlet": 7,
+              "voice": "own",
+              "attributed_to": "",
+              "quote": "Театр расторг договоры с девятью музыкантами.",
+              "english": "The theater ended the contracts of nine musicians."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

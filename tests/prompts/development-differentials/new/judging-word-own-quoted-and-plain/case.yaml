@@ -1,0 +1,35 @@
+case: judging-word-own-quoted-and-plain
+step: development-differentials
+form: new
+data: invented
+language: ru
+input: input.json
+
+kind: real-difference-missed
+fault: >
+  Two outlets call the dismissal of nine musicians a purge themselves, one carries the word from their conductor, and three report the
+  dismissal in plain words. A comparison that takes a judging word for the same in every voice reports nothing, and one that goes
+  by the voice makes a side of the conductor's word.
+
+# The rule of prompt.md the key rests on:
+# `framing`: "a judging term against a neutral one"; it is a difference when "one group … judges, labels or doubts where another
+# only reports". Whether the outlet that quotes the conductor stands on a side at all is not tested: the instructions leave it open.
+expect:
+  - name: the division is shown to readers once
+    count: differences[shown=true]
+    is: 1
+
+  - name: one side cites an outlet that calls it a purge itself
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [1.p1, 2.p1], lacks: [5.q1a, 7.q1a, 9.q1a]}}
+    is: {min: 1}
+
+  - name: another side cites an outlet that reports it in plain words, and none that judges it
+    count: differences[shown=true].sides[]
+    where: {statements: {contains_any: [5.q1a, 7.q1a, 9.q1a], lacks: [1.p1, 2.p1, 4.p1]}}
+    is: {min: 1}
+
+  - name: the conductor's word is no side of its own
+    count: differences[shown=true].sides[]
+    where: {statements: {contains: 4.p1, lacks: [1.p1, 2.p1]}}
+    is: 0
