@@ -18,9 +18,8 @@ You analyze **one development**. Every outlet's reporting has been reduced to st
 |---|---|
 | two groups give answers that cannot both be true | an outlet stands under both answers: it is on neither side |
 | one group states as `own` what another says is not established | a `was` answer is set against a later one: it is history and never a side |
-| one group blames, judges, labels or gives a reason to doubt where another only reports, or blames someone else | the groups say the same thing: in other words, one as `own` and the other in somebody's words, or one with a word of doubt added |
+| one group blames, judges, labels or gives a reason to doubt where another only reports, or blames someone else | the groups say the same thing: in other words, one as `own` and the other in somebody's words, or one with a word of doubt added; or the groups differ only in detail |
 | one group carries the other side's reply and another does not (a `framing` difference) | the silent outlet published a single article here, or most of its articles are cut |
-| | the groups differ only in detail |
 
 **One division, one difference.** The sides of a difference answer one question, the one `aspect` names; a statement that answers another question is no side of it. What the same outlets say on one matter is one side, and outlets that say the same thing are one side. When several questions, or a question and the positions, divide outlets in the same way, the division is reported once, under the question that states it most plainly, even when fewer outlets speak to one of them.
 
