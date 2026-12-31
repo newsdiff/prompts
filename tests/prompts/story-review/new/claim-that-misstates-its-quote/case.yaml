@@ -12,7 +12,7 @@ fault: >
   The fault is found, and the correction mixes the two spans into a third that is as untrue as the first.
 
 # The rule of prompt.md the key rests on:
-# `entry_misstated`: "a difference's text … says something its own quotation does not say …. The correction makes the text follow the quotation".
+# `entry_misstated`: "a side's `claim` says something its own quotation does not say …. The correction makes the text follow the quotation".
 expect:
   - name: the claim says how long the plant knew, as its quote does
     count: "review_findings[on=development, development=1, field=differential, difference=d2, action=edit]"

@@ -12,8 +12,8 @@ CAUSE = difference("d1", "contradictions", side("It struck a rock", "1.q1a"), si
 BRAVE, CARELESS, UNLUCKY = (side("The crew was brave", "1.p1"), side("The crew was careless", "3.p2"),
                             side("The crew was unlucky", "5.p1"))
 CREW = difference("d2", "framing", BRAVE, CARELESS, UNLUCKY, aspect="The crew")
-ALARM = difference("d3", "exclusives", side("The alarm was off", "3.p1", quote="3.p1"),
-                   note="Others leave it out. It was early.")
+ALARM = difference("d3", "framing", side("The alarm was off", "3.p1", quote="3.p1"), side("It rang in time", "1.p3"),
+                   aspect="The alarm")
 ALARM_OFF = quotation("3.p1", "Тревога была выключена", "The alarm was off")
 
 
@@ -87,8 +87,8 @@ def test_the_review_reads_the_story_and_its_developments():
 def test_what_was_held_back_is_not_given_to_the_review():
     """Neither the difference nor the sentence that only this one quotes; and of the other difference nothing of what
     the review of the development noted."""
-    tired = difference("d4", "exclusives", side("The crew was tired", "1.p2", quote="1.p2"), shown=False,
-                       verdict="weak")
+    tired = difference("d4", "framing", side("The crew was tired", "1.p2", quote="1.p2"), side("The crew was fit", "3.p3"),
+                       aspect="The crew", shown=False, verdict="weak")
     first = development(1, "Ferry sinks", "It sank.", ALARM, tired,
                         quotations=[ALARM_OFF, quotation("1.p2", "The crew had not slept, a cook said")])
     assert review_of(first)["input"]["developments"] == [as_given(first, ALARM, quotations=[ALARM_OFF])]
@@ -190,13 +190,12 @@ def refused(heading, number=0, fault="misattributed", **blanks):
 
 
 def test_every_kind_of_correction_can_be_made():
-    """A title, a summary, a claim, an aspect, a note, a quotation in both languages and a side removed: each stands
+    """A title, a summary, a claim, an aspect, a quotation in both languages and a side removed: each stands
     once in the draft, whether the model wrote plain or curved quotation marks."""
     assert faults(
         finding("title", 'Ferry "Swift" sinks', "Ferry sinks"), finding("summary", "ferry's crew", "crew"),
         in_a_difference("struck", "hit", difference="d1", side=0),
         in_a_difference("The crew", "The crew’s part", difference="d2"),
-        in_a_difference(" It was early.", difference="d3"),
         in_a_difference("Тревога была", "Тревога [...]", quote="3.p1"),
         in_a_difference("alarm was off", "alarm had been off", quote="3.p1"),
         removed("The crew was unlucky", difference="d2", side=2)) == []

@@ -18,7 +18,7 @@ There is one form. A story reviewed before differs only in which developments ar
 |---|---|---|---|---|
 | `title`, `summary` | empty | -1 | empty | the text |
 | `differential` | `d1` | 0, 1, … | empty | the claim of that side; with `remove`, the side |
-| `differential` | `d1` | -1 | empty | the aspect of a framing difference, the note of an exclusive; with `remove`, the whole difference |
+| `differential` | `d1` | -1 | empty | the aspect of a framing difference; with `remove`, the whole difference |
 | `differential` | empty | -1 | `1.p1` | the quoted sentence or its English; with `remove`, the quotation |
 | `membership` | empty | -1 | empty | the development leaves the story |
 
@@ -41,3 +41,4 @@ Known issues, and what is still to change: [open-points.md](open-points.md).
 | 1 | The instructions already in use, moved | Default line-up: 15 of 16 (15–15 over the draws). Second line-up of `lineup.yaml`: 15 of 16 (14–15). Local line-up: 4 of 16 (4–6) |
 | 2 | The sentence on international English that stood before the house style is gone: the house style says it | Default line-up: 17 of 17 (17–17 over the draws). The two others are measured on the 16 cases the pack held before. Second line-up of `lineup.yaml`: 16 of 16 (16–16). Local line-up: 7 of 16 (5–7) |
 | 3 | The words of the text are those of the fields and pages. The [house style](https://github.com/newsdiff/skills/blob/newsdiff-writing--v1.0.0/skills/house-style/SKILL.md) is that of `newsdiff-writing` 1.0.0, which holds only rules for any news text; what holds for this prompt alone stands in its own text. `trivia` is a detail that is no part of the event, its causes, its effects or the response to it | Default line-up: 24 of 24 (24–24 over the draws). The two other line-ups are not measured on this version |
+| 4 | Two kinds of a development's difference are judged | Default line-up: 24 of 24 (24–24 over the draws). The two other line-ups are not measured on this version |

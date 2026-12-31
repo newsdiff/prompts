@@ -31,5 +31,5 @@ Each is a change of its own, measured alone before it is kept, in this order.
 6. The checklist goes, where a check or a rule above says the same.
 7. An undisputed claim in neutral words is one claim, whether stated or attributed.
 8. The reason is written before the class, the severity and the action it is the ground of, and the reason of a hold before the verdict.
-9. What `exclusive_claim` and `entry_not_exclusive` ask to be compared with an earlier development is brought into line with what a development out of scope is given with.
-10. A difference inside one development is not judged a second time. `development-review` has judged it on every statement it rests on; this step sees one quoted sentence a side at most. `entry_not_a_difference`, `entry_off_subject` and, inside one development, `entry_misstated` go, unless a measurement shows that they find real faults. `entry_not_exclusive`, and `entry_misstated` against another development, stay.
+9. What `exclusive_claim` asks to be compared with an earlier development is brought into line with what a development out of scope is given with.
+10. A difference inside one development is not judged a second time. `development-review` has judged it on every statement it rests on; this step sees one quoted sentence a side at most. `entry_not_a_difference`, `entry_off_subject` and `entry_misstated` go, unless a measurement shows that they find real faults.
