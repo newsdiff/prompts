@@ -45,7 +45,6 @@
       "difference": "d1",
       "kind": "contradictions",
       "aspect": "",
-      "note": "",
       "sides": [
        {
         "claim": "An electrical fault started the fire",
@@ -87,9 +86,8 @@
      },
      {
       "difference": "d2",
-      "kind": "exclusives",
-      "aspect": "",
-      "note": "The rest do not mention the guard.",
+      "kind": "framing",
+      "aspect": "The night guard",
       "sides": [
        {
         "claim": "The night guard was asleep",
@@ -103,6 +101,20 @@
         ],
         "articles": [
          "1.a1"
+        ]
+       },
+       {
+        "claim": "The night guard did his duty",
+        "statements": [
+         "2.p3"
+        ],
+        "own_voice": true,
+        "quote_from": "",
+        "outlets": [
+         2
+        ],
+        "articles": [
+         "2.a1"
         ]
        }
       ],
@@ -143,7 +155,6 @@
       "difference": "d1",
       "kind": "contradictions",
       "aspect": "",
-      "note": "",
       "sides": [
        {
         "claim": "A cable that had smoked for a week started the fire",
@@ -182,9 +193,8 @@
      },
      {
       "difference": "d2",
-      "kind": "exclusives",
-      "aspect": "",
-      "note": "A reader of the rest never hears how the fire spread.",
+      "kind": "framing",
+      "aspect": "The fire doors",
       "sides": [
        {
         "claim": "The terminal's fire doors had been wedged open",
@@ -199,12 +209,26 @@
         "articles": [
          "3.a2"
         ]
+       },
+       {
+        "claim": "The fire doors held",
+        "statements": [
+         "1.p4"
+        ],
+        "own_voice": true,
+        "quote_from": "",
+        "outlets": [
+         1
+        ],
+        "articles": [
+         "1.a2"
+        ]
        }
       ],
       "shown": true,
       "verdict": "sound",
       "class": "",
-      "reason": "Only one outlet reports it.",
+      "reason": "A reader of one outlet believes that the doors let the fire through, a reader of the other that they held.",
       "rejected_sides": []
      }
     ],

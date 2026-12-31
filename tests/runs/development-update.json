@@ -154,7 +154,6 @@
       "revises": "",
       "kind": "contradictions",
       "aspect": "",
-      "note": "",
       "shown": true,
       "sides": [
        {
@@ -203,7 +202,6 @@
     "difference": "d1",
     "kind": "contradictions",
     "aspect": "",
-    "note": "",
     "sides": [
      {
       "claim": "An electrical fault started it",
@@ -244,7 +242,6 @@
     "difference": "d2",
     "kind": "framing",
     "aspect": "How the port is judged",
-    "note": "",
     "sides": [
      {
       "claim": "The alarm came late",
@@ -286,7 +283,6 @@
     "difference": "d4",
     "kind": "contradictions",
     "aspect": "",
-    "note": "",
     "sides": [
      {
       "claim": "The alarm came late",

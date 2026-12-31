@@ -139,7 +139,6 @@
     "difference": "d1",
     "kind": "contradictions",
     "aspect": "",
-    "note": "",
     "sides": [
      {
       "claim": "An electrical fault started it",
@@ -172,7 +171,6 @@
     "difference": "d2",
     "kind": "framing",
     "aspect": "How the port is judged",
-    "note": "",
     "sides": [
      {
       "claim": "The alarm came late",
@@ -214,9 +212,8 @@
    },
    {
     "difference": "d3",
-    "kind": "exclusives",
-    "aspect": "",
-    "note": "Only one outlet speaks of warnings.",
+    "kind": "framing",
+    "aspect": "What the port did wrong",
     "sides": [
      {
       "claim": "The port had been warned",
@@ -225,6 +222,16 @@
       ],
       "own_voice": true,
       "quote_from": "2.p1",
+      "outlets": [],
+      "articles": []
+     },
+     {
+      "claim": "The alarm sounded late",
+      "statements": [
+       "1.q3a"
+      ],
+      "own_voice": true,
+      "quote_from": "",
       "outlets": [],
       "articles": []
      }
@@ -272,7 +279,6 @@
     "difference": "d1",
     "kind": "contradictions",
     "aspect": "",
-    "note": "",
     "sides": [
      {
       "claim": "An electrical fault started it",
@@ -314,7 +320,6 @@
     "difference": "d2",
     "kind": "framing",
     "aspect": "How the port is judged",
-    "note": "",
     "sides": [
      {
       "claim": "The alarm came late",
@@ -375,9 +380,8 @@
    },
    {
     "difference": "d3",
-    "kind": "exclusives",
-    "aspect": "",
-    "note": "Only one outlet speaks of warnings.",
+    "kind": "framing",
+    "aspect": "What the port did wrong",
     "sides": [
      {
       "claim": "The port had been warned",
@@ -391,6 +395,20 @@
       ],
       "articles": [
        "2.a1"
+      ]
+     },
+     {
+      "claim": "The alarm sounded late",
+      "statements": [
+       "1.q3a"
+      ],
+      "own_voice": true,
+      "quote_from": "",
+      "outlets": [
+       1
+      ],
+      "articles": [
+       "1.a1"
       ]
      }
     ],
