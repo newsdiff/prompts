@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: recursive
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
@@ -24,4 +26,16 @@ jobs:
       - name: Test the rules
         run: pytest tests
 
-      # The free test, `cheapshot test`, joins here once the runner has a public release that reads projects.
+      - name: Install the runner
+        env:
+          RELEASE: https://github.com/newsdiff/cheapshot/releases/download/v0.4.0
+          SHA256: bcc846d30da4b068f62493398a1887039c3fac6fde247168478a712cac4a5ea9
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSLO "$RELEASE/cheapshot_linux_amd64.tar.gz"
+          echo "$SHA256  cheapshot_linux_amd64.tar.gz" | sha256sum --check
+          tar -xzf cheapshot_linux_amd64.tar.gz cheapshot
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      - name: Run the free test
+        run: cheapshot test
